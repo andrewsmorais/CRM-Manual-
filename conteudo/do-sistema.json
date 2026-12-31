@@ -1,0 +1,1909 @@
+{
+ "versao": "2.11.0",
+ "grupos": [
+  {
+   "id": "atendimento",
+   "nome": "Atendimento",
+   "telas": [
+    {
+     "href": "/app/inicio",
+     "nome": "Início",
+     "resumo": "O resumo do mês: atendimentos, negócios, vendas, respostas da IA, números e agentes.",
+     "papel": "viewer",
+     "oQueE": "É o resumo do mês da sua empresa numa tela só: quantos atendimentos começaram, quantos negócios entraram, quantas vendas fecharam, quantas mensagens a IA respondeu, quais números de WhatsApp estão conectados, seus agentes e o que aconteceu por último no funil.",
+     "comoUsar": [
+      "Os números do alto contam o mês atual. A etiqueta verde ou vermelha compara com o mesmo trecho do mês passado (por exemplo, os 9 primeiros dias de cada mês). Quando o mês passado não tem base, a comparação não aparece.",
+      "\"Conversas por mês\" mostra, nos últimos 6 meses, quantas mensagens foram respondidas pela IA e quantas pela equipe (pela tela ou pelo celular conectado).",
+      "Em \"Números de WhatsApp\" você vê cada número e se ele está conectado. Para conectar ou reconectar, vá em Conexões.",
+      "\"Atividades recentes\" lista o que aconteceu por último nos negócios do funil. Clique em \"Ver o funil\" para abrir os negócios."
+     ],
+     "cuidados": [
+      "Os números seguem o que você pode ver: um atendente que só enxerga as próprias conversas vê só as dele.",
+      "O mês vira à meia-noite do fuso da empresa (Configurações › Empresa). \"Vendido no mês\" soma só os negócios ganhos em reais.",
+      "Esta tela só mostra; nada é alterado por ela."
+     ]
+    },
+    {
+     "href": "/app/inbox",
+     "nome": "Conversas",
+     "resumo": "As conversas de WhatsApp, com você e a IA atendendo lado a lado.",
+     "papel": "viewer",
+     "oQueE": "É onde você vê e responde as conversas de WhatsApp. A IA e a equipe atendem na mesma tela, e cada conversa mostra quem está no comando: uma pessoa, o automático ou ninguém.",
+     "comoUsar": [
+      "Na coluna da esquerda, escolha a aba: \"Fila\" (conversas que a IA passou para a equipe e esperam uma pessoa), \"Minhas\", \"Todas\", \"Fechadas\", \"Arquivadas\" ou \"Automático\" (o que a IA está conduzindo). O número ao lado do nome da aba diz quantas conversas há ali.",
+      "Para achar uma conversa, use o campo \"Buscar por nome, telefone ou última mensagem…\". Ao lado dele ficam os botões \"Não lidos\" e \"Grupos\". Se a empresa tiver 2 ou mais números, aparece também um filtro por número de WhatsApp; se houver tags, um filtro por tag; se houver setores, um filtro por setor.",
+      "Clique na conversa para abri-la. Para você mesmo responder, clique em \"Assumir\": você passa a responder e o atendimento automático (a IA) para naquela conversa.",
+      "Escreva em \"Escreva uma mensagem…\". Enter envia e Shift+Enter quebra a linha. O botão de anexar tem \"Fotos e vídeos\", \"Documento\" e \"Contato\". Com o campo vazio, o botão de microfone grava um áudio. Se você digitar \"/\" no começo, aparece a lista de respostas rápidas salvas.",
+      "Para anotar algo que o cliente não deve ver, troque \"Responder\" por \"Nota interna\" acima do campo. A nota fica no histórico da conversa e só o time vê.",
+      "O botão \"Sugerir resposta\" pede um rascunho ao agente de IA. O texto aparece para você revisar e editar; nada é enviado até você clicar em \"Aprovar e enviar\". \"Rejeitar\" descarta, e o comentário que você escrever em \"Feedback para a próxima sugestão\" é usado na sugestão seguinte.",
+      "Para passar a conversa a outra pessoa, clique em \"Transferir\", escolha o atendente em \"Transferir para\" e, se quiser, escreva o motivo. A troca é imediata e fica registrada no histórico. A aba \"Setor\" (quando a empresa tem setores) manda a conversa para a fila de um setor: só quem é do setor a recebe, e se o responsável atual não for do setor ela volta para a fila. A mesma aba tem \"Tirar do setor\". A aba \"Número\" dessa janela serve para continuar a conversa por outro número de WhatsApp da empresa.",
+      "Para devolver à IA, use \"Devolver ao automático\". \"Liberar\" solta a conversa que estava com você, deixando-a sem responsável. \"Pausar o automático\" aparece quando a conversa já tem dono e a IA ainda está ativa: ela para, e o dono continua o mesmo."
+     ],
+     "cuidados": [
+      "Assumir e devolver são botões diferentes: enquanto a conversa estiver com uma pessoa, a IA fica pausada. Para a IA voltar a atender, use \"Devolver ao automático\". Esse botão só aparece quando há algo a devolver.",
+      "Quando o selo diz \"Automático pausado para este cliente\", o botão \"Devolver ao automático\" religa a IA para todas as conversas desse cliente, não só para a atual.",
+      "\"Lembrar\" (1 hora, 3 horas ou 24 horas) cria um lembrete interno para a equipe. Nada é enviado ao cliente.",
+      "O cadeado no topo da conversa a torna privada: só o atendente responsável e os gerentes e administradores passam a vê-la (os outros atendentes não veem a conversa, as mensagens nem as notas), e a notificação de mensagem nova vai só para o responsável. O cadeado aparece para o responsável e para os gestores; para privar, a conversa precisa ter um responsável. Clique de novo para liberar. O chatbot também faz isso com o passo \"Privar ou liberar\".",
+      "\"Fechar\" encerra o atendimento e \"Arquivar\" encerra e guarda no histórico. Se o cliente escrever de novo, a conversa volta. Em conversa fechada, o botão \"Reabrir\" a reativa.",
+      "O menu \"Opções da mensagem\" (no balão) permite \"Responder a esta mensagem\". Nas mensagens que a equipe enviou, permite \"Editar mensagem\", só nos primeiros 15 minutos e só para texto, e \"Apagar para todos\". Nas mensagens do cliente, permite \"Ocultar no CRM\", que esconde só dentro do CRM e não apaga no WhatsApp dele.",
+      "A busca da lista só enxerga o nome, o telefone e a última mensagem de cada conversa. Ela não encontra palavras ditas no meio do histórico.",
+      "Contato bloqueado ou anonimizado: o envio fica desabilitado, com um aviso no lugar do campo de escrever. Se o cliente pediu para não receber mensagens, a conversa mostra \"Cliente pediu para não receber mensagens\".",
+      "Se o número daquela conversa estiver desconectado, aparece \"O número desta conversa não está conectado.\" Só há o botão \"Responder por outro número\" se a empresa tiver outro número conectado. Para reconectar o número, vá em Conexões.",
+      "Grupos de WhatsApp só aparecem aqui se estiverem ligados em Conexões, no botão \"Grupos\". A IA nunca responde em grupo.",
+      "Janela de 24 horas: só vale para canais oficiais da Meta. Nesses canais, depois de 24 horas sem resposta do cliente, só sai um modelo aprovado. Número conectado por QR não tem essa regra.",
+      "A aba \"Todas\" some para atendentes quando a empresa limita cada atendente às próprias conversas. Quem vê o quê também depende do papel de cada pessoa.",
+      "Atalhos de teclado: \"j\" e \"k\" trocam de conversa, \"r\" foca a resposta, \"a\" assume, \"e\" fecha e \"?\" mostra a lista."
+     ]
+    },
+    {
+     "href": "/app/chat-da-equipe",
+     "nome": "Chat da equipe",
+     "resumo": "Converse com a sua equipe sem sair do CRM: sala Geral e mensagens diretas.",
+     "papel": "viewer",
+     "oQueE": "Conversa interna da equipe, sem sair do CRM: a sala “Geral”, com todo mundo da empresa, e uma conversa direta com cada pessoa. Nada daqui vai ao cliente.",
+     "comoUsar": [
+      "Escolha “Geral” para falar com a equipe inteira, ou o nome de uma pessoa para falar só com ela.",
+      "Escreva no campo de baixo e aperte Enter para enviar. Shift+Enter pula linha.",
+      "O número ao lado de “Chat da equipe” no menu mostra quantas mensagens você ainda não leu; ao abrir a conversa, ele some.",
+      "Quem recebe uma mensagem direta também é avisado no celular, se tiver ligado os avisos."
+     ],
+     "cuidados": [
+      "A conversa direta só as duas pessoas veem — nem o administrador lê.",
+      "Mensagens não são apagadas nem editadas depois de enviadas.",
+      "Quem sai da empresa deixa de ver o chat na hora."
+     ]
+    },
+    {
+     "href": "/app/radar",
+     "nome": "Radar",
+     "resumo": "Quem esfriou e ainda está aberto — o que corre risco de morrer sem resposta.",
+     "papel": "viewer",
+     "oQueE": "Mostra as demandas abertas que esfriaram e podem morrer sem resposta. A tela não envia nada: serve para você decidir em quais conversas agir primeiro.",
+     "comoUsar": [
+      "No alto, as três contagens mostram quantas demandas estão em cada nível: \"crítico\", \"em risco\" e \"em voo\".",
+      "Cada linha mostra o selo do nível (\"Crítico\", \"Em risco\" ou \"Em voo\"), o título, o nome do contato, há quanto tempo está parada (\"parado há 5h\" ou \"parado há 3d\") e quem é o dono: \"Com atendente\", \"Agente: nome\", \"Assistente na conversa\" ou \"Sem dono\".",
+      "Na linha, \"Assistente retorna em…\" significa que a IA já tem um retorno agendado. \"Sem próximo passo agendado\" significa que nada foi combinado com aquele cliente e vale agir.",
+      "Clique na linha para abrir a conversa. Se a demanda não tem conversa, o clique abre o funil.",
+      "O botão \"Assumir\" da linha tira a conversa da IA e passa a você, sem precisar abrir. Ele só aparece quando existe conversa e ainda não há um atendente humano como dono.",
+      "Quando a demanda tem um compromisso na agenda, a linha mostra \"Ver compromisso\", que abre a Agenda naquele horário.",
+      "Nas caixas amarelas do alto aparecem \"demandas abertas sem próximo passo\". Se a empresa usa propostas, também aparecem \"propostas vencidas sem retomada\" e \"propostas esperando revisão\"."
+     ],
+     "cuidados": [
+      "Quando tudo está em dia, a tela mostra \"Nenhuma demanda em risco\".",
+      "\"Em voo\" não é problema: quer dizer que a IA já agendou um retorno.",
+      "Esta tela só avisa. Para falar com o cliente, abra a conversa em Conversas."
+     ]
+    },
+    {
+     "href": "/app/agenda",
+     "nome": "Agenda",
+     "resumo": "O que está marcado, com quem, e quem atende — seu e da equipe.",
+     "papel": "viewer",
+     "oQueE": "Mostra o que está marcado, com quem e quem atende, para você e para a equipe. Dá para marcar, remarcar, cancelar e registrar se o cliente compareceu. Agendamentos fazem parte de todos os planos, a partir do Essencial.",
+     "comoUsar": [
+      "Troque a visão com os botões \"Dia\", \"Semana\" e \"Mês\". As setas mudam o período e \"Hoje\" volta ao dia de hoje. O filtro de pessoas mostra só a agenda de um colega, e \"Todos\" volta a mostrar todos.",
+      "Para marcar, clique em \"Novo agendamento\" (ou num horário livre da grade). Primeiro escolha \"Quem será atendido\" (um cliente da base). Se o horário for só seu, escolha o compromisso pessoal, sem cliente.",
+      "Se houver mais de um \"Tipo de agendamento\", escolha o tipo (cada um mostra a duração em minutos). Preencha, se quiser, \"E-mail do convidado\" e \"Observação\" (os dois são opcionais; a observação aparece na descrição do compromisso).",
+      "Escolha o dia no calendário e o horário livre na lista, e clique em \"Confirmar\". A tela responde \"Marcado.\" e oferece \"Ver na agenda\" e \"Marcar outro\". Se precisar de um horário fora dos publicados, use o campo \"Outro horário\" e o botão \"Usar\": a agenda só recusa se o horário já estiver ocupado.",
+      "Para ver ou mudar um compromisso, clique nele. Ali você confirma (\"Confirmar horário\"), cancela e registra o resultado com \"Compareceu\" ou \"Faltou\". Esses dois botões só ficam ativos depois do horário marcado.",
+      "Para cancelar, escreva o motivo em \"Motivo do cancelamento\" e clique em \"Cancelar agendamento\". Sem o motivo, o botão fica desativado. Também dá para cancelar pelo histórico da agenda.",
+      "O histórico da agenda tem as abas \"Próximos\", \"Aguardando confirmação\", \"Passados\" e \"Cancelados\". Os itens têm botões como \"Confirmar\", \"Remarcar\" e \"Cancelar\".",
+      "Para ver nesta agenda também os compromissos do Google, use \"Conectar Google\" no cartão da agenda. Os horários já ocupados no Google aparecem como \"Ocupado\"."
+     ],
+     "cuidados": [
+      "Só marca quem tem papel de atendente ou superior. Quem só visualiza vê a agenda, sem o botão \"Novo agendamento\".",
+      "Sem nenhum tipo de agendamento cadastrado o botão fica desativado, com o aviso \"Cadastre um tipo de agendamento para começar\". Os tipos são criados em Configurações, na tela \"Tipos de agendamento\".",
+      "Se aparecer \"Você ainda não publicou seus horários de atendimento\", ninguém consegue marcar com você, nem o agente de IA. Os horários são configurados em Equipe, na aba \"Atendimento\" (o aviso tem o link \"Configurar meus horários de atendimento\").",
+      "A ligação com o Google depende de a instalação ter as credenciais do Google cadastradas. Se não tiverem, a tela avisa que a agenda funciona normalmente, só não troca compromissos com o Google. Quem instalou o sistema é quem resolve isso.",
+      "Se o cliente pediu para não receber mensagens, a tela avisa que o agendamento fica sem lembrete automático e que é preciso combinar por outro meio."
+     ]
+    },
+    {
+     "href": "/app/templates",
+     "nome": "Respostas rápidas",
+     "resumo": "Scripts salvos para responder mais rápido, seus ou da equipe.",
+     "papel": "viewer",
+     "oQueE": "Aqui ficam as respostas prontas que você usa nas conversas, pessoais ou compartilhadas com a equipe. Na tela elas se chamam templates.",
+     "comoUsar": [
+      "Clique em \"Novo template\".",
+      "Preencha \"Título\" (até 80 caracteres) e \"Mensagem\" (até 4096 caracteres). Em \"Atalho (opcional)\" você escolhe uma palavra curta para achar a resposta depois.",
+      "Para personalizar com o nome do cliente, escreva {{nome}} (nome completo) ou {{primeiro_nome}} na mensagem. Eles são trocados pelo nome do contato na hora de usar.",
+      "Gerentes e administradores veem a opção \"Compartilhar com a equipe\". Marcada, a resposta fica disponível para todos. Sem marcar, ela é só sua.",
+      "Clique em \"Criar template\" (ou \"Salvar\" ao editar). Na lista, o selo mostra se a resposta é \"Pessoal\" ou \"Compartilhado\".",
+      "Para usar, abra uma conversa em Conversas e digite \"/\" no campo de mensagem. Aparece a lista; escreva parte do título ou do atalho para filtrar e clique na resposta. O texto entra no campo para você revisar e enviar.",
+      "Para mudar ou apagar, use os ícones de editar e excluir da linha. A exclusão pede confirmação e não pode ser desfeita."
+     ],
+     "cuidados": [
+      "A resposta rápida só preenche o campo de mensagem. Nada é enviado até você apertar Enter ou o botão de enviar.",
+      "Se o contato não tem nome, o {{nome}} fica escrito como está. Confira antes de enviar.",
+      "Cada pessoa edita e exclui as próprias respostas. As compartilhadas só podem ser mudadas por gerente ou administrador.",
+      "Não confunda com os \"Templates da Meta\", que existem em Conexões, na aba \"API Oficial (Meta)\". Aquilo são modelos aprovados pela Meta para canais oficiais; esta tela é só de respostas rápidas."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crm",
+   "nome": "CRM",
+   "telas": [
+    {
+     "href": "/app/prospecting",
+     "nome": "Prospecção",
+     "resumo": "Busque empresas e conduza abordagens graduais com IA.",
+     "papel": "admin",
+     "oQueE": "Busca empresas de um segmento e região e pede para a IA abordar essas empresas aos poucos pelo WhatsApp, acompanhando quem responde.",
+     "comoUsar": [
+      "Clique em \"Configurar busca\" e cole a \"Chave da Apify\"; depois \"Salvar chave\". Sem essa chave a busca não funciona.",
+      "Em \"1. Encontrar empresas\", preencha \"Público ou segmento\" e \"Cidade ou região\", defina \"Até quantas empresas\" e o \"Teto da busca (US$)\" e clique em \"Buscar empresas\". A busca só pesquisa; nenhuma mensagem sai nessa etapa.",
+      "Quando a busca terminar, abra a campanha em \"Suas campanhas\". Em \"2. Preparar a abordagem\", escolha um agente de IA publicado, a \"Conexão de saída\" (o número de WhatsApp), o \"Funil\" e as etapas.",
+      "Escreva \"O que a IA deve oferecer e como iniciar\" e \"Quando considerar o cliente qualificado\".",
+      "Defina o \"Máximo em 24 horas\" e o \"Intervalo mínimo (minutos)\" entre abordagens.",
+      "Preencha a \"Referência da avaliação de legítimo interesse\" e clique em \"Iniciar abordagens com IA\".",
+      "Em \"3. Acompanhar resultados\", veja cada empresa e o progresso dela (Encontrado, Na fila, Abordado, Respondeu, Qualificado). \"Abrir no Inbox\" leva à conversa.",
+      "Para parar novas abordagens, use \"Pausar abordagens\"; para continuar, \"Retomar fila\"."
+     ],
+     "cuidados": [
+      "Esta tela só aparece quando o módulo de disparo em massa está ligado na instalação. Ele normalmente fica desligado: mandar mensagem para quem nunca falou com a empresa pode fazer o cliente perder o número de WhatsApp conectado por QR code. Se o menu não mostra Prospecção, é por isso.",
+      "Só quem tem papel de administrador abre a tela; os outros são levados para o Inbox.",
+      "A busca usa o saldo da conta Apify do próprio cliente. A quantidade encontrada pode ser menor que o limite pedido.",
+      "O botão \"Iniciar abordagens com IA\" fica desligado se não houver agente publicado ou se nenhum número estiver conectado (funcionando).",
+      "Depois que a campanha começa, a configuração fica travada.",
+      "\"Encontrado\" não é \"Qualificado\": a qualificação depende do que for confirmado na conversa."
+     ]
+    },
+    {
+     "href": "/app/kanban",
+     "nome": "Funis",
+     "resumo": "Seus funis de venda — clique em um para abrir o quadro de clientes.",
+     "papel": "viewer",
+     "oQueE": "É a lista dos seus funis de venda. Aqui você cria, renomeia, reordena, arquiva e abre cada funil para ver o quadro de cards. Também importa leads de uma planilha.",
+     "comoUsar": [
+      "Para criar um funil, clique em \"Novo funil\", digite o nome (por exemplo Consultas, Obras, Matrículas) e clique em \"Criar funil\". Se ainda não houver nenhum, o botão é \"Criar meu primeiro funil\".",
+      "Para abrir o quadro, clique no nome do funil. Lá, o botão \"Novo Lead\" cria um card, informando título, etapa, valor e fechamento previsto.",
+      "Para mover um card de etapa, arraste o card para outra coluna do quadro. O botão com o menu \"Ações do lead\" no card também permite \"Editar\", trocar o \"Responsável\" e \"Levar para outro funil\".",
+      "Para fechar um negócio, abra \"Ações do lead\" no card e escolha \"Marcar como ganho\" ou \"Marcar como perdido\". Ao perder, escolha o \"Motivo\" na lista e, se quiser, escreva um detalhe.",
+      "Para renomear um funil, clique em \"Renomear\", mude o nome e clique em \"Salvar\". Use as setas para subir ou descer o funil na lista.",
+      "\"Tornar padrão\" define o funil em que os contatos novos entram.",
+      "Para tirar um funil de uso, clique em \"Arquivar\" e confirme. Ele sai da lista, mas o histórico é guardado. Os arquivados ficam em \"Funis arquivados\", de onde dá para \"Tirar do arquivo\" ou \"Excluir de vez\".",
+      "Para trazer leads de uma planilha, clique em \"Importar planilha\", escolha o \"Funil de destino\" e \"Escolher o arquivo CSV\". Use \"Baixar planilha modelo\" para ver as colunas. Os leads entram na primeira etapa aberta do funil.",
+      "Para criar, renomear ou arquivar as colunas (etapas) do funil, e mudar o vocabulário, vá em Etapas do funil (Configurações do CRM)."
+     ],
+     "cuidados": [
+      "Criar, renomear, reordenar, arquivar e excluir funis exige papel de gerente ou superior. Quem tem papel menor vê a lista e abre o quadro, mas não vê esses botões. Importar planilha está disponível a partir do papel de atendente.",
+      "O plano limita a quantidade de funis (os números de cada plano estão na seção Planos; os da conta dele, em \"Sobre este cliente\"). Passando do limite, a criação é recusada com a mensagem pedindo upgrade.",
+      "O funil padrão não pode ser arquivado. A tela mostra a explicação quando algo impede (por exemplo, formulário ou automação apontando para o funil).",
+      "\"Excluir de vez\" não tem volta e só funciona em funil que nunca recebeu negócio. Se já recebeu, a exclusão é recusada e o funil continua arquivado. Na dúvida, arquive.",
+      "O botão \"Funil de clientes\" só aparece quando a regra \"Clientes pela agenda\" está ligada em Configurações › Tipos de agendamento.",
+      "Importação de planilha aceita só arquivo CSV.",
+      "Excluir um card apaga o card e o histórico de atividades dele; o contato e as conversas continuam. Não dá para desfazer."
+     ]
+    },
+    {
+     "href": "/app/campaigns",
+     "nome": "Campanhas",
+     "resumo": "Fale com uma lista de contatos que você escolhe, no ritmo do número.",
+     "papel": "viewer",
+     "oQueE": "Permite mandar a mesma mensagem de WhatsApp para uma lista de contatos escolhida por filtros, no ritmo do número, e acompanhar quem recebeu e respondeu.",
+     "comoUsar": [
+      "Clique em \"Nova campanha\", dê um \"Nome da campanha\" e escolha o número em \"Enviar pelo número\".",
+      "Em \"Base legal do envio\", marque \"Consentimento\" ou \"Interesse legítimo\" (neste caso informe a \"Referência da avaliação (LIA)\").",
+      "Em \"Público\", escolha pelo menos um critério: etiquetas, tempo sem falar, funil e etapa. Clique em \"Ver quantas pessoas\" para conferir quantos podem receber e quantos ficam de fora.",
+      "Escreva a \"Mensagem\". Os botões de variáveis, como o nome do contato, inserem o campo no texto. Quem não tiver o dado usado na mensagem fica fora da lista.",
+      "Em \"Quem responder\", escolha em qual funil e etapa o card nasce e qual agente atende a resposta. Em branco, vale o padrão do número.",
+      "Ajuste o \"Ritmo desta campanha\" (intervalo, máximo por dia e por hora, janela de horário) e clique em \"Salvar rascunho\". Nada é enviado nesta hora.",
+      "Na tela da campanha, use \"Preparar lista\" para montar a lista, \"Enviar teste\" para mandar a um contato escolhido, e depois \"Iniciar envio\" (com confirmação) ou \"Agendar\".",
+      "Acompanhe em \"Na lista\", \"Enviadas\", \"Entregues\" e \"Responderam\". Dá para \"Pausar\", \"Retomar\" ou cancelar.",
+      "Em \"Configuração\" ficam os textos salvos, a lista de exclusão (números que nenhuma campanha alcança) e os padrões de ritmo."
+     ],
+     "cuidados": [
+      "Esta tela só aparece quando o módulo de disparo em massa está ligado na instalação. Ele normalmente fica desligado, porque disparo em massa pelo WhatsApp conectado por QR code pode fazer o cliente perder o número. Se o menu não mostra Campanhas, é por isso.",
+      "Campanhas em massa fazem parte dos planos a partir do Impulso.",
+      "Cancelar é definitivo: quem ainda não recebeu não recebe mais e a campanha não volta a rodar.",
+      "A campanha pode ficar mais devagar que o ritmo do número, nunca mais rápida. O envio pode levar horas.",
+      "Só dá para editar a campanha enquanto ela é rascunho.",
+      "Se o contato pediu para parar de receber mensagens, ele conta em \"pediram para parar\" e não recebe."
+     ]
+    },
+    {
+     "href": "/app/campaigns/grupos",
+     "nome": "Grupos de contatos",
+     "resumo": "Junte contatos em grupos, una grupos e mande campanha para vários de uma vez.",
+     "papel": "manager",
+     "oQueE": "Junta contatos em grupos para mandar uma campanha para um ou vários grupos de uma vez. Cada grupo é uma etiqueta dos contatos.",
+     "comoUsar": [
+      "Para criar um grupo, use \"Criar grupo por planilha\": dê o \"Nome do grupo\", escolha a \"Planilha (.csv)\" com nome e telefone e clique em \"Importar\". Quem ainda não é contato vira contato.",
+      "Também dá para criar um grupo dando a mesma etiqueta a vários contatos na tela de Contatos.",
+      "Para unir grupos, marque os grupos com \"Selecionar\", escreva o \"Nome do grupo novo\" e clique em \"Juntar\". Os grupos de origem continuam.",
+      "Para mandar a campanha, marque os grupos e clique em \"Campanha para os selecionados\". A tela de nova campanha já abre com esses grupos no público.",
+      "\"Excluir grupo\" tira o grupo, mas os contatos continuam na sua lista."
+     ],
+     "cuidados": [
+      "Uma campanha aceita até 10 grupos. Se precisar de mais, junte alguns num grupo novo.",
+      "Quem está em mais de um grupo escolhido recebe a campanha uma vez só.",
+      "Esta tela só aparece para quem tem as campanhas liberadas."
+     ]
+    },
+    {
+     "href": "/app/contacts",
+     "nome": "Contatos",
+     "resumo": "As pessoas do outro lado da conversa e seu histórico.",
+     "papel": "viewer",
+     "oQueE": "Lista de todas as pessoas que falaram ou foram cadastradas na sua empresa. Cada contato tem uma ficha com dados, histórico (timeline) e acesso à conversa.",
+     "comoUsar": [
+      "Use a busca \"Buscar por nome, email ou telefone…\" e o filtro de \"Tag\" para achar alguém. \"Limpar filtros\" volta à lista inteira.",
+      "Para cadastrar, clique em \"Novo contato\" e preencha o \"Nome\" e pelo menos um identificador: \"Email\" ou \"Telefone (E.164)\", no formato +5511999998888. CPF e Tags são opcionais.",
+      "Para trazer uma lista, clique em \"Importar CSV\": arquivo .csv com cabeçalho e as colunas nome, telefone, email, cpf, nascimento e tags, até 500 linhas por arquivo. No Excel, use \"Salvar como\" → \"CSV UTF-8\".",
+      "Clique no nome de um contato para abrir a ficha, com as abas \"Visão geral\" e \"Timeline\". O botão \"Editar\" muda os dados.",
+      "Na linha do contato, o ícone de conversa abre a conversa dele no Inbox, ou inicia uma nova.",
+      "Se a mesma pessoa foi cadastrada duas vezes, clique em \"Duplicados\", escolha qual cadastro \"fica\" e clique em \"Juntar\".",
+      "Contato que pediu para não receber mais mensagens aparece com a marca \"Bloqueado\". Na ficha, administradores veem o botão \"Desbloquear\", que volta a permitir mensagens e pede confirmação."
+     ],
+     "cuidados": [
+      "Juntar contatos não tem como desfazer. Conversas, mensagens, negócios e histórico passam para o cadastro que fica.",
+      "Excluir um contato remove também a conversa associada, se houver, e não dá para desfazer.",
+      "A aba \"LGPD\" com o botão \"Anonimizar contato\" aparece só para administradores. Anonimizar é irreversível e bloqueia a edição do contato.",
+      "Contato com marca \"Anonimizado\" não pode mais ser editado."
+     ]
+    },
+    {
+     "href": "/app/companies",
+     "nome": "Empresas",
+     "resumo": "Cadastro B2B — razão social, CNPJ e decisores.",
+     "papel": "viewer",
+     "oQueE": "Cadastro de empresas clientes (B2B), com razão social, CNPJ e as pessoas que decidem a compra.",
+     "comoUsar": [
+      "Clique em \"Nova empresa\" e preencha ao menos um entre \"Razão social\", \"Nome fantasia\" e CNPJ. Depois clique em \"Criar\".",
+      "Use a busca \"Buscar por nome ou CNPJ\" para achar uma empresa na lista.",
+      "Clique na empresa para abrir a ficha: \"Dados cadastrais\", \"Pessoas / decisores\" e \"Telefones\".",
+      "Na ficha, o botão \"Enriquecer CNPJ\" busca os dados do CNPJ na BrasilAPI (situação, porte, endereço)."
+     ],
+     "cuidados": [
+      "Esta tela só existe quando o módulo de CRM para empresas (B2B) está ligado na instalação. Se o item Empresas não aparece no menu, o módulo está desligado.",
+      "Criar empresa exige papel de gerente ou superior. Quem só visualiza consegue ver a lista.",
+      "Os telefones mostrados na ficha são os das pessoas ligadas à empresa."
+     ]
+    },
+    {
+     "href": "/app/people",
+     "nome": "Pessoas",
+     "resumo": "Decisores e contatos ligados a empresas, com vários telefones.",
+     "papel": "viewer",
+     "oQueE": "Cadastro das pessoas ligadas a empresas (decisores), com vínculo empresarial e telefones.",
+     "comoUsar": [
+      "Clique em \"Nova pessoa\", escreva o \"Nome completo\" e clique em \"Criar\".",
+      "Use \"Buscar por nome ou e-mail\" para achar alguém.",
+      "Clique no nome para abrir a ficha e ver as empresas ligadas (\"Empresas\") e os telefones vinculados."
+     ],
+     "cuidados": [
+      "Esta tela só existe quando o módulo de CRM para empresas (B2B) está ligado na instalação.",
+      "Os telefones ficam em Contatos, não aqui: a ficha apenas mostra os telefones já vinculados.",
+      "Criar pessoa exige papel de gerente ou superior."
+     ]
+    },
+    {
+     "href": "/app/tasks",
+     "nome": "Tarefas",
+     "resumo": "O que ficou combinado, com prazo — e o que já venceu sem ninguém fazer.",
+     "papel": "viewer",
+     "oQueE": "Lista de tarefas da equipe, com prazo, prioridade e situação. Serve para registrar o que ficou combinado e ver o que venceu.",
+     "comoUsar": [
+      "Clique em \"Nova tarefa\", escreva \"O que precisa ser feito\" e, se quiser, \"Detalhes\", \"Prazo\" e \"Horário\".",
+      "Escolha a \"Prioridade\" (Baixa, Média, Alta, Urgente) e a \"Situação\" (Pendente, Em andamento, Concluída, Cancelada) e clique em \"Salvar\".",
+      "Alterne entre \"Lista\" e \"Calendário\" para ver por agrupamentos (Atrasadas, Hoje, Esta semana, Mais tarde, Sem prazo, Encerradas) ou por mês.",
+      "Use o seletor de situação (padrão \"Em aberto\") para filtrar. \"Atualizar\" recarrega.",
+      "Marque a caixinha da tarefa para \"Marcar como concluída\"; para reabrir, desmarque.",
+      "Use o lápis para editar e a lixeira para apagar; apagar pede um segundo clique em \"Confirmar\"."
+     ],
+     "cuidados": [
+      "Tarefa presa a um negócio aparece na linha do tempo dele.",
+      "Quem só visualiza vê as tarefas, mas não cria nem edita; isso exige papel de atendente ou superior.",
+      "Tarefa é lembrete interno da equipe, não é compromisso com cliente. Compromisso com cliente é da Agenda."
+     ]
+    },
+    {
+     "href": "/app/calls",
+     "nome": "Chamadas",
+     "resumo": "Histórico de ligações (voz por IA) com transcrição.",
+     "papel": "manager",
+     "oQueE": "Histórico das ligações de voz feitas ou recebidas pela IA, com quem era, duração e transcrição da conversa.",
+     "comoUsar": [
+      "Veja a tabela com data, direção (Entrada ou Saída), quem é, status, quem atendeu (IA ou Humano) e duração.",
+      "Clique em uma chamada para abrir os detalhes e ler a transcrição.",
+      "Para ligar, clique em \"Nova ligação\", digite o \"Número\" e clique em \"Ligar com IA\". A IA liga e conduz a chamada."
+     ],
+     "cuidados": [
+      "Ligar falando você mesmo ainda não está disponível: quem fala é a IA.",
+      "A telefonia é um módulo opcional da instalação. Sem ela instalada e configurada, não há ligações para mostrar e não dá para ligar.",
+      "Quando não há áudio detectado na chamada, a transcrição mostra \"(sem áudio detectado)\" ou \"Sem transcrição pra esta chamada\".",
+      "Exige papel de gerente ou superior."
+     ]
+    },
+    {
+     "href": "/app/cold-call",
+     "nome": "Cold Call",
+     "resumo": "Ligue para uma lista de leads, um por vez, com roteiro e resultado de cada ligação.",
+     "papel": "agent",
+     "oQueE": "Fila de ligações para prospectar: um lead por vez, com o roteiro ao lado. Cada resultado move o lead no funil de cold call sozinho.",
+     "comoUsar": [
+      "Na primeira vez, clique em \"Criar funil de cold call\" (pede papel de administrador). Depois use \"Como configurar\" para ver o passo a passo.",
+      "Importe a lista de leads pela planilha, no botão de importar da própria tela. Quem entrou aparece na fila.",
+      "Clique num lead e em \"Ligar\". Com o canal de voz do CRM pareado, a ligação sai pelo navegador; sem ele, pelo \"Discador do aparelho\".",
+      "Ao terminar, escolha o \"Resultado Cold Call\" (Não atendeu, Caixa postal, Follow-up, Pediu reunião, Não tem interesse, Número errado) e salve. Quem não atendeu volta para a fila.",
+      "Use a busca por nome ou telefone para achar um lead na fila."
+     ],
+     "cuidados": [
+      "Quem pediu para não ser incomodado (\"PARAR\") e contato anonimizado aparecem como \"Não ligar\" e não recebem ligação.",
+      "É um módulo opcional da instalação, desligado por padrão: quem administra o servidor liga em Administração › Sistema."
+     ]
+    },
+    {
+     "href": "/app/products",
+     "nome": "Produtos",
+     "resumo": "O catálogo da loja, com o preço que o atendente de IA responde.",
+     "papel": "viewer",
+     "oQueE": "Catálogo dos produtos da loja. É daqui que o atendente de IA tira o preço e as fotos quando um cliente pergunta.",
+     "comoUsar": [
+      "Clique em \"Novo produto\" e preencha \"Código\", \"Nome\" e \"Preço de venda\" (escreva assim: 5.499,00). \"Marca\", \"Categoria\" e \"Custo\" são opcionais.",
+      "Deixe marcado \"Controlar estoque deste produto\" e informe a \"Quantidade\", ou desmarque se for item sob encomenda ou fracionado.",
+      "Clique em \"Salvar produto\".",
+      "Para cadastrar vários de uma vez, clique em \"Baixar planilha modelo\", preencha e use \"Importar planilha\" (arquivo CSV). A tela mostra quantos foram novos, quantos atualizados e as linhas que não entraram.",
+      "Para ter fotos, clique em \"Fotos\" na linha do produto e depois \"Adicionar foto\". A primeira foto é a capa e é a ordem em que a IA envia as fotos; use as setas para reordenar.",
+      "Para parar de vender um produto, clique em \"Desativar\"; para voltar, \"Reativar\".",
+      "Use a busca \"Buscar por nome, código ou marca\" para achar um item."
+     ],
+     "cuidados": [
+      "Com o catálogo vazio, o atendente responde que não encontrou o produto, mesmo que a loja tenha.",
+      "Fotos: só JPG ou PNG, até 5 MB, no máximo 5 por produto.",
+      "O Custo serve para o atendente saber até onde pode negociar e não aparece para o cliente.",
+      "Produto sem controle de estoque aparece sempre como disponível para o atendente.",
+      "Cadastrar, importar, desativar e mexer em fotos exige papel de gerente ou superior; os demais só consultam.",
+      "A tela lista até 500 produtos."
+     ]
+    },
+    {
+     "href": "/app/imports",
+     "nome": "Importações",
+     "resumo": "Lotes CSV/XLSX de empresas, pessoas e telefones.",
+     "papel": "manager",
+     "oQueE": "Importa de uma vez uma planilha com empresas, pessoas, cargos, telefones e e-mails, e mostra o resultado de cada lote.",
+     "comoUsar": [
+      "Escolha o \"Arquivo\" (CSV ou XLSX) e clique em \"Importar\".",
+      "Ao terminar, a tela mostra o resumo do lote: quantas linhas deram certo, quantos conflitos e quantas falhas.",
+      "Na lista de lotes, veja \"Status\", \"Linhas\", \"Sucesso\", \"Conflitos\", \"Falhas\" e \"Data\". Clique em um lote para ver cada linha.",
+      "Dentro do lote, marque \"Só conflitos\" para ver apenas as linhas com conflito, junto com o erro de cada uma."
+     ],
+     "cuidados": [
+      "Esta tela só existe quando o módulo de CRM para empresas (B2B) está ligado na instalação. Para importar contatos comuns, use \"Importar CSV\" em Contatos; para leads, \"Importar planilha\" em Funis.",
+      "O arquivo precisa ser .csv ou .xlsx e ter no máximo 2 MB.",
+      "Exige papel de gerente ou superior."
+     ]
+    },
+    {
+     "href": "/app/proposals",
+     "nome": "Propostas",
+     "resumo": "Rascunhe, revise e envie propostas comerciais — do orçamento ao aceite.",
+     "papel": "viewer",
+     "oQueE": "Cria, revisa e envia propostas comerciais ao cliente, ligadas a um negócio, e acompanha se foram aceitas ou recusadas.",
+     "comoUsar": [
+      "Clique em \"Nova proposta\", escolha o \"Negócio (Lead)\", escreva o \"Título da proposta\" e, se quiser, a \"Validade da proposta\" e as condições. Clique em \"Criar e abrir editor\".",
+      "No editor, preencha as condições, a validade, o prazo e a forma de pagamento.",
+      "Adicione itens com \"Buscar produto no catálogo…\" ou \"+ Item à mão\", informando descrição, quantidade, preço e desconto. O total é calculado.",
+      "Escolha e confirme o \"Modelo do documento\"; sem isso o envio fica desligado. \"Preencher com a conversa\" tenta completar o que falta usando a conversa com o cliente.",
+      "Clique em \"Salvar\". Use \"Ver como o cliente recebe\" para conferir a prévia.",
+      "Clique em \"Enviar ao cliente\". Para desistir de um rascunho, \"Descartar rascunho\".",
+      "Depois de enviada, marque \"Marcar como aceita\" ou \"Marcar como recusada\" (com motivo opcional). \"Revisar esta proposta\" cria uma nova versão."
+     ],
+     "cuidados": [
+      "Comandas e propostas fazem parte dos planos a partir do Impulso.",
+      "Propostas só aparecem se o módulo estiver ligado na instalação e a empresa tiver ligado em Configurações › Propostas. Sem as duas coisas, a tela não existe.",
+      "Para criar proposta é preciso ter um negócio ativo com contato vinculado; sem isso a tela avisa \"Nenhum negócio elegível encontrado\".",
+      "Criar proposta exige papel de atendente ou superior; enviar e descartar exigem papel de gestor.",
+      "Se o preço de um item mudou no catálogo, a tela avisa; ao salvar, o preço do catálogo é aplicado.",
+      "Os modelos da proposta são cuidados em Configurações › Modelos de proposta."
+     ]
+    },
+    {
+     "href": "/app/comandas",
+     "nome": "Comandas",
+     "resumo": "O que foi feito, por quem, e quanto o cliente paga.",
+     "papel": "viewer",
+     "oQueE": "O balcão: você abre uma comanda, lança o que foi feito, e fecha com a forma de pagamento. Mostra também atendimentos que aconteceram e ainda não foram cobrados.",
+     "comoUsar": [
+      "Clique em \"Nova comanda\". Ela aparece na lista à esquerda com o número e a situação (Aberta, Finalizada ou Cancelada).",
+      "Clique na comanda para abri-la. Em \"Serviço\", escolha um serviço ou \"Avulso\", escreva a \"Descrição\", o \"Valor\" e clique em \"Incluir\".",
+      "Para tirar um item lançado errado, use \"Remover item\" na linha dele (só com a comanda aberta).",
+      "Para fechar, escolha a \"Forma de pagamento\" e clique em \"Finalizar\". Se a comanda tem cliente, dá para informar \"Pontos de fidelidade\".",
+      "Para desistir da comanda, clique em \"Cancelar comanda\".",
+      "Em \"Atendimentos sem comanda\", marque o que quer cobrar, escolha a forma de pagamento e clique em \"Faturar\".",
+      "Se uma comanda finalizada foi lançada errada, escreva o \"Motivo do estorno\" e clique em \"Estornar\"."
+     ],
+     "cuidados": [
+      "Comandas e propostas fazem parte dos planos a partir do Impulso.",
+      "Lançar itens, finalizar e faturar exige papel de atendente ou superior; estornar exige gerente ou superior; quem só visualiza consulta.",
+      "A forma de pagamento precisa ter conta de destino. Se não tiver, a tela avisa e é preciso definir em Configurações › Financeiro.",
+      "O botão \"Finalizar\" só liga depois de escolher a forma de pagamento.",
+      "Item de atendimento sem preço no serviço aparece com \"sem preço no serviço\"."
+     ]
+    },
+    {
+     "href": "/app/settings/tenant/pipelines",
+     "nome": "Etapas do funil",
+     "resumo": "As colunas de cada funil, o vocabulário do negócio e os motivos de perda.",
+     "papel": "manager",
+     "oQueE": "É onde se configura cada funil: as colunas (etapas), para onde o agente de IA leva o card em cada passo do atendimento e, para administradores, vocabulário, campos e motivos de perda.",
+     "comoUsar": [
+      "Em \"Etapas deste funil\", renomeie uma etapa clicando no nome, digitando o novo e saindo do campo (ou Enter).",
+      "Para criar uma coluna, clique em \"Acrescentar etapa ao fim\", digite \"Nome da nova coluna\" e clique em \"Criar\".",
+      "Para mudar a ordem, use as setas de \"Mover\" a coluna para trás ou para frente.",
+      "Em \"O que acontece nesta coluna\", escolha \"Aqui o cliente fecha\" (a venda), \"Aqui o cliente desiste\" (a perda) ou \"Nada especial\". A chance de fechamento da coluna vai de 0 a 100.",
+      "Marque \"Avisar a equipe na Central quando um negócio entrar aqui\" se quiser ser avisado quando um card chegar naquela etapa.",
+      "Para tirar uma coluna do quadro, clique em \"Arquivar\". Se houver negócios nela, escolha para qual etapa eles vão e confirme em \"Mover os negócios e arquivar\".",
+      "Em \"Para onde o card vai em cada passo\", escolha a etapa de cada passo do atendimento (ou \"Não mover o card\") e clique em \"Salvar estas escolhas\".",
+      "Administradores veem \"Vocabulário e campos\": mudam os nomes Lead, Deal, Won e Lost, cadastram \"Motivos de perda\" e \"Motivos de ganho\" (separados por vírgula), criam campos do lead com \"Adicionar campo\" e clicam em \"Salvar vocabulário e campos\"."
+     ],
+     "cuidados": [
+      "Cada funil precisa de uma etapa de fechamento e uma de perda. A marcação muda de lugar, não se apaga: marcar uma desmarca a que estava antes.",
+      "Arquivar uma coluna não apaga o histórico, mas não dá para trazer a coluna de volta por esta tela.",
+      "Não dá para arquivar uma coluna que o agente usa em algum passo sem antes mudar o mapeamento. A tela avisa e leva ao mapeamento.",
+      "Os negócios de uma coluna arquivada não podem ir para a etapa de fechamento nem de perda.",
+      "A tela é para gerentes ou superiores; o bloco \"Vocabulário e campos\" só aparece para administradores.",
+      "O vocabulário muda só alguns textos do quadro (como a contagem na barra de seleção); botões como \"Marcar como ganho\" continuam com o mesmo nome.",
+      "Para criar um funil novo, use a tela Funis, não esta.",
+      "O plano limita a quantidade de funis (os números de cada plano estão na seção Planos; os da conta dele, em \"Sobre este cliente\")."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "nome": "Agente de IA",
+   "telas": [
+    {
+     "href": "/app/ai/montar",
+     "nome": "Montar meu atendimento",
+     "resumo": "Escolha o seu ramo e criamos o agente de IA e o chatbot prontos, como rascunho.",
+     "papel": "admin",
+     "oQueE": "Atalho para começar rápido: você escolhe o seu ramo (barbearia, manicure, clínica, cabeleireira, dentista, pet shop, estética, tatuagem, farmácia ou imobiliária) e o sistema cria, de uma vez, o agente de IA com as instruções prontas e o chatbot com o menu pronto.",
+     "comoUsar": [
+      "Abra “Montar meu atendimento”, no grupo “Agente de IA”, e clique no seu ramo.",
+      "Confira ou troque o “Nome do agente”.",
+      "Se quiser, preencha “Profissionais” e “Serviços” (ou “Especialidades” e “Tatuadores”, conforme o ramo), separando por vírgula. Esses nomes entram no menu do chatbot e no texto do agente. Deixando em branco, ficam os nomes genéricos para trocar depois. Farmácia e imobiliária não têm esses campos.",
+      "Se quiser, em “Adaptar ao seu negócio com IA (opcional)”, escreva o nome da empresa, os serviços, os horários, o endereço e o jeito de falar, e clique em “Adaptar com IA”. A IA escreve a parte “Sobre a empresa” e o texto completo aparece em “Instruções do agente (revise antes de criar)”, onde você pode corrigir o que quiser. “Voltar ao texto pronto” desfaz.",
+      "Clique em “Montar agente e chatbot”.",
+      "Quando terminar, aparece “Pronto! Seu atendimento foi montado”. Use “Revisar o agente” e “Revisar o chatbot” para ler os textos, trocar os nomes de profissionais e serviços e ajustar o que for da sua empresa.",
+      "No agente, escolha o número de WhatsApp e publique. No chatbot, salve e ligue o botão “Desligado”. Só depois disso eles passam a responder."
+     ],
+     "cuidados": [
+      "Tudo nasce como rascunho: o agente sem número de WhatsApp e o chatbot desligado. Nada responde sozinho antes de você publicar e ligar.",
+      "Os ramos de saúde (clínica, dentista, estética e farmácia) já saem com a regra de não dar orientação de saúde e passar a conversa para a equipe. Mesmo assim, leia o texto antes de publicar.",
+      "O limite de agentes depende do plano. Se o limite já foi usado, a tela mostra o aviso e não cria o chatbot.",
+      "Se o agente for criado e o chatbot não, o agente fica e a tela avisa; crie o chatbot depois em Chatbots, escolhendo o mesmo modelo.",
+      "A adaptação com IA tem um limite de 5 por dia para a empresa (contando as últimas 24 horas); a tela mostra quantas restam. Ela só escreve a parte “Sobre a empresa”: as regras de segurança do ramo ficam iguais. A IA usa só o que você escreveu, então confira se não ficou nada errado. Se o limite acabar, o texto pronto do ramo continua disponível.",
+      "A tela é só para administradores."
+     ]
+    },
+    {
+     "href": "/app/ai/agents",
+     "nome": "Agentes",
+     "resumo": "Quem atende por você: instruções, modelo, ferramentas e publicação.",
+     "papel": "manager",
+     "oQueE": "Aqui você cria e cuida dos agentes de IA: assistentes que conversam com seus clientes no WhatsApp, entendem o que a pessoa quer e respondem sozinhos, seguindo as instruções que você escreve.",
+     "comoUsar": [
+      "Clique em “Novo agente”. Se quiser um ponto de partida, escolha em “Qual é o objetivo deste agente?” entre Atendimento, Vendas, Suporte ou Agendamento e clique em “Aplicar modelo inicial”. Ele preenche nome, instruções e capacidades, e você revisa tudo antes de salvar.",
+      "Em “Quem é este agente”, preencha o “Nome” (obrigatório) e, se quiser, a “Descrição”. A “Ordem de preferência (0 a 1000)” só importa se mais de um agente puder atender a mesma conversa: o de número maior tenta primeiro. Com um agente só, deixe como está.",
+      "Em “Jeito de falar”, escolha o tom (Amigável, Direto, Persuasivo para vendas ou Formal): o exemplo mostra como ele responderia. Escolha também os emojis e o tamanho das respostas. Em “Quando mandar o link”, cole o link (pagamento, agenda, catálogo), diga o que ele é e escolha o momento: só quando o cliente pedir, quando mostrar interesse, junto com o preço ou depois de tirar as dúvidas. O botão “Colocar nas instruções” escreve isso no fim das instruções, onde você vê e pode editar. Para mudar depois, ajuste o quadro e clique em “Atualizar nas instruções”.",
+      "Em “As instruções dele”, escreva como o agente deve atender: quem ele é, o que o negócio vende, o tom de voz e quando chamar uma pessoa. Precisa de pelo menos uma frase e cabe até 20.000 caracteres (o contador aparece ao lado).",
+      "Em “Estilo de resposta”, ligue “Responder em várias mensagens curtas (como uma pessoa digita)” se quiser que a resposta saia em vários balões em vez de um bloco só. Dá para definir o “Tamanho máximo por bolha (80–4000)”.",
+      "Em “O que o agente pode fazer”, ligue as capacidades por pacotes, como “Atender e responder”, “Vender e mover o funil”, “Não perder o cliente” e “Passar para um humano”. As capacidades de efeito que não dá para desfazer não ligam com o pacote: precisam ser ligadas uma a uma. Quem prefere detalhar usa “Escolher uma a uma (modo avançado)”.",
+      "Em “Quando ele entra em ação”, decida o que faz o agente responder: dá para marcar “Não responder em grupos”, “Só atender em horário de funcionamento” (com fuso, início, fim e dias) e “Só responder quando a mensagem falar de algo específico (opcional)”.",
+      "Em “O que ele consulta antes de responder”, marque os materiais que o agente pode ler (eles são cadastrados em IA › Conhecimento). Em “Por qual número ele atende”, escolha o “Número conectado”. Em “Passar para uma pessoa” e “Pedir ajuda sem sair da conversa” você decide quando ele chama a equipe.",
+      "Clique em “Criar agente” (na primeira vez) ou em “Salvar rascunho” (nas próximas). O que você salva fica como rascunho: ainda não atende cliente.",
+      "Abra a aba “Teste”, escreva uma mensagem em “Mensagem do cliente (sample)” e clique em “Executar teste”. Você vê a resposta, as ferramentas que o agente usaria e as verificações da resposta. Nenhuma mensagem é enviada ao WhatsApp. A aba só fica disponível depois que existe uma versão salva.",
+      "Quando estiver satisfeito, clique em “Publicar” (ele mostra o número da versão, como “Publicar v1”) e confirme. A versão publicada é a que atende de verdade. Um selo na lista mostra “Publicado” ou “Rascunho”.",
+      "Para ele responder de verdade, o número precisa estar conectado: se o botão de publicar estiver bloqueado, a tela escreve o motivo logo abaixo (por exemplo, falta escolher o número ou o número está desconectado). Conecte o número em Conexões e volte aqui.",
+      "Na lista de agentes, o menu de três pontinhos de cada cartão permite “Editar”, “Duplicar”, “Renomear”, “Pausar” (ou “Despausar”) e “Arquivar”. Na página do agente, “Operação do agente” escolhe entre “Assistido: revisar antes de enviar” (a IA só sugere e uma pessoa aprova o envio) e “Automático: responder com as regras do agente”. O botão “Pausar automático” para as respostas automáticas sem perder a versão publicada.",
+      "As outras abas da página do agente ajudam a acompanhar: “Capacidades” (o que ele já usou), “Execuções” (cada atendimento que ele fez), “Histórico” (todas as versões, com “Diff” para comparar e “Reverter” para voltar a uma anterior) e “Propostas” (melhorias que o assistente sugere para si mesmo)."
+     ],
+     "cuidados": [
+      "Agente de IA é diferente de chatbot. O agente conversa de forma livre, entende o que o cliente escreve e responde com as próprias palavras, e por isso tem custo de IA (aparece em IA › Uso e orçamento). O chatbot (menu Chatbots) segue um fluxo de passos que você desenha, sem IA e sem custo de IA.",
+      "O limite de agentes depende do plano (os números de cada plano estão na seção Planos; os da conta dele, em \"Sobre este cliente\"). Agentes arquivados não contam. Ao atingir o limite, criar ou duplicar mostra o aviso para mudar de plano (Configurações › Plano e cobrança) ou arquivar um agente.",
+      "Quem é gerente consegue abrir e ver os agentes (o botão aparece como “Visualizar”), mas criar, editar, publicar, pausar e arquivar é só para administrador.",
+      "Neste sistema a empresa de IA, o modelo e a chave de acesso são da plataforma, então os campos “A inteligência que ele usa” e “Freios de segurança” não aparecem para o cliente. Se a tela avisar que “A inteligência artificial ainda não está pronta nesta conta”, o caminho é falar com o suporte.",
+      "O pacote “Organizar a operação” (agente que organiza o CRM sozinho) é do plano Impulso em diante. No Essencial, o agente só usa as capacidades desse pacote que também servem para vender e atender.",
+      "Há um teto de 27 capacidades ligadas por agente. Acima disso o agente erra na hora de escolher o que usar.",
+      "Agente arquivado não responde mais e a tela não oferece desarquivar. O agente padrão da organização não pode ser arquivado.",
+      "Sem número escolhido, o rascunho salva, mas o agente não atende. Se o agente é acionado por um roteador (IA › Roteadores), o campo de número não se aplica.",
+      "Os fluxos de follow-up só funcionam para esse agente se, na seção “Follow-up”, estiver ligado “Habilitar gatilhos automáticos de follow-up” e os fluxos publicados estiverem escolhidos. Follow-up automático é do plano Impulso em diante."
+     ]
+    },
+    {
+     "href": "/app/ai/followups",
+     "nome": "Follow-ups",
+     "resumo": "Como o agente retoma uma conversa que esfriou, para nenhuma morrer no silêncio.",
+     "papel": "manager",
+     "oQueE": "Follow-up é uma sequência automática de mensagens para retomar quem parou de responder, para nenhum interessado sumir sem ninguém perceber. Aqui você monta os fluxos e acompanha quem está na fila.",
+     "comoUsar": [
+      "Na aba “Fluxos”, clique em “Novo fluxo”, dê um nome (por exemplo, “Recuperação de carrinho abandonado”) e crie. O fluxo nasce como rascunho e abre no editor visual.",
+      "Se preferir não começar do zero, clique em “Começar de um modelo”. Em “Modelos prontos” você vê quantas mensagens o modelo manda, por quanto tempo acompanha e quando dispara. Alguns pedem a “Etapa do funil que dispara”. Clique em “Instalar”.",
+      "No editor, o painel “Adicionar nó” traz as peças: Gatilho, Aguardar, Condição, Classificar (IA), Resposta (texto), Repetir, Ação, Lembrete interno e Fim. Clique na peça (ou arraste) e ligue uma na outra, do Gatilho até o Fim.",
+      "Clique no botão do gatilho no topo para escolher o “Tipo de gatilho”: Manual, Silêncio, Etapa do funil, Falta confirmada pela equipe, Agente pediu ajuda, Cliente voltou, Lead criado ou Automação (Webhooks). Preencha o que ele pedir (por exemplo, os minutos de silêncio) e clique em “Salvar gatilho”.",
+      "Para mandar mensagem, use o nó “Ação”. Em “Como escrever a mensagem” escolha entre “Texto fixo”, “Mensagem escrita pela IA” e “Modelo de mensagem pronto”. Passadas 24 horas sem resposta do cliente, só chega um modelo aprovado no WhatsApp.",
+      "Use “Aguardar” para dar um tempo entre as mensagens e “Condição” para seguir por caminhos diferentes. Em “Política de handoff” escolha o que acontece quando uma pessoa assume a conversa: pausar, cancelar ou permitir.",
+      "Clique em “Salvar” e depois em “Publicar”. Se o fluxo for reprovado na validação, a tela destaca os nós que precisam de correção. Fluxo que não foi publicado não roda.",
+      "Para o agente usar o fluxo, abra o agente (IA › Agentes), vá na seção “Follow-up”, ligue “Habilitar gatilhos automáticos de follow-up” e escolha o fluxo em “Fluxos publicados”. Depois publique o agente.",
+      "Na aba “Fila” você vê quem está esperando: contato, fluxo, em que passo está, o “Próximo disparo” e o status. Dá para buscar pelo contato, filtrar por status e por fluxo, e cancelar um follow-up ou um retorno prometido pela IA com o botão “Cancelar”."
+     ],
+     "cuidados": [
+      "Follow-up automático é do plano Impulso em diante. No Essencial, o follow-up funciona só pelo chatbot: a tela de Follow-ups abre com um aviso, o fluxo começa à mão e usa mensagem de texto ou modelo, espera de tempo fixo e tarefa, e quem põe o contato nele é o card “Iniciar follow-up” do chatbot. O agente de IA, as automações e os gatilhos automáticos continuam do Impulso.",
+      "A tela é para gerentes e administradores.",
+      "Cancelar um follow-up na fila não tem como desfazer: a pessoa não recebe mais as mensagens daquele fluxo. Cancelar um retorno prometido avisa o agente de que você desmarcou.",
+      "“Excluir” um fluxo apaga também as inscrições e as versões dele, sem volta. No menu de cada fluxo existem ainda “Renomear” e “Duplicar”.",
+      "O gatilho por etapa do funil não é instantâneo: a entrada na fila leva poucos minutos. O gatilho “Agente pediu ajuda” pede que o fluxo comece por uma espera, para o cliente não receber duas mensagens ao mesmo tempo.",
+      "O botão “Desativar” para o fluxo e “Rollback” volta para a versão publicada anterior, quando existe."
+     ]
+    },
+    {
+     "href": "/app/ai/atendimento",
+     "nome": "Fluxos de atendimento",
+     "resumo": "Perguntas que a IA conduz durante a conversa, com as respostas guardadas na ficha do cliente.",
+     "papel": "manager",
+     "oQueE": "Fluxos de atendimento são roteiros de perguntas que a IA faz durante a conversa, uma por vez e em ordem, guardando cada resposta na ficha do cliente.",
+     "comoUsar": [
+      "Clique em “Novo fluxo de atendimento” e dê um nome. Ele nasce como rascunho e você cadastra as perguntas e a finalização no editor.",
+      "No Início, escreva as palavras-gatilho: quando a mensagem do cliente tiver uma delas, o roteiro começa sozinho. Ele também pode começar por uma intenção configurada em IA › Roteadores.",
+      "Adicione uma “Pergunta” para cada dado que quer coletar. Preencha a pergunta, a chave do campo (minúsculas e sem espaço, como cidade), o “Tipo da resposta” (texto livre, número, data, sim ou não, escolha numa lista ou CPF), se é “Obrigatória” e se vai “Permitir correção”.",
+      "Se quiser, adicione uma “Skill”, um procedimento da empresa que a IA usa naquele passo. Só dá para escolher entre as skills já instaladas em IA › Skills.",
+      "Ligue as caixas em linha, do Início ao “Fim”. No Fim, em “Ao concluir, o que fazer”, escolha o que acontece quando o cliente responde tudo.",
+      "Salve e publique. As respostas ficam nos campos do cliente e aparecem na ficha dele e na conversa."
+     ],
+     "cuidados": [
+      "Este recurso é um módulo opcional, desligado por padrão. Se a tela não aparece para você, ele não foi ligado nesta instalação. Peça ao suporte.",
+      "A IA só grava uma resposta que esteja escrita na mensagem do cliente. Se o cliente já disse o dado antes da pergunta, ela registra sem perguntar. O que o cliente já respondeu não é perguntado de novo.",
+      "O roteiro para quando uma pessoa assume a conversa, quando o cliente pede para parar e depois do prazo sem resposta (72 horas, se você não mudar).",
+      "Roteiro de atendimento só aceita as peças Pergunta, Skill e Fim. Para mandar mensagens de retomada, use IA › Follow-ups."
+     ]
+    },
+    {
+     "href": "/app/ai/routers",
+     "nome": "Roteadores",
+     "resumo": "Qual agente pega qual conversa, e quando o humano assume.",
+     "papel": "manager",
+     "oQueE": "O roteador entende o que o cliente quer e entrega a conversa para o agente certo. Só faz sentido quando você tem mais de um agente atendendo o mesmo número de WhatsApp.",
+     "comoUsar": [
+      "Clique em “Novo roteador” (ou “Criar meu primeiro roteador”), dê um nome e escolha o “Número de WhatsApp”. Clique em “Criar roteador”.",
+      "Na página do roteador, clique em “Intenção” (o botão com sinal de mais) para cada coisa que o cliente pode querer. Em cada intenção, preencha o “Nome da intenção” (por exemplo, quer comprar), o “Agente que atende”, e em “Quando escolher esta intenção” descreva em palavras simples quando ela vale.",
+      "Em “Frases de exemplo (opcional)”, digite frases reais que o cliente costuma mandar e aperte Enter. Quanto mais exemplos, mais o roteador acerta.",
+      "Em “Se nenhuma intenção casar”, escolha o “Agente de fallback”. Sem fallback, a conversa cai no atendimento padrão.",
+      "Em “Modelo que identifica a intenção” pode deixar “Automático”.",
+      "Ligue a chave de ativo (“Ativo — está roteando as conversas deste número”) e clique em “Salvar”.",
+      "Use o cartão “Testar classificação”: escreva uma frase de cliente e veja qual intenção foi escolhida, com que confiança e qual agente atenderia. O teste só funciona com o roteador ativo."
+     ],
+     "cuidados": [
+      "Só é possível ter um roteador ativo por número. O número não pode ser trocado depois de criado: para outro número, crie outro roteador.",
+      "Gerentes conseguem ver os roteadores. Criar, editar, ativar e excluir é só para administrador.",
+      "Cada intenção precisa de agente, nome e descrição, e dois nomes de intenção não podem ser iguais. A tela marca o que falta antes de deixar salvar.",
+      "Se a confiança da escolha ficar abaixo do mínimo, a conversa cai no atendimento padrão (o teste mostra isso).",
+      "Se um agente é acionado por roteador, o campo de número na tela do agente deixa de valer.",
+      "Com um agente só, você não precisa de roteador."
+     ]
+    },
+    {
+     "href": "/app/ai/credentials",
+     "nome": "Credenciais",
+     "resumo": "A chave do provedor de IA que os agentes usam para pensar.",
+     "papel": "manager",
+     "oQueE": "Lista as chaves de acesso a empresas de inteligência artificial (como OpenAI ou Claude) que a sua conta cadastrou. A chave fica guardada com segurança e nunca mais aparece na tela depois de salva.",
+     "comoUsar": [
+      "Clique em “Adicionar credencial”.",
+      "Escolha o “Provedor”, cole a “Chave” e, se quiser, dê um “Nome” (por exemplo, Chave da clínica). O link “Onde pegar a chave” explica onde gerar. Alguns provedores pedem também o “Endereço (base URL)”.",
+      "Clique em “Salvar e validar”. A conferência com o provedor acontece em segundo plano e o cartão mostra se a chave foi validada e quantos modelos ela libera.",
+      "No cartão da chave, use os ícones para “Editar credencial” (trocar o nome ou colar uma “Nova chave (opcional)”; em branco mantém a atual), “Revalidar credencial” e “Excluir credencial”."
+     ],
+     "cuidados": [
+      "Neste sistema a chave de IA dos agentes é da plataforma, configurada pelo dono da instalação. Você não precisa cadastrar chave aqui para os seus agentes funcionarem, e na tela do agente a escolha de empresa, modelo e chave nem aparece para o cliente.",
+      "A tela aparece para gerentes e administradores, mas só o administrador adiciona, edita ou exclui chaves.",
+      "Uma chave em uso por versões de agente não pode ser excluída. Para trocar a chave, use “Editar credencial”.",
+      "Se tiver dúvida sobre qual chave usar, fale com o suporte antes de mexer: chave errada ou inválida pode impedir um agente de responder."
+     ]
+    },
+    {
+     "href": "/app/ai/providers",
+     "nome": "Provedores",
+     "resumo": "Ligue o Jev para decisões rápidas e escolha qual inteligência atende cada parte do sistema.",
+     "papel": "manager",
+     "oQueE": "Mostra em quantos lugares o sistema usa inteligência artificial e qual modelo atende cada um. É uma tela técnica, para quem administra a conta.",
+     "comoUsar": [
+      "Veja o quadro “Provedores de IA”: ele lista os lugares onde a IA é usada e o modelo em uso em cada um.",
+      "Em “Modelo padrão”, escolha o “Provedor” e o “Modelo” e clique em “Salvar padrão” para trocar de uma vez todos os pontos que você não configurou individualmente.",
+      "Para ajustar um ponto específico, abra “Configuração avançada” do grupo, escolha o provedor, o modelo e a chave, e clique em “Salvar”.",
+      "Pontos marcados com “precisa de ferramentas” só aceitam modelos que usam ferramentas."
+     ],
+     "cuidados": [
+      "Esta tela aparece para gerentes e administradores, mas só o administrador salva mudanças. Se você não sabe o que trocar, deixe como está: neste sistema a inteligência dos agentes é definida pela plataforma.",
+      "O modelo de cada agente do cliente não é escolhido aqui: o ponto de atendimento usa o modelo definido na versão publicada do agente.",
+      "Se a tela avisar que você ainda não cadastrou a chave da sua IA principal, o atendimento continua usando a chave que veio na instalação.",
+      "Trocar o modelo padrão muda todos os pontos de uma vez. Prefira não mexer sem orientação do suporte."
+     ]
+    },
+    {
+     "href": "/app/ai/knowledge/sources",
+     "nome": "Conhecimento",
+     "resumo": "Os materiais que o agente consulta antes de responder sobre o seu negócio.",
+     "papel": "manager",
+     "oQueE": "É o acervo do que o agente sabe sobre o seu negócio: perguntas e respostas, políticas, tabelas de preço. O agente consulta esse material antes de responder, em vez de inventar.",
+     "comoUsar": [
+      "Clique em “Adicionar material”.",
+      "Em “Que tipo de material é”, escolha “Perguntas e respostas” (as dúvidas que se repetem, com a resposta pronta) ou “Documento” (política de troca, tabela de preços, manual).",
+      "Dê o “Nome do material”. Em Perguntas e respostas, escreva com uma linha “## Pergunta:” e uma linha “## Resposta:” por item, com uma linha em branco entre eles. Em Documento, envie um arquivo (PDF, Markdown, CSV ou texto, até 20 MB) ou cole o texto.",
+      "Clique em “Adicionar ao acervo”. O sistema prepara o material em segundo plano; quando fica pronto, o cartão mostra os “Trechos que o agente encontra”.",
+      "No cartão do material, use “Ver o que ele aprendeu”, “Preparar de novo” (se você mudou algo) ou “Arquivar” o que não vale mais. Se o material não foi aproveitado, “Por que não entrou” explica o motivo.",
+      "Depois, vá em IA › Agentes, abra o agente e, em “O que ele consulta antes de responder”, marque os materiais que ele pode usar. Salve e publique o agente.",
+      "O botão “Preparar tudo de novo” refaz o preparo de todos os materiais."
+     ],
+     "cuidados": [
+      "Cadastrar o material não basta: cada agente só lê o que foi marcado na tela dele.",
+      "PDF só de imagens escaneadas não tem letra para ler. Envie uma versão com texto selecionável. Planilha do Excel precisa ser salva como CSV antes.",
+      "Os tipos “Conversas anteriores” e “Catálogo de produtos” entram sozinhos pelo sistema e não são preenchidos aqui.",
+      "Se aparecer o aviso “Falta uma chave de embedding para o agente aprender o seu material”, o material fica esperando e não é preparado. Fale com o suporte.",
+      "Material arquivado não é consultado por nenhum agente, mas não é apagado.",
+      "Mantenha o texto atualizado: o agente responde com o que está no material."
+     ]
+    },
+    {
+     "href": "/app/ai/memory",
+     "nome": "Memória",
+     "resumo": "O que o agente já aprendeu sobre a sua operação e reaproveita.",
+     "papel": "manager",
+     "oQueE": "A memória guarda regras e aprendizados que todos os agentes da sua empresa seguem em qualquer conversa, como horário de atendimento e como tratar o cliente. Não é configuração de um agente só.",
+     "comoUsar": [
+      "Em “Documento da organização”, escreva as regras gerais, por exemplo: nunca prometa desconto sem confirmar com um humano, horário de atendimento, chamar o cliente pelo primeiro nome.",
+      "Clique em “Publicar versão”. Ela passa a valer para todos os agentes e a anterior fica guardada em “Histórico de versões”.",
+      "Para voltar a um texto antigo, clique numa versão do histórico e em “Restaurar como nova versão”; depois publique.",
+      "Em “Aprendizados”, clique em “Novo aprendizado” para registrar um fato ou uma correção pontual: um “Título” e o texto em “O que o agente deve saber”. Clique em “Salvar aprendizado”.",
+      "Os aprendizados aparecem com a origem (manual, anotado pelo agente ou aprendido automaticamente). Use “Arquivar” para tirar um da lista de ativos e “Reativar” para trazê-lo de volta."
+     ],
+     "cuidados": [
+      "Só administrador publica nova versão do documento. Gerente consegue ver a tela.",
+      "A memória vale para todos os agentes: não escreva nela o que só vale para um agente. Isso vai nas instruções do próprio agente.",
+      "Preços, prazos e políticas detalhadas ficam melhor no Conhecimento do que na memória."
+     ]
+    },
+    {
+     "href": "/app/ai/skills",
+     "nome": "Skills",
+     "resumo": "As ações que o agente pode executar sozinho durante o atendimento.",
+     "papel": "manager",
+     "oQueE": "Skills são habilidades especializadas que os agentes carregam só quando a conversa pede, como um procedimento de agendamento ou de resposta a objeção de preço. Você instala as prontas do catálogo ou envia a sua.",
+     "comoUsar": [
+      "Em “Catálogo”, veja as skills prontas e clique em “Instalar” na que quiser. Ela passa a valer para os agentes da organização.",
+      "Em “Skills instaladas”, veja o que já está ativo. O selo mostra se veio “do catálogo” ou se é “manual”.",
+      "Para adaptar uma skill, clique em “Editar”. Preencha a “Descrição (aparece no índice do agente)”, as “Palavras-chave de ativação (separe por vírgula)” e o “Corpo (o procedimento que o agente segue)”. A skill é carregada quando o cliente escreve uma dessas palavras.",
+      "Salve. Se errar, abra o “Histórico de versões” da skill e use “Restaurar” numa versão anterior.",
+      "Para usar uma skill sua, clique em “Enviar skill (.zip)”.",
+      "“Desinstalar” tira a skill dos agentes."
+     ],
+     "cuidados": [
+      "Skills são do plano Impulso em diante. No Essencial, instalar, enviar e editar são bloqueados.",
+      "A tela é para gerentes e administradores.",
+      "O corpo da skill tem um limite de linhas, mostrado no contador do editor, e não pode ficar vazio. A skill precisa de pelo menos uma palavra-chave e de uma descrição.",
+      "Mudou a skill, mudou para todos os agentes: ela vale para toda a organização."
+     ]
+    },
+    {
+     "href": "/app/ai/cases",
+     "nome": "Casos",
+     "resumo": "Os atendimentos que o agente conduziu, do início ao desfecho.",
+     "papel": "agent",
+     "oQueE": "Quando a IA esbarra em algo que só uma pessoa resolve, como aprovar um desconto, ela abre um caso aqui e continua conversando com o cliente enquanto espera a sua resposta.",
+     "comoUsar": [
+      "Na aba “Abertos” estão os casos que esperam alguém; em “Concluídos”, os que já foram resolvidos, cancelados ou repassados. O número ao lado de “Abertos” mostra quantos esperam.",
+      "Clique num caso à esquerda. À direita aparecem o contato, “O que o cliente precisa”, “Por que a IA travou” e a “Linha do tempo”.",
+      "Em “O que você quer fazer?”, escolha: “Concluí” (a IA avisa o cliente e encerra o assunto), “Preciso de info do cliente” (a IA pergunta ao cliente e o caso volta para você quando ele responder) ou “Não consigo — passar pra humano” (a conversa vira atendimento humano de verdade).",
+      "Escreva a resposta para a IA e clique em “Enviar”.",
+      "Se precisar entender melhor antes de decidir, use “Conversar sobre o caso” e “Pergunte antes de decidir” para fazer perguntas à IA sobre aquele caso."
+     ],
+     "cuidados": [
+      "Só dá para responder quando o caso está “Aguardando você”. Nos outros estados (“Aguardando o cliente”, “Concluído”, “Virou atendimento humano”, “Cancelado”) o painel fica desabilitado e explica o motivo.",
+      "O agente só abre caso se, na tela dele, estiver ligado “Deixar o agente pedir uma tarefa a alguém e seguir conversando”.",
+      "Caso não é passar a conversa para uma pessoa: o agente continua atendendo. Quem precisa que o agente largue a conversa usa a opção de passar para uma pessoa na tela do agente.",
+      "Para receber aviso no WhatsApp quando um caso abrir, o administrador configura em IA › Aviso no WhatsApp."
+     ]
+    },
+    {
+     "href": "/app/ai/inbox",
+     "nome": "Alertas",
+     "resumo": "O que a IA encontrou e precisa de uma decisão sua.",
+     "papel": "viewer",
+     "oQueE": "É a Central de avisos: tudo o que o assistente precisou escalar para a equipe, como conexões caídas, tarefas que falharam e atendimentos passados para humanos. No menu o nome é “Alertas”.",
+     "comoUsar": [
+      "Na aba “Abertos” veja o que espera por você. Os mais graves vêm primeiro; entre iguais, os mais recentes. Cada aviso tem uma marca: informativo, atenção ou crítico.",
+      "Leia o título, o texto e a orientação do aviso. Quando existe um botão ou link logo abaixo, ele leva direto para onde resolver.",
+      "Depois de resolver, clique em “Marcar resolvido”. Ele passa para a aba “Resolvidos”, onde dá para usar “Reabrir” se precisar.",
+      "Para limpar tudo de uma vez, clique em “Marcar todos resolvidos”."
+     ],
+     "cuidados": [
+      "Quem só pode visualizar enxerga os avisos, mas não consegue marcá-los como resolvidos. Isso é para atendentes, gerentes e administradores.",
+      "Marcar como resolvido não corrige o problema: só tira o aviso da fila. Resolva a causa primeiro."
+     ]
+    },
+    {
+     "href": "/app/ai/cases/avisos",
+     "nome": "Aviso no WhatsApp",
+     "resumo": "Receber no WhatsApp quando o assistente abrir um caso.",
+     "papel": "admin",
+     "oQueE": "Configura um número de WhatsApp da equipe para receber uma mensagem toda vez que o assistente abrir um caso e precisar de uma pessoa.",
+     "comoUsar": [
+      "Em “Conexão que envia os avisos”, escolha um dos seus números conectados. Só aparecem aqui os números que conseguem mandar mensagem a qualquer hora.",
+      "Em “Número que recebe os avisos”, digite o celular de quem vai receber, começando pelo código do país. Exemplo do Brasil: +55, DDD e o número.",
+      "Se quiser, em “Como chamar esse número (opcional)” escreva um nome, como Plantão da Ana.",
+      "Ligue “Receber avisos no WhatsApp” e clique em “Salvar”.",
+      "Clique em “Enviar aviso de teste” e confira se chegou no WhatsApp desse número.",
+      "Mais abaixo, “Últimos avisos enviados” mostra o que já foi mandado, e a seção “O aviso está adiantando o atendimento?” compara os casos em que o aviso chegou com os que ficaram sem."
+     ],
+     "cuidados": [
+      "A tela é só para administradores.",
+      "Mande o aviso por um número diferente do que recebe. A tela mostra o limite de mensagens do dia do número e se ele está em aquecimento.",
+      "O aviso é sobre casos abertos pela IA. Para outros alertas do sistema, olhe IA › Alertas."
+     ]
+    },
+    {
+     "href": "/app/ai/proposals",
+     "nome": "Propostas",
+     "resumo": "Melhorias que a IA sugere para si mesma, esperando sua decisão.",
+     "papel": "viewer",
+     "oQueE": "Lista os próximos passos que o assistente sugeriu para negócios do seu funil e que esperam a sua decisão. Aprovar e ignorar ficam registrados no negócio.",
+     "comoUsar": [
+      "Na aba “Aguardando decisão” cada linha mostra o negócio, o contato, a etapa do funil, há quanto tempo a proposta foi feita e o texto da sugestão.",
+      "Leia a sugestão e clique em “Aprovar” ou “Ignorar”.",
+      "Na aba “Já decididas” aparece o histórico: o que foi aprovado ou ignorado, por quem e quando."
+     ],
+     "cuidados": [
+      "Esta tela só registra a sua decisão no negócio. Ela não envia mensagem nem muda etapa sozinha: o passo sugerido continua sendo feito por você ou pela equipe.",
+      "Ignorar é uma decisão, não falta de decisão: fica registrado para o assistente não repetir a mesma sugestão.",
+      "Se a sugestão mudou enquanto você olhava, a tela avisa e pede para você ler a nova antes de decidir.",
+      "Só atendentes, gerentes e administradores decidem; quem só visualiza lê a lista.",
+      "Não confunda com a aba “Propostas” dentro de cada agente, que trata de sugestões de melhoria para o próprio agente."
+     ]
+    },
+    {
+     "href": "/app/ai/runs",
+     "nome": "Execuções",
+     "resumo": "O que a IA fez — e, quando falhou, o que aconteceu e o que fazer.",
+     "papel": "manager",
+     "oQueE": "Mostra o que a IA fez e, quando algo falhou, o que aconteceu e o que fazer. Serve para descobrir por que um agente parou de responder.",
+     "comoUsar": [
+      "No topo, veja o resumo: “Nenhuma falha” nas últimas execuções, ou quantas falharam.",
+      "Clique em “Ver só as falhas” para esconder as execuções que deram certo. Para voltar, clique em “Mostrando só as falhas”.",
+      "Em cada execução que falhou, leia “O que aconteceu” e “O que fazer”. A “Mensagem técnica do provedor” traz o texto bruto para o suporte, se precisar.",
+      "Para ver por agente, abra o agente e use a aba “Execuções”."
+     ],
+     "cuidados": [
+      "A tela é para gerentes e administradores.",
+      "Se a falha não tiver uma ação que você mesmo possa fazer, envie ao suporte o texto de “O que aconteceu”."
+     ]
+    },
+    {
+     "href": "/app/ai/usage",
+     "nome": "Uso e orçamento",
+     "resumo": "Quanto a IA consumiu e qual é o teto de gasto do mês.",
+     "papel": "manager",
+     "oQueE": "Mostra quanto a IA custou, quantos atendimentos fez, quanto demorou para responder e quantas vezes precisou chamar uma pessoa. Também define o orçamento mensal de IA.",
+     "comoUsar": [
+      "No topo, o cartão “Orçamento mensal de IA” mostra o gasto do mês atual contra o limite, quando há um. Os valores são em dólar.",
+      "Logo abaixo ficam os números dos últimos 30 dias: “Custo no período”, “Atendimentos com IA”, “Passaram para uma pessoa” e “Tempo de resposta”, seguidos de gráficos.",
+      "Use os filtros “Agente”, “Tipo de uso”, “De” e “Até” para olhar um agente ou um período específico.",
+      "Para definir o limite, o administrador clica em “Editar limite” e escolhe: “Só acompanhar” (a IA nunca para por gasto), “Me avisar ao passar de” uma porcentagem (aparece um aviso na Central de avisos e a IA continua respondendo) ou “Parar a IA ao chegar em” o valor.",
+      "Preencha o “Limite mensal (US$)” e, se quiser aviso, o “Avisar ao chegar em (% do limite)”. Clique em “Salvar”."
+     ],
+     "cuidados": [
+      "Só administrador edita o limite. Gerente vê os números.",
+      "Se você escolher “Parar a IA ao chegar em”, quando o gasto chegar lá a IA para de responder, e a conversa fica sem atendimento automático.",
+      "A parada começa a valer 72 horas depois de salvar, para você ver o aviso antes de alguma conversa parar. Existe a opção “Começar a valer agora, sem esperar as 72 horas”."
+     ]
+    },
+    {
+     "href": "/app/ai/chatbots",
+     "nome": "Chatbots",
+     "resumo": "Fluxos automáticos sem custo de IA — triagem, FAQ e desvios antes do agente.",
+     "papel": "manager",
+     "oQueE": "Chatbot é um fluxo automático de passos que você desenha no editor visual: mensagens, menus, perguntas, horários, transferência para a equipe. Responde no WhatsApp sem IA e sem custo de IA, bom para triagem e perguntas frequentes.",
+     "comoUsar": [
+      "Clique em “Novo chatbot” (ou “Criar primeiro chatbot”), dê um nome, escreva uma descrição se quiser e clique em “Criar e editar”.",
+      "Jeito mais rápido de responder comentários do Instagram ou da Página do Facebook: clique em “Comentou, recebe no direct”, ao lado de “Novo chatbot”. Escolha em quais publicações vale (todas, só a próxima que publicar ou as que marcar), as palavras, a resposta pública, a primeira mensagem com um botão e a entrega com o link. No Instagram, ligue “Só liberar para quem segue o perfil”: quem não segue recebe o pedido e o botão “Já estou seguindo”, e o sistema confere antes de liberar. Também dá para pedir o e-mail e mandar um lembrete a quem não responder. Clique em “Criar chatbot”, confira o desenho e ligue. Se o Instagram não informar se a pessoa segue, o link é liberado para ela não ficar presa. Não existe mensagem automática para quem apenas começou a seguir: o Instagram não oferece isso.",
+      "Para montar à mão a resposta a comentários do Instagram: crie o chatbot, clique em “Ver ideias de bot” e escolha “Comentou, recebe o link”. Clique no passo “Iniciar pelas redes sociais”, escolha a conta, em quais publicações vale e as palavras (ex.: quero). Troque o texto do último passo pelo seu link, salve e ligue. Quem comentou recebe uma mensagem só, até responder; por isso o fluxo começa com um botão. O mesmo passo também começa por comentário na live, resposta ou menção em story e pelo link que abre a conversa (Instagram e Telegram). Para mandar só a quem segue, use a ideia “Link só para quem segue”.",
+      "O editor abre com um passo “Iniciar por um canal”. Clique nele e, em “Número de WhatsApp”, escolha o número (ou “Qualquer número da empresa”). Em “Quando começar”, escolha “Em toda conversa nova” ou “Só quando a mensagem tiver uma palavra-chave” e digite as palavras.",
+      "Clique no botão de adicionar passo (“Adicionar passo”), ou arraste da lista, e escolha o que o fluxo faz em seguida. Tem busca em “Pesquisar passo”. Ligue um passo no outro puxando a linha de um ao outro.",
+      "Clique em cada passo para configurar no painel lateral. Os grupos de passos são: Início (por canal, automação ou manual), Condição (horários, dias da semana, mensagem contém, etiquetas, primeira conversa, valor e outras), Ação (enviar mensagem, enviar mídia, enviar template, pedir para escolher, pedir para digitar, enviar formulário, agendar horário, negócio no funil, transferir para a equipe, para um atendente ou para agentes de IA, editar etiquetas, campo do contato, criar nota, pedir avaliação, notificar atendente, fluxo de espera, entre outros), Finalização (finalizar conversa), Integrações (webhook) e Utilitários (bloco de notas).",
+      "Clique em “Salvar” (ou Ctrl+S). Há “Desfazer” (Ctrl+Z) e “Refazer” (Ctrl+Y), e o selo mostra “Alterações não salvas” ou “Tudo salvo”. A tecla Tab abre a lista de passos.",
+      "A lâmpada (“Ver ideias de bot”) traz fluxos prontos para começar: menu de atendimento, fora do horário, coletar dados, pesquisa de satisfação, agendar horário e triagem com o agente de IA. A ideia entra no quadro já ligada; depois é só ajustar os textos e salvar.",
+      "O botão “Organizar blocos automaticamente” arruma o desenho de cima para baixo, na ordem em que o fluxo anda.",
+      "Ao clicar num passo aparece uma barrinha em cima dele: “Ajuda” (abre do lado a explicação do passo e as variáveis que ele guarda), “Copiar Id”, “Duplicar bloco” (Ctrl+O ou Ctrl+P) e “Excluir”.",
+      "Clique em “Testar” para simular o fluxo: escreva a primeira mensagem como se fosse o cliente, clique em “Começar” e converse. “Recomeçar” reinicia o teste.",
+      "Quando estiver bom, ligue o botão “Desligado” no topo para “Ligado”. Se houver alterações, a tela salva antes. Aparece “Fluxo ligado: ele já responde no WhatsApp”. Para parar, desligue o mesmo botão.",
+      "Na lista, cada cartão mostra o status (Rascunho, Ativo ou Arquivado), se está Ligado ou Desligado e, quando houver, a nota média de satisfação dos últimos 30 dias."
+     ],
+     "cuidados": [
+      "Chatbot é diferente de agente de IA. O chatbot só segue o caminho que você desenhou, sem entender texto livre, e por isso não gasta IA. O agente de IA conversa livremente e tem custo de IA.",
+      "O limite de chatbots ligados depende do plano (os números de cada plano estão na seção Planos; os da conta dele, em \"Sobre este cliente\"). Dá para ter mais fluxos criados do que ligados.",
+      "Passos básicos (mensagem, mídia, menu, perguntar, horário, transferir, etiqueta, agendar, mover no funil, avaliação e finalizar) estão em todos os planos. O chatbot avançado é do plano Impulso em diante: webhook, condições da conversa, valor, aguardar, distribuir fluxo, bloquear e excluir contato, acionar outro fluxo, guardar em variável, enviar formulário, fluxo de espera e iniciar por automação. “Transferir p/ agentes de IA”, “Enviar template” e “Iniciar follow-up” estão em todos os planos. Na lista de passos eles aparecem com o selo “Plano Impulso”, e o fluxo que os usa não grava no Essencial.",
+      "Cada número só tem um chatbot de entrada ligado. Se você liga um que atende o mesmo número (ou “Qualquer número da empresa”) de outro já ligado, o outro é desligado.",
+      "Depois de terminar, o fluxo só recomeça na mesma conversa 6 horas depois.",
+      "“Transferir p/ agentes de IA” devolve a conversa ao agente de IA que atende aquele número, e ele responde a mensagem que o cliente acabou de mandar. Se não houver agente ligado no número, o fluxo segue pela saída “Sem agente de IA” (ligue ali um “Transferir para a equipe”). O chatbot em si continua sem custo de IA; o agente gasta como sempre.",
+      "“Enviar template” manda um modelo aprovado pela Meta e só funciona em número oficial (API da Meta). Em número conectado por QR Code não existe modelo: o fluxo segue por “Não enviado” e a conversa ganha uma nota com o motivo. Modelos com variáveis não aparecem na lista.",
+      "“Enviar formulário” faz as perguntas uma de cada vez e confere o tipo da resposta (texto, e-mail, número, data ou telefone). Pode gravar a resposta no nome, e-mail ou aniversário do contato. Não é o formulário nativo do WhatsApp (WhatsApp Flows); funciona em qualquer número.",
+      "“Fluxo de espera” liga ou desliga as mensagens de espera que os passos de transferir mandam enquanto ninguém da equipe responde. Quando um atendente aciona um fluxo, ou uma automação começa um, elas já param sozinhas; nesses fluxos, o passo serve para ligá-las de novo.",
+      "“Valor” compara uma resposta guardada, um campo do contato ou a última mensagem com um valor (que pode ter {{variavel}}). Maior e menor funcionam com número ou data.",
+      "No teste nada é enviado ao cliente. O webhook não é chamado: você escolhe se ele “Deu certo” ou “Falhou”, e as esperas podem ser puladas.",
+      "A tela é para gerentes e administradores."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "canais",
+   "nome": "Canais",
+   "telas": [
+    {
+     "href": "/app/connections",
+     "nome": "Conexões",
+     "resumo": "Seus números de WhatsApp: por QR ou canal oficial da Meta, com saúde, reconexão e templates.",
+     "papel": "admin",
+     "oQueE": "É onde você liga os números de WhatsApp da empresa ao CRM e vê se cada um está funcionando. O caminho normal para quem não é técnico é a aba \"Números por QR\": você escaneia um QR Code com o celular, como no WhatsApp Web.",
+     "comoUsar": [
+      "Abra Conexões (a aba \"Números por QR\" já vem aberta) e clique em \"Conectar novo WhatsApp\". Abre uma janela com o título \"Conectar novo WhatsApp\". Enquanto o código é preparado, ela mostra \"Preparando o código…\".",
+      "Na janela há duas formas: \"QR Code\" e \"Conectar por código\". Com o QR, no celular abra o WhatsApp, vá em \"Aparelhos conectados\", toque em \"Conectar um aparelho\" e aponte a câmera para o QR da tela.",
+      "Pelo código, escreva o telefone com código do país e DDD e clique em \"Gerar código\". No celular, vá em WhatsApp, \"Aparelhos conectados\", \"Conectar um aparelho\" e \"Conectar com número de telefone\", e digite o código mostrado. Se essa opção não aparecer no celular, use o QR Code.",
+      "Quando der certo, aparece \"Conectado!\" e a mensagem \"WhatsApp conectado!\". O número entra na lista com o selo \"Conectado\".",
+      "Se o QR expirar: o QR se renova sozinho enquanto a janela está aberta, então basta escanear o que estiver na tela. Se nada acontecer, feche a janela e abra de novo com \"Reconectar\" no cartão do número. Se o código de pareamento expirar, clique em \"Gerar outro código\" (há uma pequena espera entre um e outro).",
+      "Se o número cair (selo \"Caiu\" ou \"Parado\"), clique em \"Reconectar\" no cartão dele: o sistema tenta voltar sem pedir QR. Se a tela disser \"Este número foi desvinculado do WhatsApp. Para usá-lo de novo é preciso parear outra vez.\", clique em \"Gerar novo QR\" e escaneie de novo. O botão \"Atualizar saúde\" confere na hora o estado de todos os números.",
+      "O botão \"Grupos\" do cartão abre a lista de grupos do número. Cada grupo tem uma chave: ligada, o grupo aparece em Conversas para a equipe responder. Há campo \"Buscar grupo\", \"Ligar todos\" e \"Desligar todos\". Se o número saiu de um grupo, a lista avisa.",
+      "O botão \"Configurar acesso da IA\" de cada cartão define quando a IA pode responder naquele número (modo de teste com uma lista de telefones, IA pausada ou aberta ao público). O botão \"Proteção de envio\" ajusta os limites que protegem o número."
+     ],
+     "cuidados": [
+      "Só administradores abrem esta tela.",
+      "O plano limita quantos números de WhatsApp a empresa conecta (os números de cada plano estão na seção Planos; os da conta dele, em \"Sobre este cliente\"). Ao passar do limite, aparece \"O plano não permite adicionar outro WhatsApp. Confira Plano e cobrança.\"",
+      "Número ligado por QR usa uma conexão não oficial com o WhatsApp, e por isso o WhatsApp pode bloquear o número, principalmente se ele mandar muita mensagem de uma vez ou para quem não conhece a empresa. A \"Proteção de envio\" existe para reduzir esse risco (ritmo entre envios, teto diário, janela de horário e aquecimento de número novo), mas não elimina. Não prometa ao cliente que o número nunca será bloqueado.",
+      "A aba \"API Oficial (Meta)\" conecta o número pela API oficial. A API oficial é contratada à parte: sem a contratação, a aba mostra o aviso \"contratada à parte\" e o cliente fala com o suporte para ativar. As mensagens que a Meta cobra são pagas pelo cliente direto à Meta, na conta dele. Quando a administração da plataforma ligou o cadastro fácil, aparece nela o botão \"Conectar com a Meta\": abre a janela da Meta, a pessoa entra com o Facebook, escolhe ou cria a conta do WhatsApp Business e o número, e volta com o canal ligado, sem copiar código. Sem esse botão, a aba só tem a conexão técnica (ID da conta do WhatsApp Business, ID do número, token de acesso) e não deve ser apresentada como alternativa simples. O número usado na API oficial não pode estar ao mesmo tempo no WhatsApp do celular comum. Para o dia a dia, o caminho mais rápido continua sendo \"Números por QR\". A aba \"Redes sociais\" conecta Instagram, Messenger, Telegram e TikTok. Instagram: clique em \"Conectar Instagram\", entre na conta (precisa ser profissional, comercial ou de criador) e deixe todas as permissões marcadas; se a Meta pedir para escolher, marque o Instagram e também a Página do Facebook ligada a ele, senão os directs não chegam. Com a conta ligada, o botão \"Perguntas iniciais\" cria até 4 perguntas prontas para quem abre o direct pela primeira vez. Messenger: clique em \"Conectar Messenger\", entre com o Facebook de quem administra a Página e marque a Página da empresa. Telegram: no aplicativo, fale com o @BotFather, mande /newbot, copie o token e cole na tela. TikTok: só conta comercial ligada ao TikTok for Business. Se aparecer \"Em breve\" numa rede, a plataforma ainda está sendo liberada nela. Depois de conectar, libere quem a IA e o chatbot podem atender no quadro \"Acesso da IA\" da conta, porque ela começa em modo de teste. As mensagens entram em Conversas e viram card no funil. Regras das redes: no Instagram e no TikTok só dá para responder a quem escreveu nas últimas 24 horas, e não dá para começar conversa. As abas \"Provedor parceiro\", \"Telefone\" e \"Chamada de voz\" são canais à parte, que dependem do que a instalação tem ligado.",
+      "Canal novo começa em modo de teste: a IA não responde automaticamente até você autorizar telefones ou liberar o público em \"Configurar acesso da IA\". As mensagens continuam chegando em Conversas para a equipe. Se a IA não responde num número novo, confira o selo do cartão (\"IA pausada\", \"IA em modo de teste\", \"IA aberta ao público\").",
+      "Liberar a IA para o público pede uma confirmação (\"Liberar a IA para o público?\"), porque a lista de teste deixa de limitar as respostas.",
+      "Não compartilhe a mesma sessão com outro CRM. Para ligar o mesmo número em outro sistema, crie uma conexão separada por QR. Dois aparelhos vinculados recebem as mesmas mensagens e, se os dois tiverem atendimento automático, o cliente pode receber resposta em dobro.",
+      "Grupos: a IA nunca responde em grupo. Ao ligar grupos, o número passa a mandar ao sistema as mensagens de todos os grupos; só os ligados aparecem em Conversas e os outros são descartados. \"Ligar todos\" também liga grupos pessoais e de família, então prefira filtrar pela busca antes.",
+      "Excluir um número (ícone da lixeira) o desconecta do WhatsApp e tira da lista. A janela mostra o que está ligado a ele; conversas e histórico continuam guardados quando existirem. Para usar o número de novo é preciso conectar outra vez.",
+      "Se a tela avisar \"O serviço do WhatsApp não está configurado\", conectar, reconectar e excluir ficam desativados. Isso é da instalação, não do usuário: quem instalou o sistema precisa resolver.",
+      "Quem recebe as conversas de cada número é definido pelo link \"Configurar responsáveis por número\", no fim do cabeçalho da lista."
+     ]
+    },
+    {
+     "href": "/app/integrations/nuvemshop",
+     "nome": "Nuvemshop",
+     "resumo": "Conecte a loja para trazer pedidos e clientes para dentro do CRM.",
+     "papel": "admin",
+     "oQueE": "Liga a loja da Nuvemshop ao CRM. Segundo a tela, a integração sincroniza pedidos, produtos e clientes, usando a autorização da própria Nuvemshop.",
+     "comoUsar": [
+      "Abra Nuvemshop (ela não aparece no menu lateral; use a busca do sistema, Ctrl+K ou ⌘K, e digite \"Nuvemshop\").",
+      "Quando ainda não está conectada, clique em \"Conectar com Nuvemshop\". Você é levado ao site da Nuvemshop para autorizar o aplicativo na sua loja.",
+      "Ao voltar, aparece \"Nuvemshop conectada com sucesso.\" e a tela passa a mostrar \"Conectado\", o número da loja, a data da última sincronização, os \"Escopos\" (o que o CRM pode ler) e \"Webhooks registrados\" (por exemplo, 8 / 8).",
+      "Para desligar a integração, clique em \"Desconectar\"."
+     ],
+     "cuidados": [
+      "Só administradores conectam ou desconectam. Para os demais, o botão fica desativado, com o aviso de que só administradores podem conectar integrações.",
+      "Se a tela mostrar \"Integração não configurada\", o aplicativo da Nuvemshop ainda não foi cadastrado na instalação. Isso é feito por quem instalou o sistema (com as credenciais do portal de parceiros da Nuvemshop), não pelo usuário.",
+      "Mensagens de erro na volta da autorização, como \"Sessão de autorização expirou. Tente novamente.\", pedem que você clique em \"Conectar com Nuvemshop\" de novo.",
+      "A tela só conecta e mostra o estado da ligação. Não explica o que acontece com cada pedido depois de sincronizado; para isso, não afirme além do que está aqui."
+     ]
+    },
+    {
+     "href": "/app/webhooks",
+     "nome": "Webhooks",
+     "resumo": "Avise outros sistemas quando algo acontecer aqui dentro.",
+     "papel": "manager",
+     "oQueE": "Serve para duas coisas: receber contatos de fora (landing pages e formulários, que viram leads no funil) e criar automações que agem sozinhas quando algo acontece. As abas são \"Receber dados\", \"Leads recebidos\", \"Automações\" e \"Atividade\".",
+     "comoUsar": [
+      "Na aba \"Receber dados\", clique em \"Criar primeira fonte\" (ou \"Nova fonte\"). Dê um \"Nome\", escolha o \"Funil de entrada\" e o \"Estágio de entrada\" e, se quiser, uma \"URL de obrigado\" para onde a pessoa vai depois de preencher o formulário. Clique em \"Criar fonte\".",
+      "Abra a fonte criada. Copie o \"Endereço da fonte\" ou o \"Formulário pronto para colar no seu site\" (\"Copiar formulário\") e cole no seu site. Cada envio vira um lead no funil. A seção \"Como conectar no seu caso\" explica WordPress/Elementor, Zapier/n8n, formulário próprio e as lojas Shopify, Yampi, WooCommerce, CartPanda, Wix, Kiwify, Cakto, Hotmart e Kirvano: cada aviso da loja (carrinho abandonado, Pix ou boleto gerado, pago) vira contato + negócio na etapa com o nome do evento, com produto, valor e link do checkout. A \"Chave de assinatura da loja\" confere os avisos da Shopify, Yampi, WooCommerce, Kiwify, Cakto, Hotmart e Kirvano. O passo a passo de cada loja está no guia de conectar a loja.",
+      "Para testar, use \"Enviar lead de teste\". Se funcionar, aparece \"Funcionou! Um lead de teste entrou no seu funil.\" e há o atalho \"Ver no Kanban\".",
+      "A aba \"Leads recebidos\" lista o que chegou, com filtros por fonte, resultado e período, e a busca por nome, telefone ou e-mail.",
+      "Na aba \"Automações\", clique em \"Nova automação\". Escolha o \"QUANDO\" (por exemplo, contato novo, lead mudou de etapa, mensagem recebida, horário marcado, aniversário, dias sem mensagem), as condições opcionais em \"SE\" e, em \"ENTÃO\", uma ou mais ações (enviar mensagem de WhatsApp, mensagem escrita pela IA, adicionar tag, atribuir a um atendente, criar tarefa interna, avisar outro sistema, entre outras).",
+      "Salve com \"Criar automação\". Ela nasce pausada: revise e use \"Ligar\" quando estiver pronta. \"Pausar\" interrompe na hora.",
+      "A aba \"Atividade\" mostra o que cada automação fez, com resultados como \"Sucesso\", \"Parcial\" e \"Falhou\". Quando uma execução falha, há o botão \"Reenviar\"."
+     ],
+     "cuidados": [
+      "Disponível para gerentes e administradores. Quem tem papel menor é levado de volta para Conversas.",
+      "Aviso de loja virtual (recuperação de carrinho, Pix e boleto) vale em todos os planos. Formulários, Zapier e os demais envios pedem o plano Impulso ou superior.",
+      "Fonte pausada deixa de aceitar novos envios. Reative com a chave \"Fonte ativa\".",
+      "Mensagens de automação respeitam a janela de envio e o limite diário configurados para o número em Conexões. Fora da janela, a mensagem espera o próximo horário. Números desconectados aparecem desabilitados na escolha.",
+      "A ação \"Mensagem escrita pela IA\" só deixa escolher agentes publicados. As ações de follow-up e de chatbot dependem de ter um fluxo publicado e ligado.",
+      "Excluir uma fonte ou uma automação não pode ser desfeito, e a automação excluída para de rodar na hora. Se só quiser parar por um tempo, use \"Pausar\"."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "analise",
+   "nome": "Análise",
+   "telas": [
+    {
+     "href": "/app/faturamento",
+     "nome": "Faturamento",
+     "resumo": "Quanto entrou, de que forma, e quanto cada pessoa tem a receber.",
+     "papel": "viewer",
+     "oQueE": "Responde à pergunta do fim do mês: quanto entrou, por qual forma de pagamento, quais serviços e clientes mais faturaram e quanto cada pessoa tem de comissão. Também serve para lançar entradas e saídas à mão.",
+     "comoUsar": [
+      "Escolha o período em \"De\" e \"Até\". Ao abrir, a tela mostra do primeiro dia do mês até hoje.",
+      "No alto estão os totais do período: \"Entrou\", \"Saiu\" e \"Saldo\", além de comandas finalizadas, valor faturado e \"Ticket médio\". Abaixo ficam as tabelas \"Por forma de pagamento\", \"Serviços que mais faturaram\", \"Clientes que mais gastaram\" e \"Comissão por pessoa\".",
+      "Para registrar um valor que não veio de comanda, use o formulário em \"Lançamentos do período\": escolha o \"Tipo\" (\"Saída\" ou \"Entrada\"), a \"Conta\", escreva a \"Descrição\", o \"Valor\" e a \"Data\", e clique em \"Lançar\".",
+      "Marque \"Já pago\" se o dinheiro já entrou ou saiu. Sem marcar, o lançamento fica como pendente. Na lista, um lançamento pendente tem o botão \"Pagar\" para marcá-lo como pago depois.",
+      "Para apagar um lançamento pendente use o ícone de remover. Os lançamentos que vêm de comanda aparecem com a indicação \"de comanda\"."
+     ],
+     "cuidados": [
+      "Lançar, pagar e remover lançamentos exige papel de atendente ou superior. Quem só visualiza vê os números, sem o formulário.",
+      "A lista \"Conta\" mostra as contas cadastradas em Configurações, na tela \"Financeiro\" (contas, formas de pagamento e classificação). Se ela estiver vazia, é preciso cadastrar uma conta lá antes de lançar.",
+      "\"Faturado\" soma as comandas finalizadas; \"Entrou\" soma os lançamentos pagos. Os dois números não precisam bater.",
+      "\"Comissão por pessoa\" vem dos itens das comandas finalizadas. Itens sem atendente aparecem como \"Sem responsável\".",
+      "Se a empresa usa mais de uma moeda, a tela avisa \"Moedas diferentes não se somam: cada uma tem o seu bloco\".",
+      "Os números de comandas dependem de as comandas estarem sendo usadas. Comandas fazem parte de \"Comandas e propostas\", disponível a partir do plano Impulso.",
+      "Esta tela não aparece no menu lateral; ela está no hub de Análise e na busca do sistema (Ctrl+K ou ⌘K)."
+     ]
+    },
+    {
+     "href": "/app/honorarios",
+     "nome": "Honorários",
+     "resumo": "O modelo de cobrança de cada caso e o calendário de parcelas.",
+     "papel": "viewer",
+     "oQueE": "Para escritórios que cobram honorários: registra o modelo de cobrança de cada caso (fixo, êxito ou misto) e o calendário de parcelas, e permite marcar cada parcela como paga.",
+     "comoUsar": [
+      "No formulário do alto, escolha o \"Modelo\": \"Fixo\", \"Êxito\" ou \"Misto\".",
+      "Preencha os valores que o modelo pede: \"Valor fixo\" (nos modelos Fixo e Misto) e \"% de êxito\" (nos modelos Êxito e Misto). \"Repasse ao advogado (%)\" e \"ID do lead (opcional)\" são opcionais. Clique em \"Criar contrato\".",
+      "O contrato aparece na lista \"Contratos\". Clique nele para ver as parcelas.",
+      "Em \"Parcelas\", preencha \"Número\", \"Vencimento\" e \"Valor\" e clique em \"Adicionar parcela\".",
+      "Para registrar um pagamento, escolha primeiro em \"Conta para receber o pagamento\" a conta onde o dinheiro entrou e depois clique em \"Pagar\" na parcela. Sem escolher a conta, o botão \"Pagar\" não funciona. A parcela passa de \"pendente\" para \"pago\"."
+     ],
+     "cuidados": [
+      "Depende de módulo opcional: o módulo de honorários precisa estar instalado na instalação. Se não estiver, a tela mostra um aviso no lugar dos contratos, e quem resolve é quem administra a instalação.",
+      "Também depende do plano: a tela está dentro do recurso \"Comandas e propostas\", disponível a partir do plano Impulso. Em plano abaixo, aparece a tela de recurso fora do plano.",
+      "Só gerentes e administradores criam contratos, adicionam parcelas e registram pagamentos. Os demais só consultam.",
+      "Os valores são mostrados em reais.",
+      "Esta tela não aparece no menu lateral; ela está no hub de Análise e na busca do sistema."
+     ]
+    },
+    {
+     "href": "/app/metrics",
+     "nome": "Desempenho",
+     "resumo": "Funil e performance por atendente nos últimos 30 dias.",
+     "papel": "viewer",
+     "oQueE": "Mostra como a operação está indo nos últimos 30 dias: o índice de atrito, a previsão de vendas, o funil por etapa e o desempenho de cada atendente. Quem não é gerente vê só o próprio funil e a própria performance.",
+     "comoUsar": [
+      "Gerentes e administradores podem escolher um atendente em \"Atendente\" (a opção \"Todos os atendentes\" mostra a equipe toda) para filtrar os números.",
+      "O bloco \"Atrito\" mostra quantas demandas foram encerradas nos últimos 30 dias, quantas ficaram sem resposta e quantas seguem abertas, e o que isso custou. Gerentes podem mudar em quantas horas de silêncio uma conversa passa a contar como perdida e clicar em \"Salvar\" (aceita um número inteiro de 1 a 2160).",
+      "O relatório \"Perdas\" (só gerentes) mostra por motivo, categoria e etapa de saída quantos negócios foram perdidos e o valor por moeda.",
+      "O bloco \"Previsão\" mostra, por mês e por moeda, o valor bruto e o valor ponderado dos negócios abertos, usando a chance de fechamento de cada etapa (ou a chance dada pela IA, quando existe).",
+      "O cartão \"Funil\" mostra quantos negócios abertos há em cada etapa. Em seguida vem a tabela \"Performance por atendente\" (ou \"Sua performance\"), com conversas, ganhos, perdidos e tempo médio da primeira resposta."
+     ],
+     "cuidados": [
+      "Relatórios completos e metas estão em todos os planos.",
+      "A \"Previsão\" avisa quando falta calibrar: etapas sem chance definida e negócios sem data prevista entram em avisos à parte.",
+      "Moedas nunca são somadas entre si.",
+      "O filtro por atendente não muda o bloco \"Atrito\", que é do sistema inteiro."
+     ]
+    },
+    {
+     "href": "/app/painel",
+     "nome": "Painel de atendimento",
+     "resumo": "Quem espera resposta, quem está em atendimento e quem foi atendido hoje, por número.",
+     "papel": "viewer",
+     "oQueE": "Mostra a operação de atendimento agora, em três colunas: quem está esperando resposta, quem está em atendimento e quem já foi atendido hoje. Atualiza sozinha a cada poucos segundos.",
+     "comoUsar": [
+      "Em \"Aguardando atendimento\" ficam os clientes que falaram por último, ou que a IA passou para a equipe e ninguém assumiu. Quem espera há mais tempo aparece em cima, com o tempo de espera em vermelho.",
+      "\"Em atendimento\" são as conversas em que a equipe ou a IA respondeu por último. \"Atendidos hoje\" são as encerradas desde a meia-noite, no fuso da empresa.",
+      "Escolha um número no seletor do alto para ver só as conversas dele. Clique em uma conversa para abri-la no Inbox.",
+      "O botão \"Casos da IA\" leva aos casos que a IA abriu e ainda estão abertos."
+     ],
+     "cuidados": [
+      "Cada lista mostra no máximo 100 conversas; quando há mais, a tela avisa.",
+      "Esta tela não aparece no menu lateral; ela está no hub de Análise e na busca do sistema."
+     ]
+    },
+    {
+     "href": "/app/vendas-da-loja",
+     "nome": "Vendas da loja",
+     "resumo": "Quem abandonou o carrinho, quem gerou Pix ou boleto e quem pagou na sua loja.",
+     "papel": "manager",
+     "oQueE": "Mostra os pedidos da sua loja: quem abandonou o carrinho, quem gerou Pix ou boleto e ainda não pagou, e quem pagou. Os dados vêm dos avisos da loja ligada em Webhooks e das cobranças que o agente de IA cria.",
+     "comoUsar": [
+      "Escolha o período: \"Últimos 7 dias\", \"Últimos 30 dias\" ou \"Últimos 90 dias\".",
+      "Cada cartão mostra quantos pedidos e quanto dinheiro há naquela situação. Clique no cartão para ver só aquelas pessoas; clique de novo para voltar a todas.",
+      "Na lista, \"Abrir conversa\" leva direto ao WhatsApp daquela pessoa. Quem ainda não tem conversa mostra \"Ver no funil\".",
+      "\"Carrinhos recuperados\" são as pessoas que abandonaram o carrinho e pagaram 30 minutos depois ou mais."
+     ],
+     "cuidados": [
+      "Só gerentes e administradores abrem esta tela.",
+      "Cada pedido aparece uma vez, na situação de hoje. O período conta pela última movimentação do pedido.",
+      "Algumas plataformas, como a Kiwify, não informam o valor no aviso: o pedido aparece na lista, mas não entra na soma em reais.",
+      "Esta tela não aparece no menu lateral; ela está no hub de Análise, na busca do sistema e em Webhooks, na parte de recuperação de vendas."
+     ]
+    },
+    {
+     "href": "/app/ads/campanhas",
+     "nome": "Vendas por campanha",
+     "resumo": "De qual campanha vieram os clientes e quantos compraram: Facebook, Instagram, Google, TikTok, Pinterest e Taboola.",
+     "papel": "manager",
+     "oQueE": "Mostra de qual campanha vieram as pessoas que chegaram no período e quantas compraram, em Facebook e Instagram, Google Ads, TikTok Ads, Pinterest Ads e Taboola Ads. Não precisa conectar conta de anúncios: a origem é o que o próprio CRM guarda quando a pessoa chega.",
+     "comoUsar": [
+      "Escolha o período: \"Últimos 7 dias\", \"Últimos 30 dias\" ou \"Últimos 90 dias\".",
+      "A tabela agrupa por plataforma e, dentro dela, por campanha, com \"Contatos\", \"Negócios\", \"Avançaram no funil\", \"Vendas\", \"Faturamento\" e \"Taxa de venda\". A campanha que mais vende aparece primeiro.",
+      "Para o TikTok, o Pinterest, o Taboola e o Google aparecerem, use o link rastreável em Configurações › Conversões › Links: cada link mostra o endereço pronto para cada plataforma, que já preenche o nome da campanha no clique. O anúncio de clique para o WhatsApp do Facebook e do Instagram é reconhecido sozinho."
+     ],
+     "cuidados": [
+      "Só gerentes e administradores abrem esta tela.",
+      "O período conta as pessoas que CHEGARAM nele; as vendas dessas pessoas contam em qualquer data.",
+      "Uma venda conta quando o negócio é ganho: marcado por você, pelo agente de IA, ou ao entrar numa etapa de venda ganha (como \"Pago\").",
+      "\"Sem campanha rastreada\" mostra quantas pessoas chegaram sem link rastreável nem anúncio: é o quanto do atendimento ainda não está sendo medido."
+     ]
+    },
+    {
+     "href": "/app/ads/meta",
+     "nome": "Meta Ads",
+     "resumo": "Quanto custou cada resultado das campanhas que trazem gente para cá.",
+     "papel": "manager",
+     "oQueE": "Mostra o desempenho das campanhas do Meta Ads que trazem gente para o CRM: quanto foi gasto, quantos resultados e quanto custou cada um. Os números são lidos da Meta na hora em que você clica em \"Atualizar\"; nada fica guardado aqui.",
+     "comoUsar": [
+      "Se a tela disser \"Nenhuma conta de anúncios conectada.\", clique em \"Conectar conta de anúncios\". Isso leva a Configurações, onde um administrador informa um token de acesso com permissão de leitura de anúncios.",
+      "Com a conta conectada, escolha a \"Conta de anúncios\" (se houver mais de uma) e o \"Período\": 7, 14, 30 ou 90 dias, ou \"Personalizado\" com as datas \"De\" e \"Até\".",
+      "Clique em \"Atualizar\" para buscar os dados da Meta. A tabela mostra cada campanha com \"Veiculação\" e colunas como \"Valor Gasto\", \"Resultado\", \"Custo por Resultado\", \"Impressões\", \"Alcance\", \"CPM\", \"CPC\", \"CTR\", \"Frequência\", \"Hook Rate\" e \"Connect rate\".",
+      "No rodapé da tabela aparece o período e \"lido em\" com a data e hora da leitura. Use isso para saber se o número está atualizado."
+     ],
+     "cuidados": [
+      "Só gerentes e administradores abrem esta tela; só administradores conectam a conta.",
+      "A tela mostra o custo de trazer a pessoa. O que aconteceu depois que ela chegou (conversa, venda) está em Desempenho.",
+      "Se a Meta recusar a leitura, a tela mostra o erro com um \"Código\" e uma \"Requisição\" para você passar ao suporte.",
+      "Evite clicar várias vezes em \"Atualizar\": cada clique consulta a Meta, que limita a quantidade de consultas. O botão fica desativado enquanto carrega.",
+      "Esta tela não aparece no menu lateral; ela está no hub de Análise e na busca do sistema."
+     ]
+    },
+    {
+     "href": "/app/activities",
+     "nome": "Atividades",
+     "resumo": "Relatório do que a equipe e os agentes fizeram no período: quanto, quem e de que tipo.",
+     "papel": "viewer",
+     "oQueE": "Relatório do que aconteceu na operação no período e de quem fez: a equipe, os agentes de IA ou o automático do sistema.",
+     "comoUsar": [
+      "Escolha o período no seletor: \"Últimos 7 dias\", \"Últimos 30 dias\" ou \"Últimos 90 dias\". Ao lado fica o total de acontecimentos.",
+      "Os três cartões \"A equipe\", \"Os agentes\" e \"Automático\" mostram quanto do total foi de cada origem.",
+      "O gráfico \"Quando\" mostra quantos acontecimentos houve por dia.",
+      "Em \"Quem fez\" e \"O que foi feito\" estão os rankings por pessoa ou agente e por tipo de acontecimento.",
+      "A \"Linha do tempo da operação\" lista cada acontecimento com data, tipo, quem fez e, quando há, o negócio ligado a ele. O nome do negócio é um link que abre o negócio."
+     ],
+     "cuidados": [
+      "A lista da linha do tempo mostra só os mais recentes. Quando há mais, a tela avisa \"A lista mostra só os mais recentes\" e diz o total do período.",
+      "Se não houve nada no período, a tela mostra \"Nada aconteceu neste período\", com o atalho \"Ver conversas\".",
+      "É um relatório de leitura: não dá para desfazer ou editar acontecimentos aqui."
+     ]
+    },
+    {
+     "href": "/app/ai/evolution",
+     "nome": "Evolução da IA",
+     "resumo": "Se o agente está melhorando, onde ele erra e o que falta ensinar.",
+     "papel": "manager",
+     "oQueE": "Mostra se o agente de IA está melhorando: o que ele aprendeu no período, o que fez com isso, o que mudou no resultado e o que ainda está travando.",
+     "comoUsar": [
+      "Escolha o \"Período analisado\" em \"De\" e \"Até\". Ao abrir, a tela mostra os últimos 30 dias.",
+      "O bloco \"O que seu agente aprendeu\" mostra \"Regras que você ensinou\", \"Melhorias que você aprovou\", \"Habilidades instaladas\" e a \"Linha do tempo do aprendizado\". Quando está vazio, há atalhos como \"Publicar uma regra\", \"Ver sugestões de melhoria\" e \"Instalar uma habilidade\".",
+      "O bloco \"O que ele fez\" mostra quantas vezes o agente usou cada recurso: \"Habilidades usadas\", \"Conversas encaminhadas\", \"Consultas aos seus materiais\", \"Habilidades mais usadas\" e \"Assuntos mais procurados\". Cada um tem atalhos para configurar, como \"Configurar um roteador\" e \"Publicar material\".",
+      "O bloco \"O que mudou no resultado\" mostra \"Negócios fechados pelo agente\", \"Negócios perdidos pelo agente\", \"Mudanças de passo no atendimento\", \"Casos que precisaram de uma pessoa\" e \"Custo da IA no período\".",
+      "O bloco \"O que está travando\" aponta o que está impedindo o agente de render mais."
+     ],
+     "cuidados": [
+      "Só gerentes e administradores abrem esta tela.",
+      "A tela só mostra números e leva às telas onde o agente é configurado. Para mudar o comportamento do agente, vá nas telas de agentes, memória, habilidades e roteadores.",
+      "Período curto ou agente novo deixa vários cartões vazios. Isso não é erro."
+     ]
+    },
+    {
+     "href": "/app/audit",
+     "nome": "Audit Log",
+     "resumo": "Quem fez o quê, quando — o histórico que não se apaga.",
+     "papel": "manager",
+     "oQueE": "É o histórico de quem fez o quê e quando dentro da conta. Os registros não podem ser apagados nem alterados por aqui.",
+     "comoUsar": [
+      "Use os filtros: \"Ação contém\" (por exemplo, lead.created), \"Tipo de recurso\" (por exemplo, contact) e as datas \"De\" e \"Até\".",
+      "A tabela mostra \"Quando\", \"Ator\" (quem fez), \"Ação\", \"Recurso\", o Request ID e o Metadata (detalhes técnicos do que mudou).",
+      "Se houver muitos registros, clique em \"Carregar mais\".",
+      "Para levar os registros do período para uma planilha, clique em \"Exportar CSV\"."
+     ],
+     "cuidados": [
+      "Só gerentes e administradores abrem esta tela.",
+      "\"Logs e auditoria\" está em todos os planos.",
+      "Se o filtro não achar nada, a tela mostra \"Nenhum log no período.\"",
+      "Os nomes de ação e de recurso são técnicos (em inglês). Para o relatório de atividade em linguagem do dia a dia, use Atividades.",
+      "Esta tela não aparece no menu lateral; ela está no hub de Análise e na busca do sistema."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "organizacao",
+   "nome": "Organização",
+   "telas": [
+    {
+     "href": "/app/settings/tenant/agenda",
+     "nome": "Tipos de agendamento",
+     "resumo": "O que se pode marcar, quanto dura, onde acontece e quem atende.",
+     "papel": "viewer",
+     "oQueE": "Aqui você cria e ajusta os tipos de agendamento (consulta, retorno, visita, reunião…): quanto dura cada um, onde acontece e quem atende. É isto que a Agenda e o agente de IA oferecem ao cliente na hora de marcar.",
+     "comoUsar": [
+      "Clique em “Novo tipo de agendamento”.",
+      "Preencha “Nome”, “Categoria” (Consulta, Procedimento, Retorno, Visita, Vistoria, Reunião, Call, Orçamento, Demonstração ou Outro) e “Duração (minutos)”.",
+      "Em “Onde acontece” escolha Presencial, Telefone, WhatsApp, Link de vídeo ou Google Meet.",
+      "Em “Quem atende” escolha a pessoa responsável. Se deixar “Definir depois”, o tipo é criado, mas não aparece para marcar até alguém ser definido.",
+      "Clique em “Criar tipo”.",
+      "Para mudar um tipo que já existe, clique em “Editar” na linha dele. Ali dá para ajustar “Duração”, “Quem atende” e “Preço padrão” (opcional, vira o valor sugerido na comanda), e ligar o aviso ao cliente pelo WhatsApp antes do compromisso (“Avisar o cliente antes do compromisso, pelo WhatsApp”, com “Adicionar lembrete” para mais de um aviso e “Mensagem deste lembrete” para escrever o texto). Depois clique em “Salvar”.",
+      "Para tirar um tipo de circulação sem apagar, use “Desativar”. “Reativar” traz de volta."
+     ],
+     "cuidados": [
+      "Só quem é gerente ou administrador cria e altera tipos. Quem tem papel menor só vê a lista.",
+      "Um tipo sem responsável não aparece para marcar. A linha mostra o aviso “sem responsável”.",
+      "Quem atende só tem horário para oferecer se publicou a jornada semanal dele na aba “Atendimento” da Equipe.",
+      "Nos textos dos lembretes dá para usar {{nome}}, {{titulo}}, {{dia}}, {{hora}} e {{endereco}}. Em branco, vale o texto padrão.",
+      "Esta tela também tem três opções da agenda: “Suas agendas Google” (escolher quais agendas suas contam como ocupadas; a conexão com a conta Google se faz pela própria Agenda), “Clientes pela agenda” (quem tem horário marcado ganha a etiqueta “cliente”; só administrador muda) e “Agenda dos colegas” (define se atendente mexe no compromisso de colega; só gerente ou administrador muda)."
+     ]
+    },
+    {
+     "href": "/app/agenda/avisos",
+     "nome": "Aviso de agendamento",
+     "resumo": "Receber no WhatsApp cada horário marcado, remarcado ou cancelado, e o resumo das 7h.",
+     "papel": "admin",
+     "oQueE": "Faz o sistema mandar, no WhatsApp do dono ou de quem você escolher, um aviso a cada horário marcado, remarcado ou cancelado, e um resumo do dia às 7h.",
+     "comoUsar": [
+      "Ligue “Receber avisos de agendamento no WhatsApp”.",
+      "Em “Número que recebe os avisos”, digite o celular que vai receber, começando pelo código do país (no Brasil: +55, DDD e o número).",
+      "Escolha o WhatsApp conectado que vai mandar os avisos. Se já existe o número do aviso de caso, dá para marcar “Usar o mesmo número do aviso de caso”.",
+      "Escolha se quer também o “Resumo do dia”.",
+      "Clique em “Salvar” e depois em “Enviar teste” para conferir se a mensagem chega."
+     ],
+     "cuidados": [
+      "Só o administrador mexe nesta tela. Ela vem desligada.",
+      "O teste manda uma mensagem de verdade e conta no limite diário do número. Salve antes de testar.",
+      "O número que recebe os avisos passa a ser só da equipe: o que ele mandar deixa de virar atendimento.",
+      "Se aparecer “Nenhum número conectado consegue mandar estes avisos”, conecte um WhatsApp em Conexões."
+     ]
+    },
+    {
+     "href": "/app/settings/tenant/proposals",
+     "nome": "Propostas",
+     "resumo": "Configure a validade padrão e condições para propostas comerciais.",
+     "papel": "manager",
+     "oQueE": "Liga as propostas comerciais para a sua empresa e define a validade e as condições que entram por padrão em toda proposta nova.",
+     "comoUsar": [
+      "Marque “Ligar propostas comerciais para esta organização”.",
+      "Em “Validade padrão (dias)” escreva por quantos dias a proposta vale (mínimo 1).",
+      "Em “Condições padrão” escreva o texto que deve aparecer em toda proposta, se quiser.",
+      "Escolha se quer receber aviso no WhatsApp da equipe quando a IA rascunhar uma proposta (“Avisar no WhatsApp da equipe quando a IA rascunhar uma proposta”).",
+      "Clique em “Salvar”.",
+      "Para mexer nos textos das propostas, use o link “Modelos de proposta”, no topo da tela."
+     ],
+     "cuidados": [
+      "É um módulo opcional da instalação. Se quem cuida da instalação não ligou, a tela não existe e dá “página não encontrada”.",
+      "O aviso no WhatsApp usa o número configurado em “Aviso no WhatsApp”. Sem esse número configurado e ligado, nada é enviado.",
+      "Gerar propostas depende do plano. Os recursos “Comandas e propostas” começam no plano Impulso.",
+      "Só gerente ou administrador abre esta tela."
+     ]
+    },
+    {
+     "href": "/app/settings/tenant/proposals/modelos",
+     "nome": "Modelos de proposta",
+     "resumo": "Personalize os modelos da plataforma ou crie os da sua empresa, inclusive a partir de uma proposta que você já usa.",
+     "papel": "manager",
+     "oQueE": "Os modelos de texto das propostas. Você usa o da plataforma como está, personaliza um deles, cria um do zero ou manda a proposta que a empresa já usa e a IA transforma em modelo.",
+     "comoUsar": [
+      "Para criar a partir de uma proposta que você já tem, envie o arquivo em “Arquivo da proposta” (PDF, .md ou .txt de até 5 MB). A IA divide em seções, troca por campos o que muda de cliente para cliente e abre o modelo para você revisar antes de salvar.",
+      "Para começar do zero, escreva um nome em “Novo modelo em branco” (por exemplo, “Locação por temporada”) e clique em “Criar”.",
+      "Em um modelo da plataforma, clique em “Personalizar” para fazer a sua versão. Em um modelo da empresa ou personalizado, clique em “Editar”.",
+      "No editor, ajuste “Nome do modelo” e “Para que serve (opcional)”. Cada seção tem “Título da seção” e “Texto da seção”, e pode ser marcada como “Obrigatória” ou “Só aparece se tiver dado”. Use “+ Seção” para acrescentar e as setas para subir ou descer.",
+      "Escreva {{campo}} no texto onde o valor muda de um cliente para outro. A lista “Campos usados” mostra o que o modelo vai pedir ao cliente.",
+      "Clique em “Salvar modelo”.",
+      "Para esconder um modelo da IA e do seletor, use “Não usar”. “Usar” volta a ligar."
+     ],
+     "cuidados": [
+      "Modelo da plataforma não se edita direto: primeiro “Personalizar”.",
+      "“Voltar ao modelo da plataforma” desfaz a personalização, e as próximas propostas deixam de usar suas mudanças. “Remover” apaga um modelo da empresa. As propostas já enviadas não mudam.",
+      "Um modelo com quase nenhum campo {{campo}} avisa que a IA não saberá o que perguntar ao cliente.",
+      "A tela só aparece se o módulo de propostas estiver ligado na instalação e a empresa tiver ligado propostas em “Propostas”. Só gerente ou administrador abre."
+     ]
+    },
+    {
+     "href": "/app/settings/tenant/financeiro",
+     "nome": "Financeiro",
+     "resumo": "Contas, formas de pagamento e como cada lançamento é classificado.",
+     "papel": "viewer",
+     "oQueE": "O cadastro do financeiro: as contas onde o dinheiro fica, as formas de pagamento, o plano de contas, as regras de comissão e os lançamentos que se repetem todo mês.",
+     "comoUsar": [
+      "Em “Contas”, escreva o “Nome da conta” (ex.: Caixa), escolha o tipo (Caixa, Banco ou Outra) e clique em “Adicionar conta”.",
+      "Em “Formas de pagamento”, escreva o nome (ex.: Pix), escolha a “Conta de destino” (onde o dinheiro entra quando a comanda é fechada, ou “Decidir depois”) e clique em “Adicionar forma”.",
+      "Em “Plano de contas”, escreva o nome (ex.: Serviços), escolha se é “Entrada” ou “Saída” e clique em “Adicionar plano”.",
+      "Em “Comissão”, escolha a “Pessoa” e/ou o “Serviço”, informe o “Percentual” e clique em “Adicionar regra”.",
+      "Em “Todo mês”, cadastre o que se repete (aluguel, internet, contador): nome, entrada ou saída, conta, valor e “Dia do mês”, e clique em “Adicionar”.",
+      "Para tirar um item de uso, clique em “Desativar” na linha dele. As regras de comissão e os lançamentos do mês têm o botão de remover (×)."
+     ],
+     "cuidados": [
+      "Qualquer pessoa da equipe vê a tela, mas só gerente ou administrador cadastra e altera.",
+      "O saldo que aparece nos relatórios é sempre a soma dos lançamentos. O valor inicial da conta é só o ponto de partida.",
+      "Na comissão, vence a regra mais específica: pessoa e serviço juntos ganham de só pessoa, que ganha de só serviço. Não vence o maior percentual. Sem nenhuma regra, a comissão é zero.",
+      "Lançamento recorrente nasce como conta a pagar, nunca como paga: o sistema sabe que vence, mas não sabe se você pagou. O dia do mês vai de 1 a 31; em mês mais curto, cai no último dia.",
+      "Esta tela só cadastra. O lançamento do dia a dia (comandas) é feito em outra tela do CRM."
+     ]
+    },
+    {
+     "href": "/app/settings/profile",
+     "nome": "Perfil",
+     "resumo": "Seu nome, idioma, fuso horário e avatar.",
+     "papel": "viewer",
+     "oQueE": "Os seus dados pessoais dentro do sistema: nome, idioma, fuso horário e foto. Vale só para você, não para a empresa.",
+     "comoUsar": [
+      "Em “Nome completo”, escreva como quer aparecer.",
+      "Em “Idioma”, escolha o idioma ou “Seguir o idioma da empresa”.",
+      "Em “Fuso horário”, escolha o seu.",
+      "Em “Avatar URL”, cole o endereço público de uma imagem, se quiser foto.",
+      "Clique em “Salvar”. Aparece “Perfil atualizado.”"
+     ],
+     "cuidados": [
+      "O e-mail aparece na tela, mas ainda não dá para trocá-lo (“Trocar email — em breve.”).",
+      "Subir um arquivo de foto também ainda não existe (“Upload de arquivo — em breve”). Só serve colar o endereço de uma imagem que já esteja na internet."
+     ]
+    },
+    {
+     "href": "/app/settings/security",
+     "nome": "Segurança",
+     "resumo": "Verificação em duas etapas, códigos de recuperação e sessões.",
+     "papel": "viewer",
+     "oQueE": "A segurança da sua conta: a verificação em duas etapas (um código de 6 dígitos do celular, além da senha), os códigos de recuperação e a saída de todos os aparelhos.",
+     "comoUsar": [
+      "Para ativar a verificação em duas etapas, clique em “Ativar” e depois em “Iniciar configuração”.",
+      "Abra um aplicativo autenticador no celular (Google Authenticator, 1Password, Authy ou Bitwarden), escaneie o QR code e digite o código de 6 dígitos que ele mostrar. Se não conseguir escanear, use “Não consegue escanear? Digite o código manual”.",
+      "Clique em “Confirmar” e guarde os códigos de recuperação que aparecem. Cada um serve uma única vez, para o caso de você perder o aplicativo.",
+      "Para gerar uma lista nova de códigos, clique em “Regenerar códigos de recuperação” e confirme. Os códigos antigos deixam de valer na hora.",
+      "Para sair de todos os aparelhos onde você está logado, clique em “Sair de todos os dispositivos” e confirme. Você precisará entrar de novo em cada um.",
+      "Administradores veem também “Exigir de quem administra”. Marcando, todo administrador da empresa passa a ser obrigado a configurar a verificação em duas etapas antes de usar o sistema."
+     ],
+     "cuidados": [
+      "A verificação em duas etapas é opcional. Por padrão ninguém é obrigado a usar. Cada pessoa liga a sua; o administrador pode, se quiser, exigir dos administradores da empresa.",
+      "Se o administrador da empresa ligou a exigência, quem é administrador não consegue desligar a própria verificação. A tela avisa: “Ela é obrigatória para administradores desta empresa”. O administrador pode desmarcar a regra em “Exigir de quem administra”.",
+      "Para desligar a sua verificação (botão “Desligar”), o sistema pede que você tenha acabado de informar o código de 6 dígitos nesta sessão. Se não, ele manda entrar de novo e informar o código.",
+      "A lista de sessões abertas ainda não existe (“em breve”). Por enquanto só dá para sair de todos os aparelhos de uma vez.",
+      "Os códigos de recuperação só podem ser gerados com a verificação ativada.",
+      "Se a instalação tiver a chamada de voz pelo WhatsApp, o bloco “Chamada de voz pelo WhatsApp” aparece aqui. Ligar exige ser administrador e marcar que leu o aviso: o WhatsApp pode entender isso como uso indevido e bloquear a conta inteira do número, não só as chamadas. Desligar desconecta o aparelho na hora."
+     ]
+    },
+    {
+     "href": "/app/settings/notifications",
+     "nome": "Notificações",
+     "resumo": "Por onde e sobre o quê você quer ser avisado.",
+     "papel": "viewer",
+     "oQueE": "Define sobre o que o sistema te avisa e por onde: aviso dentro do sistema e aviso do navegador (push). Também permite trocar os sons dos avisos da empresa.",
+     "comoUsar": [
+      "Na tabela, cada linha é um tipo de aviso: Nova mensagem, Lead atribuído a você, Lead ganho, Lead perdido, Você foi mencionado e Ligação recebida.",
+      "Ligue ou desligue “In-app” para o aviso aparecer dentro do sistema.",
+      "Ligue “Push” para o aviso aparecer na bandeja do computador ou celular. O navegador vai pedir permissão; é preciso aceitar.",
+      "Em “Sons dos avisos”, clique em “Ouvir” para escutar o som atual. Gerentes e administradores podem usar “Trocar som” (MP3, OGG ou WAV de até 1 MB) ou “Usar o do sistema”."
+     ],
+     "cuidados": [
+      "A coluna “Email” está desligada: avisos por e-mail ainda não existem.",
+      "As escolhas da tabela ficam salvas no navegador que você está usando. Em outro computador ou navegador, é preciso configurar de novo.",
+      "Se o navegador bloqueou as notificações, o Push não liga. Libere nas configurações do site e recarregue.",
+      "Sem as chaves de push configuradas no servidor, os avisos só aparecem com o site aberto. A tela mostra um aviso dizendo isso; quem cuida da instalação resolve.",
+      "Os sons são da empresa (dois tipos: “Etapa que avisa” e “Precisa de uma pessoa”) e tocam com o site aberto."
+     ]
+    },
+    {
+     "href": "/app/settings/aplicativo",
+     "nome": "App no celular",
+     "resumo": "Instale o sistema na tela de início do celular e receba os avisos.",
+     "papel": "viewer",
+     "oQueE": "Ensina a colocar o sistema na tela de início do celular, como um aplicativo, para abrir pelo ícone e receber os avisos mesmo com o navegador fechado.",
+     "comoUsar": [
+      "No Android, clique em “Instalar app”. Se o botão não aparecer, abra o menu do navegador (⋮) e escolha “Instalar app” ou “Adicionar à tela inicial”.",
+      "No iPhone, abra esta página no Safari, toque em “Compartilhar” e escolha “Adicionar à Tela de Início”.",
+      "Depois de instalar, abra pelo ícone novo, entre com seu e-mail e senha e ligue os avisos em Notificações."
+     ],
+     "cuidados": [
+      "No iPhone os avisos só funcionam no app aberto pela tela de início, com iOS 16.4 ou mais novo.",
+      "Dentro de outro aplicativo (como o WhatsApp) o navegador não instala: a tela pede para abrir no Chrome ou no Safari.",
+      "A instalação exige o endereço do sistema em HTTPS (o cadeado)."
+     ]
+    },
+    {
+     "href": "/app/team",
+     "nome": "Equipe",
+     "resumo": "Quem trabalha aqui, com qual papel e quanta conversa cada um aguenta.",
+     "papel": "viewer",
+     "oQueE": "Aqui você vê quem trabalha na empresa, convida gente nova, muda o papel de cada um e organiza o atendimento: quem recebe conversa, quanto aguenta e em quais horários.",
+     "comoUsar": [
+      "Para convidar, clique em “Convidar membros” (só administrador vê este botão). Escreva os e-mails, um por linha (até 20 por vez), escolha o papel e clique em “Enviar convites”.",
+      "O menu “Papel” traz: “Somente leitura” (só olha e não altera), “Atendente” (quem atende os clientes no dia a dia), “Gerente” (também configura atendimento, etiquetas, horários e outras áreas de gestão) e “Administrador” (também cuida de equipe, plano e cobrança, marca, chaves de acesso e dados da empresa). O padrão do convite é “Atendente”.",
+      "No convite, o bloco “Interface” deixa escolher quais áreas do menu a pessoa vai ver: perfil “Completa” ou “Simplificada”, ou “Personalizar áreas visíveis”. Isso muda o menu, não as permissões.",
+      "Na aba “Membros”, o administrador troca o papel de alguém no seletor da coluna “Papel” e muda o menu dele no botão da coluna “Interface”. Não dá para mexer no próprio papel; a linha mostra “você”.",
+      "Para tirar o acesso de alguém, abra o menu “Ações” da linha e escolha “Revogar acesso”. Para devolver, o mesmo menu mostra “Devolver acesso”.",
+      "Convites enviados ficam listados na mesma aba, em “Convites”, com status Pendente, Aceito, Expirado ou Revogado. Ali o administrador usa “Reenviar”, “Copiar link” e “Revogar”.",
+      "Na aba “Atendimento”, gerentes e administradores definem o “Modo de roteamento” (Manual, em que o atendente puxa da fila, ou Rodízio, em que o sistema distribui) e, em cada atendente, a “Capacidade”, a chave “Disponível” e o horário (botão do relógio, “Editar horário”).",
+      "No horário, escolha o “Fuso horário”, clique em “Adicionar janela” e informe o dia da semana, o início e o fim. Clique em “Salvar”."
+     ],
+     "cuidados": [
+      "Só administrador convida, muda papel e revoga. Gerente vê os convites pendentes e mexe na aba “Atendimento”.",
+      "O plano limita quantas pessoas a equipe pode ter. Convite pendente ocupa uma vaga até ser aceito, revogado ou expirar. Os números de cada plano estão na seção Planos; os da conta dele, em \"Sobre este cliente\". Agentes de IA não ocupam vaga. Se as vagas acabarem, o convite é recusado com a mensagem de que é preciso revogar um convite ou mudar de plano em Plano e cobrança.",
+      "Se o e-mail do convite não saiu, a coluna mostra “Não saiu”. Use “Copiar link” e mande o link à pessoa por outro meio.",
+      "Convidar quem já faz parte da empresa falha com “Já é membro desta organização.”",
+      "Trocar o menu de um membro que já existe (botão da coluna “Interface”) é o recurso “Permissões avançadas”, presente em todos os planos.",
+      "Sem janelas de horário, o rodízio aceita conversa a qualquer hora, mas a Agenda não oferece nenhum horário para marcar com aquela pessoa. A coluna “Horário” mostra “Não publicado”.",
+      "O modo “Balanceamento por carga” aparece como “em breve” e não pode ser escolhido.",
+      "Quem é atendente e não gerente não edita horários: precisa pedir a um gerente que use o botão “Editar horário” ao lado do nome dela.",
+      "Distribuição automática, o que cada atendente enxerga e responsáveis por número ficam em “Distribuição de atendimento”."
+     ]
+    },
+    {
+     "href": "/app/settings/atendimento",
+     "nome": "Distribuição de atendimento",
+     "resumo": "Quem recebe cada cliente novo, e o que cada atendente enxerga.",
+     "papel": "manager",
+     "oQueE": "Define quem recebe cada cliente novo e o que cada atendente enxerga. As duas escolhas andam juntas: distribuir sem restringir deixa todo mundo vendo a carteira do colega; restringir sem distribuir deixa o funil de cada um vazio.",
+     "comoUsar": [
+      "Em “Quem recebe o cliente novo”, escolha “Cada um pega o que quiser” (o cliente cai numa fila aberta e quem clicar primeiro assume) ou “Rodízio automático entre os atendentes” (vai para quem está há mais tempo sem receber, entre os disponíveis e dentro do horário).",
+      "Ajuste “Tentativas antes de desistir” e “Espera entre tentativas (segundos)”: quando ninguém está disponível, o sistema tenta de novo mais tarde, e ao estourar a conversa fica na fila.",
+      "Em “O que cada atendente enxerga”, escolha “Todos veem tudo”, “Os seus, mais os que ainda não têm dono” ou “Só os seus”. Vale só para quem tem o papel de atendente; gerente e administrador continuam vendo tudo.",
+      "Em “Quando a pessoa some, a IA volta?”, ligue se quiser que a conversa volte sozinha ao agente de IA depois de um tempo sem resposta da equipe, e informe os “Minutos sem resposta da equipe” (entre 5 minutos e 24 horas).",
+      "Em “A conversa fica com quem atendeu”, ligue para que responder pelo Inbox uma conversa sem dono passe a assumi-la e uma conversa encerrada volte para o último atendente.",
+      "Clique em “Salvar”.",
+      "Em “Responsáveis por número”, escolha quais atendentes recebem as conversas de cada número de WhatsApp conectado e clique em “Salvar responsáveis”. “Voltar ao padrão da organização” desfaz."
+     ],
+     "cuidados": [
+      "Combinar “Só os seus” com distribuição manual deixa ninguém enxergando a fila: nenhum cliente é atendido. A tela avisa; ligue o rodízio.",
+      "Quando alguém assume uma conversa, o agente de IA para de responder nela até ser devolvido. A devolução automática só vale onde há agente publicado. Desligada, a IA só volta quando alguém clica em Devolver.",
+      "“Responsáveis por número” (“Distribuição por número e por time”) está em todos os planos. A capacidade e o horário de cada pessoa valem para todos os números.",
+      "Só gerente ou administrador abre esta tela."
+     ]
+    },
+    {
+     "href": "/app/settings/conversas",
+     "nome": "Configurações de conversas",
+     "resumo": "Assinatura dos atendentes e o que acontece ao fechar uma conversa.",
+     "papel": "manager",
+     "oQueE": "Define o comportamento padrão das conversas da empresa: se as mensagens dos atendentes saem assinadas com o nome deles e o que o botão “Fechar” faz.",
+     "comoUsar": [
+      "Em “Defina o comportamento da assinatura do atendente”, escolha “O atendente escolhe mostrar ou não a assinatura na conversa” (cada um liga a chave de assinatura no campo de mensagem), “Sempre mostrar assinatura do atendente” ou “Nunca mostrar assinatura do atendente”.",
+      "Em “Defina o comportamento da ação de finalizar conversa”, escolha “O atendente escolhe o que fazer”, “Apenas finalizar a conversa”, “Enviar mensagem e finalizar a conversa” ou “Iniciar um chatbot de encerramento”.",
+      "Se quiser, escreva a “Mensagem padrão sugerida” (ela já vem escrita na despedida) e escolha o “Chatbot padrão sugerido”.",
+      "Clique em “Salvar”.",
+      "Cada atendente pode escrever a própria “Assinatura” e a própria “Mensagem de finalização de conversa” em Perfil. A assinatura também se edita pelo lápis ao lado da chave, no campo de mensagem."
+     ],
+     "cuidados": [
+      "Com “Enviar mensagem e finalizar a conversa”, a mensagem padrão é obrigatória; com “Iniciar um chatbot de encerramento”, o chatbot padrão é obrigatório.",
+      "O chatbot de encerramento precisa estar ligado e ter os passos “Iniciar manualmente” e “Finalizar conversa”. A conversa fica aberta até o chatbot chegar ao “Finalizar conversa”.",
+      "Se a despedida não sair (WhatsApp desconectado, contato bloqueado), a conversa continua aberta.",
+      "Grupos sempre podem ser só fechados: o chatbot não atende grupos.",
+      "Só gerente ou administrador abre esta tela."
+     ]
+    },
+    {
+     "href": "/app/settings/variaveis",
+     "nome": "Variáveis da empresa",
+     "resumo": "Endereço, Pix, horário e links guardados uma vez e usados em todas as mensagens.",
+     "papel": "manager",
+     "oQueE": "Guarda uma vez o que se repete nas mensagens da empresa — endereço, chave Pix, horário de funcionamento, link do catálogo — para usar em qualquer chatbot ou resposta rápida.",
+     "comoUsar": [
+      "Clique em “Adicionar variável”, escreva o nome (por exemplo endereco) e o valor (por exemplo “Rua das Flores, 120 — Centro”). Se quiser, diga “Para que serve”.",
+      "Clique em “Salvar”.",
+      "Clique no {{empresa.endereco}} ao lado do nome para copiar e cole onde quiser que o valor apareça: numa mensagem do chatbot, num link, no WebHook ou numa resposta rápida.",
+      "Mudou o endereço? Troque o valor aqui e salve: todas as mensagens passam a mandar o novo na hora."
+     ],
+     "cuidados": [
+      "O nome usa só letras minúsculas sem acento, números e _. Ao digitar “Pix da Loja”, ele vira pix_da_loja.",
+      "Escreva sempre com “empresa.” na frente: {{empresa.pix}}. Sem o prefixo, {{pix}} é uma resposta guardada do contato, não a variável da empresa.",
+      "Variável apagada some das mensagens: no chatbot, nada sai no lugar dela; na resposta rápida, o {{empresa.…}} fica no texto para o atendente corrigir antes de enviar.",
+      "Até 50 variáveis, com até 1000 letras cada.",
+      "Qualquer atendente pode usar as variáveis; só gerente ou administrador abre esta tela."
+     ]
+    },
+    {
+     "href": "/app/settings/setores",
+     "nome": "Setores",
+     "resumo": "Divida a equipe em setores, como Vendas e Suporte, e mande cada conversa ao setor certo.",
+     "papel": "manager",
+     "oQueE": "Divide a equipe em setores, como Vendas, Suporte e Financeiro. A conversa posta num setor só é entregue a quem é do setor, e aparece marcada com o setor na Inbox.",
+     "comoUsar": [
+      "Clique em “Novo setor”, escreva o “Nome” e, se quiser, a “Descrição (opcional)”.",
+      "Em “Quem atende neste setor”, marque as pessoas da equipe que atendem ali. Uma pessoa pode estar em mais de um setor.",
+      "Clique em “Salvar”. Para mudar depois, use “Editar” na linha do setor; para tirar, “Excluir” e confirme em “Excluir setor”.",
+      "Para mandar uma conversa a um setor, use o botão “Transferir” da Inbox, aba “Setor”. No chatbot, o passo “Transferir para a equipe” tem “Para quem”, e a condição “Setor da conversa” decide o caminho pelo setor atual."
+     ],
+     "cuidados": [
+      "Setor sem ninguém não recebe conversa: ela fica na fila até alguém do setor ser incluído.",
+      "Excluir o setor não apaga conversa nenhuma: elas continuam na Inbox, só sem a marca do setor.",
+      "Quem tem o papel “Somente leitura” não entra em setor. Quem sai da empresa sai dos setores junto.",
+      "O setor afina a “Distribuição de atendimento”: o rodízio, a capacidade e o horário de cada pessoa continuam valendo, só que entre os membros do setor.",
+      "Só gerente ou administrador abre esta tela."
+     ]
+    },
+    {
+     "href": "/app/settings/tags",
+     "nome": "Tags",
+     "resumo": "O vocabulário de etiquetas da empresa: onde cada uma é usada e como renomear, juntar ou excluir.",
+     "papel": "manager",
+     "oQueE": "A lista de todas as etiquetas da empresa e onde cada uma é usada (contatos, leads, conversas e regras de agente). Dá para corrigir a cor, renomear, juntar duas parecidas ou excluir uma que ninguém usa mais.",
+     "comoUsar": [
+      "Procure a etiqueta na tabela. As colunas mostram quantos contatos, leads, conversas e regras de agente a usam.",
+      "Para mudar a cor, clique em “Cor”, escolha em “Cor da etiqueta” (ou “Sem cor”) e confirme.",
+      "Para corrigir o nome, clique em “Renomear”, escreva o “Novo nome” e confirme.",
+      "Para unir duas etiquetas que significam a mesma coisa, clique em “Juntar” e escolha a “Etiqueta de destino”: a que fica.",
+      "Para tirar uma etiqueta, clique em “Excluir” e confirme."
+     ],
+     "cuidados": [
+      "A tela não tem botão para criar etiqueta. Elas aparecem aqui conforme os agentes, o Inbox e o funil as usam.",
+      "Renomear ou juntar corrige também as regras de agente que escrevem aquela etiqueta, na mesma operação.",
+      "Excluir tira a etiqueta de todos os registros. Se uma regra de agente ainda escreve essa etiqueta, a regra não é apagada e o agente recria a etiqueta no próximo atendimento.",
+      "A tela mostra as 500 primeiras etiquetas, em ordem alfabética.",
+      "Só gerente ou administrador abre esta tela."
+     ]
+    },
+    {
+     "href": "/app/settings/tenant",
+     "nome": "Organização",
+     "resumo": "Dados da empresa, retenção de dados e encarregado de LGPD.",
+     "papel": "admin",
+     "oQueE": "Os dados da empresa: nome, razão social, CNPJ, fuso, idioma, moeda, quanto tempo guardar as mídias e o contato do encarregado de dados (DPO). Também tem a exportação dos seus dados, o menu da empresa e a zona de perigo.",
+     "comoUsar": [
+      "Preencha ou corrija “Nome de exibição”, “Razão social”, “CNPJ”, “País”, “Fuso horário”, “Idioma” e “Moeda”.",
+      "Em “DPO email” e “URL política de privacidade”, coloque o contato do encarregado de dados e o endereço da política de privacidade, se tiver.",
+      "Em “Retenção de mídia (dias)”, informe por quantos dias guardar as mídias (entre 30 e 3650).",
+      "Clique em “Salvar”. Aparece “Organização atualizada.”",
+      "Para levar seus dados, use “Baixar meus dados” em “Exportar meus dados”: vem um arquivo ZIP com planilhas de contatos, conversas, mensagens, leads, tarefas e agendamentos.",
+      "Em “Menu lateral”, escolha as áreas que a empresa mostra e clique em “Aplicar interface”."
+     ],
+     "cuidados": [
+      "Só administrador abre esta tela.",
+      "A exportação não inclui fotos, áudios e documentos enviados nas conversas.",
+      "Se a assinatura terminar, você recebe por e-mail um link para baixar seus dados por até 30 dias. Esta tela continua aberta mesmo sem assinatura ativa.",
+      "A moeda vale para todo preço do catálogo. Produto já cadastrado guarda a moeda com que nasceu.",
+      "No “Menu lateral” cada pessoa só pode ter menos áreas do que a empresa, nunca mais, e as áreas essenciais ficam sempre visíveis. As permissões não mudam.",
+      "“Zona de perigo”: “Apagar todos os dados de atendimento” apaga de vez mensagens, conversas, negócios, contatos, agendamentos e pedidos. Pede que você digite o nome da organização para confirmar e não tem volta. Equipe, configurações, funis, etapas, agentes de IA e canais de WhatsApp continuam. Serve para recomeçar os testes antes de atender de verdade."
+     ]
+    },
+    {
+     "href": "/app/settings/conversoes",
+     "nome": "Conversões",
+     "resumo": "Devolver ao anúncio as vendas que ele trouxe, e marcar a origem de quem chega pelo site.",
+     "papel": "admin",
+     "oQueE": "Devolve ao anúncio as vendas que ele trouxe: quando um negócio que veio de anúncio é marcado como ganho, o valor volta para a plataforma (Meta, Google Ads, TikTok Ads, Pinterest Ads ou Taboola Ads). Isso ensina o anúncio a procurar mais gente parecida com quem comprou. Também marca a origem de quem chega pelo site.",
+     "comoUsar": [
+      "A tela tem quatro abas: “Configuração”, “Histórico de envios”, “Diagnóstico” e “Links rastreáveis”.",
+      "Para a Meta, em “Configuração”, preencha “Identificador do destino de conversões” (só números, vem do gerenciador de anúncios) e “Token de acesso”, deixe “Reportar vendas automaticamente” ligado e clique em “Salvar conexão”.",
+      "Para testar sem contaminar o anúncio, preencha “Código de teste (opcional)”. As vendas vão marcadas como teste. Apague o código quando terminar de conferir.",
+      "Para o Google Ads, clique em “Conectar com Google” e autorize. Depois informe “Conta de anúncios (Customer ID)” e a “Ação de conversão da venda (ID)”, ligue “Enviar conversões para o Google Ads” e salve.",
+      "Para TikTok, Pinterest e Taboola, use a seção “TikTok, Pinterest e Taboola”: no TikTok, “Código do pixel” e “Token de acesso”; no Pinterest, “ID da conta de anúncios” e “Token de acesso”; no Taboola, só o “Nome do evento de conversão” que você criou no Taboola Ads. Ligue “Reportar vendas automaticamente” e clique em “Salvar conexão” em cada uma.",
+      "Para a venda voltar ao TikTok, ao Pinterest ou ao Taboola, a pessoa precisa chegar pelo link rastreável usando o link pronto daquela plataforma (aba “Links rastreáveis”): é ele que traz o código do clique.",
+      "Em “Histórico de envios” você filtra por período, status, evento, plataforma ou nome do negócio e vê o que foi enviado. Em “Diagnóstico” aparece a saúde da integração com o Google Ads.",
+      "Em “Conversões que não foram reportadas”, corrija a pendência e use o botão de reprocessamento da linha.",
+      "Em “Links rastreáveis”, clique em “Novo link” para criar um link por campanha ou botão, com número de WhatsApp (com código do país), mensagem inicial e nome da campanha. A tela gera o link e o script para instalar no site (“Copiar link”, “Copiar script do site”), e “Verificar instalação” confere o site.",
+      "Em “Quem chegou pelo site”, a tela mostra como montar o link do botão de WhatsApp com o código de origem no fim da mensagem."
+     ],
+     "cuidados": [
+      "Só administrador abre esta tela.",
+      "O token é guardado criptografado e nunca volta para a tela. Em branco, mantém o que já está salvo. Desligar “Reportar vendas automaticamente” pausa o envio e mantém a credencial.",
+      "Aceite da API não confirma atribuição ao anúncio. Confira os diagnósticos no gerenciador da plataforma.",
+      "Venda sem valor vai sem valor, nunca como zero. No Google Ads, “Enviar o telefone do contato criptografado” envia dado pessoal (em SHA-256). Ligue só se a sua política de privacidade cobre esse uso.",
+      "Se aparecer que enviar conversões para o Google Ads não está disponível nesta instalação, não é erro seu: quem instalou o sistema precisa configurar as credenciais do Google.",
+      "“Enviar vendas pelo canal da conversa” vem desligado e envia valor, moeda, telefone do cliente e a conversa ao provedor do canal. Ligue só se a sua política de privacidade cobre isso.",
+      "O código de origem do site vale só na primeira mensagem do contato e nunca sobrescreve uma origem já gravada. Nenhum dado pessoal viaja nele.",
+      "Só envia conversão de negócio que veio de anúncio.",
+      "No Pinterest, o sistema guarda o IP e o navegador de quem clicou, porque o Pinterest recusa a venda sem eles quando não há e-mail. As outras plataformas não recebem esses dados."
+     ]
+    },
+    {
+     "href": "/app/settings/pagamentos",
+     "nome": "Pagamentos",
+     "resumo": "Conectar o banco para o agente gerar link de pagamento e saber quem pagou.",
+     "papel": "admin",
+     "oQueE": "Conecta a conta da sua empresa no Asaas, no Mercado Pago ou na InfinitePay para o agente de IA gerar o link de pagamento do cliente e saber quando ele pagou. O dinheiro cai direto na sua conta. Também guarda os links de produto de plataformas de venda e mostra as últimas cobranças feitas pelo agente.",
+     "comoUsar": [
+      "No Asaas, vá em Integrações › Chaves de API e gere uma chave.",
+      "Escolha o ambiente: “Produção” para cobranças de verdade, ou “Teste” para usar a conta de testes do Asaas.",
+      "Cole a chave em “Chave da API do Asaas” e clique em “Conectar”. O sistema cadastra sozinho, na sua conta do Asaas, o aviso de pagamento.",
+      "Mercado Pago: em Suas integrações › sua aplicação › Credenciais de produção, copie o Access Token e cole em “Access Token do Mercado Pago”. InfinitePay: escreva a sua InfiniteTag em “Sua InfiniteTag”. Dá para conectar mais de um banco; o agente cobra pelo último que você salvou.",
+      "Vende na Kiwify, Cakto, Hotmart ou Kirvano, ou cobra por link da Stone ou da Ton? Em “Links dos produtos”, cadastre nome, preço e link de cada produto (até 30). O agente manda o link certo na conversa.",
+      "Se quiser, defina um “Valor máximo por cobrança”. Acima dele o agente não gera o link e pede ajuda de uma pessoa.",
+      "Em “Quem cuida de quem não pagou”, deixe só o follow-up de recuperação, ou escolha um agente para receber a conversa depois de algumas horas sem pagamento.",
+      "No funil, crie as etapas “Aguardando pagamento” e “Pago”. Em Follow-up, monte a sequência de recuperação que começa pela etapa “Aguardando pagamento”."
+     ],
+     "cuidados": [
+      "Só administrador abre esta tela.",
+      "A chave fica guardada criptografada e nunca é mostrada de volta, só os 4 últimos caracteres.",
+      "O link vale 24 horas. Se vencer, o agente gera outro quando o cliente voltar.",
+      "O agente só cobra o valor que está nas instruções dele ou na base de conhecimento. Confira os preços nas instruções do agente.",
+      "Nos links de produto, o pagamento é confirmado pelo aviso de venda da plataforma (ligue em Webhooks). Na Stone e na Ton a confirmação é manual: alguém da equipe move o negócio para “Pago”.",
+      "Se o aviso não puder ser cadastrado no Asaas, o sistema confere os pagamentos a cada 15 minutos.",
+      "“Desconectar” apaga a chave e tira o aviso da sua conta do Asaas. As cobranças já feitas continuam na lista."
+     ]
+    },
+    {
+     "href": "/app/settings/meta-ads",
+     "nome": "Meta Ads",
+     "resumo": "Conectar a conta de anúncios para ler o desempenho das campanhas.",
+     "papel": "admin",
+     "oQueE": "Conecta a sua conta de anúncios da Meta para o sistema ler o desempenho das campanhas e mostrá-lo em Análise › Meta Ads. A conexão é só de leitura: nada é criado, pausado ou alterado na sua conta de anúncios.",
+     "comoUsar": [
+      "Gere um token de acesso no Meta for Developers, na sua conta de aplicativo. Ele precisa da permissão “ads_read”.",
+      "Cole o token em “Token de acesso”.",
+      "Se quiser, preencha “Conta padrão (opcional)”, com o formato act_ seguido de números. É a conta que a tela de Meta Ads abre primeiro. Em branco, abre a primeira conta ativa que o token alcançar.",
+      "Clique em “Salvar”.",
+      "Para trocar só a conta padrão, deixe o campo do token em branco: o token guardado é mantido.",
+      "Para desfazer a conexão, clique em “Desconectar”."
+     ],
+     "cuidados": [
+      "Só administrador abre esta tela.",
+      "Token gerado sem a permissão “ads_read” conecta e salva normalmente, e só falha na hora de abrir a tabela de campanhas.",
+      "O token fica guardado criptografado e nunca é mostrado de volta.",
+      "“Desconectar” apaga o token guardado. A tela de Meta Ads volta a pedir conexão, e nenhum dado histórico é perdido, porque nada é armazenado aqui.",
+      "Esta conexão é para ler desempenho. Devolver vendas ao anúncio é outra tela, “Conversões”."
+     ]
+    },
+    {
+     "href": "/app/settings/marca",
+     "nome": "Marca",
+     "resumo": "O nome e a cor que sua empresa mostra dentro do sistema.",
+     "papel": "admin",
+     "oQueE": "Troca o nome, a cor e o logo que a sua empresa mostra para quem trabalha dentro do sistema.",
+     "comoUsar": [
+      "Em “Nome da sua empresa”, escreva o nome que deve aparecer no menu lateral. Em branco, vale o padrão.",
+      "Em “Cor da sua marca”, escreva um código de cor (por exemplo, #7a5cd6) ou use “Escolher a cor visualmente”. Em branco, volta à cor que o sistema já usa.",
+      "Confira a prévia dos botões nos modos claro e escuro e o bloco “De onde vem cada coisa”, que diz se nome, cor e logo vêm de você, do padrão do sistema ou de quem instalou.",
+      "Clique em “Salvar”. Aparece “Marca salva.”",
+      "Para o logo, use o campo “Logo” (PNG ou JPG; SVG não é aceito) e, se quiser, “Logo para o tema escuro (opcional)”. Há também o “Ícone da aba”, uma imagem quadrada para o navegador e o aplicativo instalado. Logo e ícone são enviados na hora, sem precisar do “Salvar”."
+     ],
+     "cuidados": [
+      "Só administrador abre esta tela.",
+      "Marca própria é recurso a partir do plano Escala. Em plano menor, ao salvar a tela avisa que a marca própria faz parte de um plano acima.",
+      "Se a cor escolhida não tem contraste suficiente, a tela avisa e o sistema continua com a cor que já usa.",
+      "O título da aba do navegador continua com o nome do sistema.",
+      "A tela de entrada (login) é sempre a do sistema, porque ali ainda não dá para saber de qual empresa a pessoa é.",
+      "Os e-mails do sistema (convite da equipe, pedidos de LGPD) já saem com o nome da sua empresa. O aplicativo de verificação em duas etapas continua registrando o nome do sistema."
+     ]
+    },
+    {
+     "href": "/app/settings/billing",
+     "nome": "Billing",
+     "resumo": "Plano e cobrança.",
+     "papel": "admin",
+     "oQueE": "A tela “Plano e cobrança”: mostra o seu plano, o estado da assinatura, quanto do plano você já usou e leva você à página de planos. É onde se cancela a assinatura.",
+     "comoUsar": [
+      "Em “Assinatura Atual” você vê o nome do plano, o ciclo (Mensal, Trimestral ou Anual), o estado e a data em que a assinatura renova.",
+      "O estado aparece numa etiqueta: Ativo, Em Período de Teste, Pagamento Atrasado, Suspenso, Cancelado ou Período encerrado.",
+      "Em “Limites do Plano” veja o uso de cada limite: números de WhatsApp, agentes de IA, chatbots ligados, funis e usuários da equipe. Ali o uso de IA aparece como “Sem limite”.",
+      "Em “Recursos do plano” veja o que está “Incluído” e o que é “A partir de” Impulso ou Escala.",
+      "Para contratar, clique em “Ver outros planos”. Abre a página de planos do site chataionline.io em outra aba, já vinculada à sua empresa. Escolha o plano e pague por lá (o pagamento é pelo Asaas, com Pix ou cartão).",
+      "Para trocar de plano entre Essencial, Impulso e Escala, use “Trocar de plano” nesta tela. Subir cobra só a diferença proporcional e libera quando o pagamento cai; descer vale no fim do período já pago. Os dois mandam e-mail explicando quando a troca vale.",
+      "Em “Extras cobrados à parte” veja quais extras (prospecção, ligações, nota de voz) estão contratados. Para contratar um, fale com o suporte.",
+      "Se houver cobrança em aberto, aparece o botão “Pagar a fatura em aberto”.",
+      "Para cancelar, clique em “Cancelar assinatura”. A tela oferece “Falar com o suporte” antes e, se decidir, “Cancelar agora”.",
+      "Sem plano nenhum, a tela mostra “Nenhuma assinatura ativa” e o botão “Escolher um plano”."
+     ],
+     "cuidados": [
+      "Só administrador abre esta tela. O assistente não altera plano nem cobrança; quem faz é o administrador, aqui e na página de planos.",
+      "Os planos são Essencial, Impulso e Escala, e os três se contratam pela página de planos do site. Quem precisa de mais do que o Escala oferece conversa com o suporte, que monta uma proposta.",
+      "Existe teste grátis de 7 dias, e nele a etiqueta mostra “Em Período de Teste”. Se o teste vence sem pagamento, a etiqueta passa a “Período encerrado”, o uso do sistema é bloqueado e continuam abertas só as telas Plano e cobrança, Organização, Perfil e Segurança. O pedido de pagamento pendente aparece aqui, no botão “Pagar a fatura em aberto”. Os dados ficam preservados.",
+      "Para mudar para um plano menor, primeiro a conta precisa caber nele: a troca é recusada e diz o que sobra (números, agentes, chatbots ligados, funis ou pessoas). Arquive ou desligue o excesso e peça de novo. Nada é apagado.",
+      "O plano limita os usuários da equipe (os números de cada plano estão na seção Planos; os da conta dele, em \"Sobre este cliente\"). Convites válidos reservam vaga até serem aceitos, revogados ou expirarem. Agentes de IA não ocupam vaga.",
+      "Cancelada a assinatura, a tela mostra “Assinatura cancelada” e, se houver, até quando o acesso vale.",
+      "Pedidos de reembolso e dúvidas de cobrança vão para o suporte, porque a tela não faz reembolso."
+     ]
+    },
+    {
+     "href": "/app/lgpd/requests",
+     "nome": "LGPD",
+     "resumo": "Pedidos de exportação e exclusão de dados feitos por clientes.",
+     "papel": "admin",
+     "oQueE": "A lista dos pedidos de privacidade ligados à LGPD: exportação de dados de um cliente e anonimização (apagar os dados pessoais) de um cliente ou da empresa. Aqui o administrador acompanha o prazo de cada pedido e aprova.",
+     "comoUsar": [
+      "Use os filtros “Status”, “Tipo” e “SLA” para achar um pedido. “Limpar filtros” volta ao começo.",
+      "Os tipos são “Solicitação dados”, “Anonimização cliente” e “Anonimização tenant”. Os status são Recebido, Processando, Concluído, Falhou e Revisão pendente. O prazo aparece em “Vence” e a situação em Vencido, Crítico, Alerta ou OK.",
+      "Clique em “Ver” na linha para abrir o pedido. Lá estão a linha do tempo do prazo, os detalhes e a trilha de auditoria.",
+      "Para conferir o que seria afetado, clique em “Pré-visualizar dados”. Valores sensíveis aparecem ocultados ou mascarados.",
+      "Quando o pedido está em “Recebido”, aparece o botão de aprovar (“Aprovar export” ou “Aprovar anonimização”). Escreva a justificativa, com pelo menos 10 caracteres, e clique em “Confirmar aprovação”. O pedido passa a Processando.",
+      "Quando a exportação fica pronta, aparece o botão “Baixar PDF”."
+     ],
+     "cuidados": [
+      "Só administrador abre esta tela.",
+      "Anonimização é irreversível: os dados pessoais são anonimizados e o histórico de datas é preservado. Na anonimização da empresa (“tenant”), isso afeta todos os contatos.",
+      "O relatório de exportação em PDF expira em 72 horas depois de gerado.",
+      "Um aviso no topo aparece quando algum pedido está com prazo vencido ou a menos de 2 dias, ou com mais de 50% do prazo consumido.",
+      "Esta tela só lista, mostra e aprova. Não há botão para criar pedido."
+     ]
+    },
+    {
+     "href": "/app/settings/api-tokens",
+     "nome": "API Tokens",
+     "resumo": "Chaves para outro sistema conversar com o seu CRM.",
+     "papel": "admin",
+     "oQueE": "Cria e cancela chaves de acesso (tokens) para outro sistema, ou um agente de IA externo, conversar com o seu CRM.",
+     "comoUsar": [
+      "Clique em “Criar token”.",
+      "Dê um nome (por exemplo, “Worker de import”).",
+      "Marque o que o token pode fazer: ler ou criar e editar contatos, ler ou criar e editar leads, ler ou enviar mensagens, ler o log de auditoria e as permissões de agentes de IA (“podem LER o CRM (MCP)” e “podem AGIR no CRM (MCP)”).",
+      "Se quiser, informe “Expira em (dias) — opcional”.",
+      "Clique em “Criar”. Aparece “Token criado”: copie com “Copiar para clipboard” e guarde agora, em local seguro.",
+      "Para desativar um token, clique em “Revogar” na linha dele. A tabela mostra Nome, Prefixo, Escopos, Expira e se está Ativo ou Revogado."
+     ],
+     "cuidados": [
+      "Só administrador abre esta tela.",
+      "O token completo aparece uma única vez, na criação. Depois, só o prefixo fica visível. Se perder, crie outro e revogue o antigo.",
+      "É preciso marcar pelo menos um item (“Selecione ao menos um escopo.”). Dê só o que a integração precisa.",
+      "O uso da API depende do plano: “API” começa no plano Impulso. Em plano sem esse recurso, a criação do token é recusada.",
+      "Para agentes de IA usarem o CRM por MCP, o token precisa de leitura e/ou ação (MCP). Sem isso, as chamadas falham."
+     ]
+    },
+    {
+     "href": "/app/settings/voip-trunk",
+     "nome": "Trunk SIP",
+     "resumo": "Credenciais do provedor SIP para chamadas de voz por IA.",
+     "papel": "admin",
+     "oQueE": "Guarda as credenciais do provedor de telefonia (SIP) usadas nas chamadas de voz por IA. É uma configuração técnica.",
+     "comoUsar": [
+      "Preencha “Host”, “Porta”, “Usuário” e “Senha” com os dados do seu provedor SIP.",
+      "Se o provedor pedir, preencha “From-domain (opcional)” e o IP público da VPS.",
+      "Deixe “Ativo” marcado para usar este provedor.",
+      "Clique em “Salvar”. Logo depois aparece o bloco “Cole em asterisk/pjsip.conf”, que quem cuida do servidor aplica no arquivo indicado.",
+      "Para trocar só outro campo, deixe “Senha” em branco: a atual é mantida."
+     ],
+     "cuidados": [
+      "Gerente vê a tela; só administrador consegue salvar.",
+      "Aplicar o bloco no servidor ainda é manual (“a aplicação ainda é manual”). Salvar aqui sozinho não coloca a telefonia no ar. Peça a quem cuida da instalação.",
+      "O bloco com a configuração completa só aparece logo depois de salvar, porque a senha não é guardada em claro. Copie nessa hora; depois ele não pode ser reconstruído.",
+      "Da senha, a tela guarda e mostra só os últimos quatro dígitos."
+     ]
+    },
+    {
+     "href": "/app/extensions",
+     "nome": "Extensões",
+     "resumo": "Guias instalados para orientar o trabalho no CRM, com permissões e estado visíveis.",
+     "papel": "viewer",
+     "oQueE": "Extensões são guias que orientam o trabalho no CRM. Aqui você vê as instaladas, ativa ou desativa para a sua empresa e, quem cuida da instalação, admite um catálogo e instala, atualiza ou remove.",
+     "comoUsar": [
+      "A aba “Instaladas” lista o que já foi instalado na plataforma. A aba “Catálogo” mostra o que está disponível para instalar, com busca por nome ou descrição e filtro por categoria.",
+      "Para usar uma extensão instalada, o administrador da empresa liga a chave “Ativa no CRM”. Os guias passam a aparecer no hub do CRM.",
+      "Também dá para ajustar a “Densidade dos cards” (Confortável ou Compacta) e “Mostrar descrição nos cards”, e clicar em “Salvar configuração”.",
+      "Para ler o guia, clique em “Abrir guia”.",
+      "Quem cuida da instalação usa “Admitir catálogo” (arquivo JSON de até 512 KiB, de uma fonte confiável) e depois instala, atualiza, troca de versão, desfaz a última troca ou remove a extensão de todas as organizações."
+     ],
+     "cuidados": [
+      "Extensão aqui é guia: orienta o trabalho, só abre Tarefas e não recebe dados do CRM nem executa código de terceiros.",
+      "Instalar, atualizar e remover é do responsável pela instalação da plataforma. O administrador da empresa só ativa e configura.",
+      "Se a instalação ainda não tem extensões, a tela diz “Nenhuma extensão instalada”.",
+      "Remover é para todas as organizações e não tem desfazer. Reinstalar exige que o catálogo esteja no ar, e cada empresa precisa ativar de novo.",
+      "No modo de acompanhamento (suporte), não dá para configurar extensões."
+     ]
+    },
+    {
+     "href": "/app/integracao-dados",
+     "nome": "Dados externos",
+     "resumo": "Conecte um banco de dados de outro sistema para o agente consultar em tempo real.",
+     "papel": "viewer",
+     "oQueE": "Conecta um banco de dados de outro sistema (um segundo CRM, um ERP, uma planilha em PostgreSQL) para o agente de IA consultar em tempo real, por exemplo pedido, assinatura, matrícula ou saldo. A conexão é sempre somente leitura.",
+     "comoUsar": [
+      "Clique em “Conectar banco de dados” (ou “Nova conexão”).",
+      "Preencha “Nome da conexão”, “Host”, “Porta”, “Banco de dados”, “Usuário” e “Senha”.",
+      "Em “Segurança da conexão (TLS)”, deixe “Obrigatório (padrão)” se não souber o que escolher.",
+      "Ajuste “Limites de leitura” só se precisar: “Linhas por consulta”, “Filtros por consulta” e “Resposta para a IA (KB)”.",
+      "Clique em “Salvar” e depois em “Testar” na linha da conexão. O selo mostra Conectada, Falha no último teste, Não testada ou Desativada.",
+      "Clique em “Explorar” para olhar as tabelas e os dados do banco conectado.",
+      "Para o agente parar de usar a fonte sem apagar o cadastro, edite e desmarque “Conexão ativa”. Para apagar, “Remover”."
+     ],
+     "cuidados": [
+      "É um módulo opcional da instalação, desligado por padrão. Se quem cuida do servidor não ligou, a tela não existe e dá “página não encontrada”.",
+      "Qualquer pessoa da equipe vê a lista e consulta os dados; só administrador cria, edita e remove conexões.",
+      "Criar conexão faz parte de “Integrações avançadas”, recurso do plano Escala.",
+      "A senha é cifrada antes de gravar e nunca é mostrada de volta. Ao editar, preencha “Senha” só se quiser trocar.",
+      "O agente só lê. Nada que ele faz altera o banco de origem. “Remover” apaga só a conexão e a senha guardada aqui.",
+      "“Sem TLS (rede local confiável)” só serve para rede interna de confiança."
+     ]
+    }
+   ]
+  }
+ ],
+ "guias": [
+  {
+   "id": "primeiros-passos",
+   "titulo": "Primeiros passos: a ordem recomendada depois de criar a conta",
+   "conteudo": "Ao entrar pela primeira vez, o sistema abre um passo a passo (o onboarding). Se a pessoa já saiu dele, as mesmas peças existem no menu. A ordem que o passo a passo segue:\n\n1. **Seu negócio** — nome do negócio, o que vocês fazem e onde atendem (fuso horário).\n2. **O telefone dele** — conectar o WhatsApp. Deixe o celular na mão: a conexão é feita lendo um QR code (WhatsApp no celular > Aparelhos conectados > Conectar um aparelho). Depois fica em **Conexões**.\n3. **Treine seu funcionário** — cria o agente de IA: nome (\"Como ele vai se chamar\"), \"O jeito dele falar\" (Próximo e caloroso, Objetivo e cordial ou Curto e prático) e \"As regras da casa (opcional)\". Dá para mudar tudo depois em **Agentes**.\n4. **Onde ele organiza seus clientes** — o funil: colunas por onde cada cliente anda (ex.: novo, conversando, fechado). Depois fica em **Funis**.\n5. **Veja ele atender** — um ensaio: você escreve como se fosse um cliente e vê a resposta. Nada é enviado pelo WhatsApp.\n6. **Quem trabalha com ele** — convidar a equipe por e-mail e escolher o que cada pessoa pode fazer. Pode pular e fazer depois em **Equipe**.\n\nCada passo pode ser pulado e retomado depois.\n\n**Depois do passo a passo (o que mais ajuda):**\n- Abra **Conhecimento** e suba preço, horários, endereço e perguntas frequentes (veja o guia da base de conhecimento). Sem isso o agente não conhece o negócio.\n- Abra **Agentes**, entre no agente e melhore **As instruções dele** (veja o guia de como escrever o prompt).\n- Confira se o agente está **publicado** e ligado a um **Número conectado**. Rascunho salva, mas não atende.\n- Se quiser respostas automáticas sem IA (menu de opções, perguntas repetidas), use **Chatbots** (veja o guia agente ou chatbot).\n- Faça um teste de verdade: mande uma mensagem de outro celular para o número conectado.\n\n**Regra de quantidade:** um número para cada agente ou chatbot, e um funil para cada número. Quantos de cada você pode ter depende do plano."
+  },
+  {
+   "id": "agente-ou-chatbot",
+   "titulo": "Agente de IA ou chatbot: qual usar?",
+   "conteudo": "**Agente de IA** (menu Agente de IA > **Agentes**)\n- Conversa livremente, como uma pessoa: entende o que o cliente escreveu, responde com base nas instruções e no que está em **Conhecimento**, marca horário na agenda e movimenta o cliente no funil.\n- Usa inteligência artificial, já incluída no sistema: a empresa não cola chave nem escolhe modelo.\n- Bom para: vender, tirar dúvidas variadas, qualificar, agendar.\n\n**Chatbot** (menu Agente de IA > **Chatbots**)\n- É um fluxo de passos que você monta num editor visual (um quadro onde se arrastam e ligam caixinhas). O cliente segue o caminho que você desenhou.\n- Não usa IA em nenhum ponto e não tem custo de IA.\n- Bom para: menu de opções, perguntas que se repetem, triagem, horário de funcionamento, coletar nome e e-mail antes de passar para a equipe.\n\n**Passos que existem no editor** (clique em \"Adicionar passo\"):\n- Início: Iniciar por um canal (escolhe o número de WhatsApp e se começa em toda conversa nova ou só com palavra-chave), Iniciar manualmente.\n- Condição: Horários (com feriados nacionais e os dias que a empresa fecha), Dias da semana, Mensagem contém, Etiquetas, Primeira conversa?, Setor da conversa, Etapa do funil, Valor, entre outros.\n- Ação: Enviar mensagem (os links do texto são conferidos), Enviar oferta (com data de validade; depois dela, segue por outro caminho), Enviar mídia, Enviar produto (do Catálogo), Enviar localização, Enviar contato, Reagendar horário, Cancelar agendamento, Enviar link de pagamento (link e Pix numa mensagem arrumada; não confere se foi pago), Enviar template (modelo aprovado, só em número oficial da Meta), Pedir para escolher (opções numeradas), Pedir para digitar (guarda a resposta; confere e-mail, telefone, CPF, CNPJ, número, data ou hora), Enviar formulário (várias perguntas em sequência), Agendar horário (as perguntas, o formulário e a agenda aceitam prazo: sem resposta a tempo, seguem por outro caminho), Guardar em variável, Negócio no funil, Transferir para a equipe (a equipe toda ou um setor), Transferir p/ atendente (um fixo, rodízio, quem tem menos conversas ou quem atendeu antes), Transferir p/ agentes de IA, Editar etiquetas, Campo do contato, Criar uma nota, Pedir para avaliar, Notificar atendente, Fluxo de espera.\n- Finalização: Finalizar conversa. Utilitários: Bloco de notas.\n\n**Como montar:** em **Chatbots**, crie um novo (nome e descrição), monte os passos, clique em **Salvar**, teste no botão **Testar** e ligue a chave **Ligado**. Só assim ele responde no WhatsApp.\n\n**Nos planos:** passos avançados (WebHook, Definir condição, Aguardar intervalo, Aguardar até — num horário ou numa data, como a véspera da consulta —, Guardar em variável, Acionar outro fluxo e outros) aparecem marcados com o plano Impulso no editor. Os follow-ups ficam numa seção própria no fim da lista de passos, em todos os planos: o card “Iniciar follow-up” e um atalho para cada follow-up da empresa.\n\n**Dica de uso:** um número com o agente de IA (vendas, conversa livre) e outro com o chatbot (suporte e perguntas repetidas). Assim o que é repetitivo não gasta IA e o agente cuida do que precisa de conversa. Um chatbot também pode passar a conversa para uma pessoa da equipe ou para o agente de IA do número."
+  },
+  {
+   "id": "escrever-prompt-do-agente",
+   "titulo": "Como escrever o prompt (as instruções) do agente de IA",
+   "conteudo": "O prompt fica em **Agentes** > (abra o agente) > aba **Configuração** > campo **As instruções dele** (até 20.000 caracteres). Depois: **Salvar rascunho**, aba **Teste** para ensaiar e **Publicar**. Veja o contador ao lado do campo. Prompt curto e claro funciona melhor do que um texto enorme.\n\n**O sistema já faz sozinho, NÃO escreva:** se apresentar como assistente virtual, não inventar preço, respeitar quem pede para parar, não mandar mensagem de madrugada, não confirmar horário sem olhar a agenda. Também não escreva nomes de sistema ou jargão (\"lead\", \"etapa\", \"webhook\") nem marcadores como {{nome}}: o sistema não os troca.\n\n**Ao ajudar a pessoa a escrever:** pergunte uma coisa por vez (o que o negócio vende, como fala com o cliente, o que pode e não pode prometer, quando chamar uma pessoa), preencha o modelo abaixo com as respostas dela e mostre o texto pronto para colar. Nunca invente preço, prazo, endereço ou política: se a pessoa não disse, deixe de fora ou pergunte.\n\n**Modelo para preencher** (troque tudo que está entre colchetes; apague o que não se aplica):\n\n# Quem você é\nVocê atende os clientes de [nome do negócio], que [o que o negócio faz, em uma frase]. Seu nome é [nome do agente]. [Tom: caloroso e próximo / objetivo e cordial / curto e direto].\n\n# O que você faz primeiro\nAntes de oferecer qualquer coisa, entenda, uma pergunta por vez: [2 a 4 perguntas do seu negócio].\n\n# Como você decide o próximo passo\n- Se o cliente quer [comprar / marcar / contratar]: [o que fazer: oferecer horários, explicar como comprar, enviar o link].\n- Se tem dúvida: responda consultando os materiais; se não achar a resposta lá, diga que uma pessoa da equipe confirma.\n- Se pede algo que não fazemos: diga com educação e chame uma pessoa da equipe.\n\n# Preços e condições\nResponda preço, prazo e política só com o que está nos materiais. Se não estiver lá, não estime: diga que uma pessoa confirma.\n\n# Limites\nVocê não [o que nunca promete: desconto, resultado, diagnóstico...]. Chame uma pessoa da equipe quando [situações: reclamação, pedido fora do comum, cliente pede para falar com gente].\n\n# Agendamento\nQuando o cliente quiser marcar, ofereça os horários livres e confirme nome completo e telefone. Só diga que está marcado depois de marcar na agenda.\n\n# Estilo\nMensagens curtas, uma pergunta por vez, sem termos técnicos. [Emoji: não / com moderação].\n\n**Exemplos curtos por nicho (a linha de identidade e a primeira pergunta):**\n- Clínica: \"Você atende os pacientes da Clínica [nome], que oferece [especialidades]. Fale com calma e acolhimento.\" Pergunte: é consulta ou retorno, para quem, particular ou convênio. Limite: não dá diagnóstico nem orienta sobre sintoma; sintoma grave, chame a equipe na hora.\n- Loja: \"Você atende os clientes da [loja], que vende [produtos].\" Pergunte: o que procura, tamanho ou modelo, para quando. Limite: não confirma estoque nem desconto sem consultar os materiais.\n- Serviços: \"Você atende quem pede orçamento na [empresa], que faz [serviços].\" Pergunte: o que precisa, onde, para quando. Limite: não fecha valor nem prazo; a equipe envia o orçamento.\n- Imobiliária: \"Você atende os interessados da [imobiliária], em [região].\" Pergunte: comprar ou alugar, região, faixa de valor, quartos. Limite: não promete aprovação de financiamento; corretor faz visita e proposta.\n- Curso: \"Você atende interessados no curso [nome], que ensina [o quê] para [quem].\" Pergunte: objetivo, nível atual, tempo disponível. Limite: não promete resultado nem muda condições.\n\n**Evite:** mandar passar \"tudo que não souber\" para uma pessoa pelo nome (o agente passa a dizer \"vou confirmar com fulano\" em vez de usar a agenda); copiar preços para dentro do prompt (ficam desatualizados, coloque em **Conhecimento**)."
+  },
+  {
+   "id": "base-de-conhecimento",
+   "titulo": "Base de conhecimento: o que o agente consulta antes de responder",
+   "conteudo": "A tela é **Conhecimento** (menu Agente de IA). O agente consulta esse material antes de responder sobre o seu negócio, em vez de inventar. Quem altera precisa ser gerente ou administrador.\n\n**O que colocar (comece pelo que mais se repete):**\n- Preços e tabelas (serviços, produtos, planos, parcelamento).\n- Horário de funcionamento, endereço, como chegar, estacionamento.\n- Perguntas frequentes com a resposta pronta.\n- Política de troca, cancelamento, garantia, formas de pagamento, prazos de entrega.\n- Como funciona o atendimento ou o serviço, passo a passo; documentos necessários.\n\n**Como subir:** clique em **Adicionar material**, escolha \"Que tipo de material é\", dê um **Nome do material** (único, para encontrar depois) e confirme em **Adicionar ao acervo**. Os tipos:\n- **Perguntas e respostas** — o formato que o agente usa melhor. Cole o texto assim, uma pergunta e uma resposta por item, separados por uma linha em branco:\n  ## Pergunta: Qual o horário de funcionamento?\n  ## Resposta: De segunda a sexta, das 9h às 18h.\n- **Documento** — envie um arquivo (PDF, Markdown, CSV ou texto, até 20 MB) ou cole o texto. PDF só de imagem (escaneado) não funciona: use um com texto selecionável. Planilha Excel: salve como CSV antes.\n- **Catálogo de produtos** e **Conversas anteriores** entram sozinhos (da loja integrada e de atendimentos marcados como aproveitáveis); não se digita nada aqui.\n\n**Boas práticas:**\n- Um assunto por material (um para preços, um para horários e endereço, um de perguntas frequentes).\n- Escreva como falaria com o cliente, frases completas, com valores e condições claros.\n- Depois de adicionar, o material fica \"preparando\"; em instantes o agente já sabe. Se a tela avisar que falta chave para preparar, fale com a equipe.\n- Mudou um preço? Adicione o material novo e arquive o antigo (**arquivados**), para não ficar informação velha.\n- Cada agente usa os materiais que forem escolhidos na versão publicada dele; confira em **Agentes** se o material está selecionado.\n- Teste: pergunte no teste do agente algo que está no material e veja se responde certo."
+  },
+  {
+   "id": "follow-up-e-roteadores",
+   "titulo": "Follow-ups e roteadores: o que são e quando usar",
+   "conteudo": "**Follow-up** (menu Agente de IA > **Follow-ups**)\n- São fluxos automáticos para retomar a conversa com quem esfriou, para nenhum cliente morrer no silêncio. O gatilho pode ser silêncio do cliente, mudança de etapa no funil, resposta do contato, entre outros.\n- Só fala com quem já conversou com a empresa.\n- Ao criar, a tela oferece \"Começar de um modelo\" (modelos prontos); o fluxo nasce como rascunho e só funciona depois de **publicado**.\n- Para valer para os clientes, o agente também precisa estar publicado com a opção \"Habilitar gatilhos automáticos de follow-up\" ligada (aba **Configuração** do agente) e com o fluxo escolhido ali.\n- Se o cliente responder, a conversa volta para quem atende.\n- Exemplos de uso: lembrar quem pediu orçamento e sumiu, recuperar quem não pagou, reagendar quem faltou.\n- Disponível a partir do plano Impulso. Nos planos que não têm, a tela avisa e indica o plano.\n\n**Roteador** (menu Agente de IA > **Roteadores**)\n- Entende o que o cliente quer e entrega a conversa para o agente certo, ligado a um número de WhatsApp. Só faz sentido quando há mais de um agente no mesmo número (ex.: um de vendas e outro de pós-venda).\n- Cada agente tem as intenções que atende, com frases de exemplo do que o cliente diz (\"quero marcar\", \"cadê meu pedido\"). Há também um agente padrão para quando nada combina.\n- Com um agente só, não precisa de roteador.\n\n**Resumo para decidir:**\n- Um agente, um número: não precisa de roteador. Para retomar quem esfriou, use follow-up (pelo agente de IA, a partir do Impulso; pelo chatbot, em todos os planos).\n- Dois agentes no mesmo número: use roteador.\n- Mensagens repetidas e sem IA: use chatbot (veja o guia agente ou chatbot)."
+  },
+  {
+   "id": "conectar-loja",
+   "titulo": "Conectar a loja e recuperar vendas pelo WhatsApp",
+   "conteudo": "Funciona em todos os planos. Passo a passo:\n1. **Etapas no funil.** O aviso da loja move o cliente pelo nome da etapa: **Carrinho abandonado**, **Aguardando pagamento** e **Pago** (ou **Pedido pago**; sem ela, a venda paga vai para a etapa de ganho). O botão do passo 5 cria as que faltam.\n2. **Endereço.** Menu **Webhooks** > aba \"Receber dados\" > \"Nova fonte\": escolha o funil e a etapa de entrada e copie o \"Endereço da fonte\".\n3. **Na loja.** Cole o endereço na área de webhooks da plataforma:\n   - **Shopify:** Configurações › Notificações › Webhooks › Criar webhook, formato JSON, um para cada evento: checkout criado, checkout atualizado, pedido criado, pagamento do pedido e pedido cancelado.\n   - **Yampi:** Configurações › Webhooks › Novo webhook: pedido criado, pedido aprovado, pagamento recusado, carrinho abandonado e status do pedido atualizado.\n   - **WooCommerce:** WooCommerce › Configurações › Avançado › Webhooks: um para Pedido criado e outro para Pedido atualizado. Não avisa carrinho abandonado.\n   - **CartPanda:** Configurações › Notificações › Webhooks, com ?plataforma=cartpanda no fim do endereço. Não usa chave.\n   - **Wix:** Automações › Criar automação, ação \"Enviar solicitação HTTP\" (POST) com os campos que a tela de Webhooks lista em \"Como conectar no seu caso\".\n   - **Kiwify:** Apps › Webhooks › Criar webhook. Cole o endereço copiado, copie o Token que ela mostra para o campo “Chave de assinatura da loja” e marque: boleto gerado, Pix gerado, carrinho abandonado, compra recusada e compra aprovada.\n   - **Cakto:** em Webhooks, crie um novo com o endereço copiado, copie a chave secreta que ela mostra para o campo “Chave de assinatura da loja” e marque os eventos de Pix e boleto gerados, carrinho abandonado, compra recusada e compra aprovada.\n   - **Hotmart:** Ferramentas › Webhook › Cadastrar webhook, com o endereço copiado. Marque compra aprovada, aguardando pagamento e abandono de carrinho. O Hottok, na aba Autenticação, vai no campo “Chave de assinatura da loja”.\n   - **Kirvano:** Integrações › Webhooks › Criar Webhook, com o endereço copiado. No campo Token, escreva uma senha só para isto e coloque a mesma no campo “Chave de assinatura da loja”. Marque Pix gerado, carrinho abandonado, compra aprovada, compra recusada e reembolso.\n   - **Nuvemshop:** não usa este endereço. Abra a tela **Nuvemshop** (pela busca do sistema ou pelo link em \"Como conectar no seu caso\") e cole o endereço da loja e o código. Para gerar o código, no painel da Nuvemshop: Aplicativos › Aplicativos sob medida › Criar aplicativo sob medida, dê permissão de Pedidos, salve, abra o aplicativo, clique em Revelar e em Copiar token. O plano Começo da Nuvemshop não tem essa opção.\n4. **Chave.** Quando a loja mostrar uma chave ou token, cole em \"Chave de assinatura da loja\" e salve.\n5. **Mensagens.** Na mesma fonte, clique em \"Ativar recuperação de vendas\". O sistema cria as etapas que faltam e três mensagens prontas: lembrete de carrinho (30 minutos depois), lembrete de Pix ou boleto (15 minutos depois) e \"pagamento confirmado\" para quem pagou. Leia os textos e clique em \"Ligar as mensagens\". Para mudar um texto, abra o fluxo em **Follow-ups**. O lembrete para sozinho quando a compra entra, e quem responde volta para o atendimento.\n6. **Conferir.** Faça um pedido de teste na loja e veja em \"Últimos recebimentos\" se chegou.\n\n**Nuvemshop:** a conexão própria depende de a administração da plataforma ativar o aplicativo; se a tela disser \"Integração não configurada\", fale com a equipe.\nPergunte à pessoa qual loja ela usa e passe só o passo daquela loja. Mande devagar e só para quem comprou ou tentou comprar: o número por QR code pode ser bloqueado."
+  },
+  {
+   "id": "botao-na-loja",
+   "titulo": "Colocar o botão de WhatsApp (Precisa de ajuda?) na loja",
+   "conteudo": "1. Menu **Conexões** > aba **Chat no site** > \"Botão de WhatsApp para a sua loja\".\n2. Digite o número do WhatsApp conectado no sistema (com DDD), o texto do botão e, se quiser, a mensagem que o cliente já envia.\n3. Clique em \"Copiar código\".\n4. Cole na loja: na Shopify, em Loja virtual > Temas > Editar código > theme.liquid, antes de </body>. No WordPress, num bloco de HTML no rodapé. Em outras lojas, no campo de código do rodapé.\n5. Abra a loja e clique no botão. Quem responde é o agente publicado naquele número."
+  },
+  {
+   "id": "planos",
+   "titulo": "Planos: como funcionam",
+   "conteudo": "Os planos são **Essencial**, **Impulso** e **Escala**. O preço é por plano (não por atendente) e cada plano define quantos números de WhatsApp, agentes de IA, chatbots, funis e usuários a conta pode ter, e quais recursos estão liberados. Os números exatos de cada plano aparecem na tabela de planos que acompanha estas instruções: use sempre aquela tabela, nunca de memória. A regra geral é: um número para cada agente ou chatbot, e um funil para cada número.\n\n**Como contratar (os três planos):**\n- A contratação é no site chataionline.io, na seção de preços. O pagamento é pelo Asaas, com Pix ou cartão.\n- Depois do pagamento, o plano é liberado sozinho, com tudo o que o card promete. Vale para o Essencial, o Impulso e o Escala.\n- O teste grátis de 7 dias vale para quem paga com cartão: a primeira cobrança só sai no fim do teste. No Pix não há teste, e o plano começa quando o pagamento cai. Quando o teste vence sem pagamento, o uso do sistema é bloqueado até a assinatura ser paga; o pedido de pagamento pendente aparece na tela de plano (Billing).\n- Há reembolso integral nos primeiros 7 dias.\n\n**Trocar de plano:** em Configurações › Plano e cobrança, o administrador sobe ou desce entre os três. Subir cobra só a diferença proporcional aos dias que faltam e libera assim que o pagamento cai. Descer vale no fim do período já pago; até lá nada muda. Nos dois casos chega um e-mail explicando o que acontece e quando, e outro quando a troca vale.\n\n**Extras cobrados à parte:** prospecção automática, ligações por IA (e Cold Call) e respostas da IA em nota de voz não fazem parte de nenhum plano. Quem quiser fala com o suporte, que ativa o extra na conta.\n\n**Recursos por plano (resumo do catálogo):**\n- Desde o Essencial: agendamentos, chatbot com os passos básicos, follow-up pelo chatbot, respostas rápidas com foto e áudio, chat no site e aplicativo no celular.\n- Desde o Impulso: follow-up automático, chatbot avançado (webhook, condições, aguardar, outro fluxo), agente que organiza o CRM sozinho, IA que responde em grupos, automações com IA, e-mail, mídia, aviso à equipe e negócio ganho ou perdido, comandas e propostas, processos avançados e skills para IA, API e webhooks.\n- Em todos os planos: distribuição de leads (automática, por número e por time), permissões avançadas (inclui esconder o telefone do cliente de alguns atendentes), logs e auditoria e relatórios completos.\n- Só no Escala: integrações avançadas para IA, marca própria e o Jev (segundo agente que confere as respostas).\n- Campanhas em massa também constam como recurso do Impulso em diante, mas dependem do módulo de disparo estar ligado (veja o guia do que o sistema não faz).\n\n**Quando a pessoa bate num limite ou numa tela bloqueada:** a tela diz que o recurso é de outro plano. Explique qual plano libera e mande trocar em Configurações › Plano e cobrança (ou ver os planos em chataionline.io). Para um extra cobrado à parte, falar com o suporte. Quem mexe em plano e pagamento é o administrador da conta (tela de plano, em Configurações). Você não altera plano nem cobrança."
+  },
+  {
+   "id": "automatizar-por-empresa",
+   "titulo": "O que automatizar em cada tipo de empresa",
+   "conteudo": "A ordem que funciona em qualquer empresa: 1) conectar o número; 2) subir preços, horários e perguntas frequentes em **Conhecimento**; 3) criar e publicar o agente; 4) montar o funil; 5) testar de outro celular; 6) só então liberar a IA para o público em **Conexões** › \"Configurar acesso da IA\". Automatize uma coisa por vez, começando pela que mais toma tempo.\n\n**Loja virtual (roupa, acessório, cosmético, eletrônico, produto digital)**\n- Comece por: recuperar carrinho abandonado e Pix não pago (veja o guia de conectar a loja).\n- Agente: tira dúvida de produto, tamanho, prazo e troca, e manda o link de compra ou de pagamento.\n- Funil: Novo, Escolhendo, Carrinho abandonado, Aguardando pagamento, Pago, Pós-venda.\n- Follow-up: quem perguntou e sumiu; pedir avaliação depois da entrega.\n\n**Barbearia, salão e estética**\n- Comece por: **Agenda** com os horários de cada profissional e o agente marcando sozinho.\n- Funil: Novo, Quer marcar, Agendado, Atendido, Voltar em 30 dias.\n- Automação: lembrete antes do horário, reagendamento de quem faltou, convite para voltar.\n\n**Clínica e consultório**\n- Comece por: agendamento e perguntas de convênio, preparo e endereço.\n- Agente: não dá diagnóstico nem orienta sobre sintoma; caso grave vai para a equipe na hora.\n- Funil: Novo, Triagem, Agendado, Compareceu, Retorno.\n- Automação: confirmação de consulta e lembrete de retorno.\n\n**Restaurante, padaria e delivery**\n- Comece por: cardápio, taxa e área de entrega em **Conhecimento**, e o banco ligado em **Pagamentos**.\n- Agente: tira o pedido na conversa, confirma o endereço e manda o link de pagamento. Quem passa o pedido para a cozinha é a equipe, avisada pela mudança de etapa no funil.\n- Funil: Novo, Montando pedido, Aguardando pagamento, Em preparo, Entregue.\n\n**Prestador de serviço (reforma, limpeza, manutenção, assistência técnica)**\n- Comece por: chatbot ou agente que coleta o que precisa, bairro, fotos e urgência.\n- Funil: Pedido, Orçamento enviado, Aprovado, Em execução, Concluído.\n- Automação: **Propostas** para o orçamento e follow-up para quem não respondeu.\n\n**Imobiliária e corretor**\n- Comece por: qualificar (comprar ou alugar, região, faixa de valor, quartos) e marcar a visita.\n- Funil: Novo, Qualificado, Visita marcada, Proposta, Fechado.\n- Automação: distribuir os interessados entre os corretores.\n\n**Curso, infoproduto e afiliado**\n- Comece por: Hotmart, Kiwify, Cakto ou Kirvano ligadas, com recuperação de Pix, boleto e cartão recusado.\n- Agente: responde para quem é, conteúdo, garantia e acesso; não promete resultado.\n- Funil: Interessado, Checkout aberto, Aguardando pagamento, Aluno, Renovação.\n\n**Escritório (contabilidade, advocacia) e agência**\n- Comece por: triagem do assunto e envio para o setor ou a pessoa certa.\n- Agente: agenda a reunião e pede os documentos; não dá parecer nem promete resultado.\n- Automação: cobrança de documento pendente e aviso ao responsável.\n\n**Academia, escola e quem cobra mensalidade**\n- Comece por: aula experimental na agenda e cobrança pelo banco ligado em **Pagamentos**.\n- Funil: Interessado, Experimental marcada, Matriculado, Em risco, Cancelado.\n\n**Precisam do plano Impulso ou maior:** follow-up do agente, Propostas, Comandas e automações com IA, e-mail e aviso à equipe. O follow-up pelo chatbot existe em todos.\n\n**Vários números ou várias lojas:** um número e um funil para cada operação, com um agente em cada um. Confira quantos cabem no plano."
+  },
+  {
+   "id": "quando-algo-nao-funciona",
+   "titulo": "Quando algo não funciona: o que conferir, em ordem",
+   "conteudo": "**A IA não responde**\n1. **Conexões**: o número está \"Conectado\"? Se caiu, clique em \"Reconectar\".\n2. No mesmo cartão, o selo da IA: \"em modo de teste\" só responde aos telefones de teste; \"pausada\" não responde a ninguém. Mude em \"Configurar acesso da IA\".\n3. **Agentes**: o agente está publicado (não rascunho), ligado e com este número escolhido?\n4. A conversa está com uma pessoa da equipe? Quando alguém assume, a IA para naquela conversa até ser devolvida.\n5. O contato está bloqueado porque pediu para parar?\n6. Se a tela do agente avisar que a inteligência artificial não está pronta na conta, fale com a equipe.\n\n**A IA responde errado ou inventa:** a informação está em **Conhecimento**? O material está escolhido na versão publicada do agente? As instruções se contradizem? Corrija, teste na aba Teste e publique de novo.\n\n**A mensagem não sai:** número desconectado, fora do horário de envio, contato bloqueado, ou limite de \"Proteção de envio\". No Instagram, no Messenger e no TikTok, a conversa fecha 24 horas depois da última mensagem da pessoa.\n\n**O chatbot não começa:** está com a chave Ligado? O passo inicial aponta para o número certo? A palavra-chave é a que o cliente escreveu? Já existe conversa aberta, e ele só começa em conversa nova?\n\n**A loja não manda nada:** o endereço foi colado inteiro? O evento certo está marcado na loja? A \"Chave de assinatura da loja\" é a mesma? Faça um pedido de teste e olhe \"Últimos recebimentos\" em **Webhooks**.\n\n**Não acho uma tela:** ela pode depender do papel na equipe, do plano ou de um recurso desligado. A busca do sistema (Ctrl+K) encontra as que não ficam no menu."
+  },
+  {
+   "id": "o-que-o-sistema-nao-faz",
+   "titulo": "O que o sistema não faz (limites que evitam frustração)",
+   "conteudo": "**WhatsApp por QR code.** A conexão normal do número é por QR code, lendo com o celular. Esse tipo de conexão não é a API oficial da Meta, e por isso o WhatsApp pode bloquear um número que seja usado de forma abusiva (mandar mensagem para quem não pediu, em volume). O sistema tem proteções de envio (ritmo, janela de horário, aquecimento), mas elas não eliminam o risco. Se o cliente perguntar pela API oficial: ela é contratada à parte, com o suporte. Depois de ativada, é a aba \"API Oficial (Meta)\" em Conexões. Se ali aparecer o botão \"Conectar com a Meta\", ele mesmo conecta: aperta o botão, entra com o Facebook, escolhe ou cria a conta do WhatsApp Business e o número, e termina todos os passos da janela. Se o botão não aparecer, a plataforma ainda não ligou esse cadastro; encaminhe para a equipe.\n\n**Disparo em massa e campanhas estão desligados por padrão.** É uma decisão de proteção do número: o produto é de atendimento, ou seja, responder quem chamou. Com o módulo desligado, as telas Campanhas e Prospecção não aparecem. O follow-up continua, porque fala só com quem já conversou com a empresa. Se o cliente quer fazer campanha, diga que é um módulo que a administração da plataforma precisa ligar e que isso aumenta o risco de bloqueio do número.\n\n**Este assistente de ajuda** explica como usar o sistema, ajuda a escrever textos (como o prompt do agente) e orienta o passo a passo. Para gerente e administrador, ele vê um resumo das configurações (conexões, agentes, chatbots, lojas, falhas de envio). Ele **não vê conversas nem contatos** e **não faz alterações**: quem clica, cola e salva é o próprio cliente.\n\n**Chave de IA.** A chave de IA é da plataforma: o cliente não precisa contratar nem colar uma chave própria.\n\n**O agente de IA:**\n- Só atende depois de **publicado** e com um **Número conectado**.\n- Não substitui a equipe em tudo: pode passar a conversa para uma pessoa (configuração \"Passar para uma pessoa\").\n- Respeita quem pede para parar de receber mensagens e não manda mensagem fora do horário permitido; isso é automático, não tem interruptor.\n- Só fala o que está nas instruções e na base de conhecimento. Preço e política que não foram cadastrados ele não inventa.\n\n**Plano.** Alguns recursos só existem a partir do Impulso ou do Escala (veja o guia de planos)."
+  }
+ ],
+ "planos": {
+  "planos": {
+   "essencial": {
+    "nome": "Essencial",
+    "ordem": 0,
+    "whatsapp": 2,
+    "pipelines": 2,
+    "agentes_ia": 1,
+    "chatbots": 1,
+    "usuarios": 2
+   },
+   "impulso": {
+    "nome": "Impulso",
+    "ordem": 1,
+    "whatsapp": 4,
+    "pipelines": 4,
+    "agentes_ia": 2,
+    "chatbots": 2,
+    "usuarios": 4
+   },
+   "escala": {
+    "nome": "Escala",
+    "ordem": 2,
+    "whatsapp": 6,
+    "pipelines": 6,
+    "agentes_ia": 3,
+    "chatbots": 3,
+    "usuarios": 6
+   }
+  },
+  "limites": [
+   "whatsapp",
+   "pipelines",
+   "agentes_ia",
+   "chatbots",
+   "usuarios"
+  ],
+  "recursos": {
+   "campanhas": {
+    "nome": "Campanhas em massa",
+    "desde": "impulso"
+   },
+   "agendamentos": {
+    "nome": "Agendamentos",
+    "desde": "essencial"
+   },
+   "chatbot_avancado": {
+    "nome": "Chatbot avançado (webhook, condições, aguardar, outro fluxo)",
+    "desde": "impulso"
+   },
+   "follow_up": {
+    "nome": "Follow-up automático",
+    "desde": "impulso"
+   },
+   "organizar_crm": {
+    "nome": "Agente que organiza o CRM sozinho",
+    "desde": "impulso"
+   },
+   "ia_em_grupo": {
+    "nome": "IA que responde em grupos de WhatsApp",
+    "desde": "impulso"
+   },
+   "automacoes_avancadas": {
+    "nome": "Automações com e-mail, mídia, aviso à equipe e negócio ganho ou perdido",
+    "desde": "impulso"
+   },
+   "comandas_e_propostas": {
+    "nome": "Comandas e propostas",
+    "desde": "impulso"
+   },
+   "processos": {
+    "nome": "Processos avançados para agentes de IA",
+    "desde": "impulso"
+   },
+   "skills": {
+    "nome": "Skills para IA",
+    "desde": "impulso"
+   },
+   "distribuicao_automatica": {
+    "nome": "Distribuição automática de leads",
+    "desde": "essencial"
+   },
+   "api": {
+    "nome": "API",
+    "desde": "impulso"
+   },
+   "webhooks": {
+    "nome": "Webhooks",
+    "desde": "impulso"
+   },
+   "lojas": {
+    "nome": "Lojas e plataformas de venda (recuperar carrinho, Pix e boleto)",
+    "desde": "essencial"
+   },
+   "relatorios_completos": {
+    "nome": "Relatórios completos",
+    "desde": "essencial"
+   },
+   "distribuicao_avancada": {
+    "nome": "Distribuição por número e por time",
+    "desde": "essencial"
+   },
+   "permissoes_avancadas": {
+    "nome": "Permissões avançadas",
+    "desde": "essencial"
+   },
+   "auditoria": {
+    "nome": "Logs e auditoria",
+    "desde": "essencial"
+   },
+   "integracoes_avancadas": {
+    "nome": "Integrações avançadas para IA",
+    "desde": "escala"
+   },
+   "multimarca": {
+    "nome": "Marca própria",
+    "desde": "escala"
+   },
+   "jev": {
+    "nome": "Segundo agente que confere as respostas da IA (Jev)",
+    "desde": "escala"
+   }
+  }
+ }
+}
