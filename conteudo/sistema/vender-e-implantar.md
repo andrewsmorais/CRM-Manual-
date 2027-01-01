@@ -37,4 +37,4 @@ Mostre **uma** coisa, do ramo dele: um horário marcado, um Pix recuperado ou um
 
 ## Quando o cliente travar
 
-O botão **Ajuda**, no alto do sistema, responde na hora. Para gerente e administrador, ele também enxerga o estado da conta: número que caiu, agente em rascunho, loja que não avisa. Leia as perguntas em **Admin › Perguntas da ajuda**: pergunta repetida é tela que confunde.
+O botão **Ajuda**, no alto do sistema, responde na hora. O cliente escolhe o que precisa: estratégia para o negócio, criar o agente, marketing, como usar, relatar um problema ou elogiar. Para gerente e administrador, ele também enxerga o estado da conta: número que caiu, agente em rascunho, loja que não avisa. Leia as perguntas em **Admin › Perguntas da ajuda**: pergunta repetida é tela que confunde.

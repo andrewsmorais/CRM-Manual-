@@ -16,14 +16,23 @@ A cada mudança aqui, a Vercel atualiza o site sozinha. O site pede para não ap
 |---|---|
 | Páginas de empresa | `conteudo/empresas/` |
 | Por dentro do sistema | `conteudo/sistema/` |
+| As peças principais (agentes, funil…) | `conteudo/pecas/` |
 | Começo do manual | `conteudo/comece-aqui.md`, `para-quem-serve.md`, `primeiro-dia.md` |
-| Guias e telas | **Não edite aqui.** Vêm do CRM, em `conteudo/do-sistema.json` |
+| Guias, marketing e telas | **Não edite aqui.** Vêm do CRM, em `conteudo/do-sistema.json` |
 
 Pelo site do GitHub: abra o arquivo, clique no lápis, mude o texto e clique em **Commit changes**.
 
 ## Atualizar guias e telas com o sistema
 
 Na pasta do CRM: `npx tsx scripts/exportar-manual.ts ../crm-manual-`
+
+## Anotações
+
+O que você escreve nas páginas fica só no seu navegador. Não vai para o GitHub nem para outro aparelho.
+
+## Fotos das telas
+
+Ficam em `fotos/`, tiradas do sistema com uma empresa de exemplo.
 
 ## Ver no computador
 

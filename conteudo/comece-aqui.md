@@ -32,14 +32,16 @@ Novo > Quer marcar > Agendado > Atendido > Voltar em 30 dias
 
 Quase tudo no sistema é uma combinação dessas seis. Quem entende como elas se ligam consegue montar o atendimento de qualquer empresa.
 
-## Como estudar
+## Como estudar neste caderno
 
 1. Leia [Para que empresas serve](/para-quem-serve/) e escolha **uma** empresa que você conhece bem.
-2. Siga [O primeiro dia](/primeiro-dia/) numa conta de teste, com um número seu.
-3. Abra a página daquela empresa em "Automatizar por empresa" e monte igual.
-4. Converse com o seu próprio agente de outro celular e corrija o que ele responder mal.
-5. Só depois disso leia as telas, uma por uma, quando surgir a dúvida. Use a busca no alto.
+2. Abra as páginas de "As peças principais", na ordem. Cada uma mostra a tela e diz para que serve.
+3. Siga [O primeiro dia](/primeiro-dia/) numa conta de teste, com um número seu.
+4. Monte o atendimento da empresa que escolheu, em "Automatizar por empresa".
+5. Depois, leia [Marketing](/marketing/mapa/) para saber o que fazer com o sistema pronto.
+
+No fim de cada página há linhas para **escrever as suas anotações** e um botão para marcar como lida. Tudo o que você escrever aparece junto em [Minhas anotações](/anotacoes/).
 
 :::aviso
-As partes "Guias" e "Todas as telas" são copiadas do próprio sistema (versão {{versao}}). É o mesmo texto que o assistente do botão **Ajuda** usa para responder os clientes.
+"Guias" e "Todas as telas" são copiados do próprio sistema (versão {{versao}}). É o mesmo texto que o assistente do botão **Ajuda** usa para responder os clientes. As fotos mostram uma empresa de exemplo, com nomes inventados.
 :::

@@ -51,3 +51,78 @@ campo.addEventListener("input", async () => {
 });
 document.addEventListener("keydown", (e) => { if (e.key === "Escape") caixa.hidden = true; });
 document.addEventListener("click", (e) => { if (!e.target.closest(".busca") || e.target.closest("#resultados a")) caixa.hidden = true; });
+
+// ---- Anotações e páginas lidas: só neste navegador ----
+const ler = (k, vazio) => { try { return JSON.parse(localStorage.getItem(k)) ?? vazio; } catch { return vazio; } };
+const gravar = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch { return false; } };
+const aqui = document.body.dataset.url;
+const marcarLidas = () => {
+  const lidas = ler("manual.lidas", {});
+  for (const a of document.querySelectorAll("a[data-pagina]")) a.classList.toggle("lida", Boolean(lidas[a.dataset.pagina]));
+  const placar = document.getElementById("andamento");
+  if (placar) {
+    const links = [...document.querySelectorAll(".sumario a[data-pagina]")];
+    const n = links.filter((a) => lidas[a.dataset.pagina]).length;
+    placar.hidden = n === 0;
+    placar.textContent = `Você já leu ${n} de ${links.length} páginas.`;
+  }
+};
+marcarLidas();
+const atual = document.querySelector(".menu a[aria-current]");
+if (atual) menu.scrollTop = atual.offsetTop - menu.clientHeight / 2;
+const aba = document.querySelector(".divisorias a[aria-current]");
+if (aba) aba.parentElement.scrollLeft = aba.offsetLeft - 16;
+
+const nota = document.getElementById("nota");
+if (nota) {
+  const aviso = document.getElementById("nota-salva");
+  nota.value = ler("manual.notas", {})[aqui]?.texto ?? "";
+  let espera;
+  nota.addEventListener("input", () => {
+    clearTimeout(espera);
+    espera = setTimeout(() => {
+      const notas = ler("manual.notas", {});
+      if (nota.value.trim()) notas[aqui] = { titulo: nota.closest("section").dataset.titulo, texto: nota.value };
+      else delete notas[aqui];
+      aviso.textContent = gravar("manual.notas", notas) ? "Salvo neste aparelho" : "Este navegador não deixou salvar. Copie o texto.";
+    }, 400);
+  });
+  const lida = document.getElementById("lida");
+  lida.checked = Boolean(ler("manual.lidas", {})[aqui]);
+  lida.addEventListener("change", () => {
+    const lidas = ler("manual.lidas", {});
+    if (lida.checked) lidas[aqui] = 1;
+    else delete lidas[aqui];
+    gravar("manual.lidas", lidas);
+    marcarLidas();
+  });
+}
+
+const lugar = document.getElementById("todas-as-notas");
+if (lugar) {
+  const notas = Object.entries(ler("manual.notas", {}));
+  if (notas.length) {
+    lugar.replaceChildren(...notas.map(([url, n]) => {
+      const caixa = document.createElement("article");
+      const h = document.createElement("h2");
+      const a = document.createElement("a");
+      a.href = url;
+      a.textContent = n.titulo;
+      h.append(a);
+      const p = document.createElement("p");
+      p.textContent = n.texto;
+      caixa.append(h, p);
+      return caixa;
+    }));
+    document.querySelector(".acoes-das-notas").hidden = false;
+    const botao = document.getElementById("copiar-notas");
+    botao.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(notas.map(([, n]) => `${n.titulo}\n${n.texto}`).join("\n\n"));
+        botao.textContent = "Copiado";
+      } catch {
+        botao.textContent = "Não consegui copiar. Selecione o texto acima.";
+      }
+    });
+  }
+}
