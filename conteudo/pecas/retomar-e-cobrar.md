@@ -4,7 +4,9 @@ As três peças que trazem de volta um dinheiro que já estava perto.
 
 ## Follow-up: quem parou de responder
 
-![Os modelos prontos de retomada. Os textos são de clínica: troque pelos do seu ramo](foto:x_followup-modelos)
+![Em "Começar de um modelo", escolha o seu ramo e veja os textos prontos](foto:x_followup-modelos)
+
+Há três modelos para cada ramo: salão, loja, delivery, prestador de serviço, curso, imobiliária, academia, pet shop e clínica. Instale, revise o texto, publique e ligue no agente.
 
 - Funciona depois de um silêncio, de uma mudança de etapa ou de um agendamento.
 - Para sozinho quando a pessoa responde.
